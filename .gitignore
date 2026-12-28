@@ -83,6 +83,7 @@ logs/
 
 # Local data
 obs/
+/case-data/blumenau_sources_v6/
 
 # Local forcing data. These are large external inputs and must not be managed
 # by git, otherwise pulls/resets can replace local source data.
@@ -135,6 +136,8 @@ cma_state.pkl
 !/docs/assets/blumenau-workbench.png
 !/docs/assets/workbench-interface.png
 !/docs/assets/hysimagent-workflow.png
+!/docs/assets/hysimagent-demo-en.mp4
+!/docs/assets/hysimagent-demo-en.jpg
 !/docs/assets/LICENSE-LobeHub.txt
 !/docs/assets/blumenau-hydrograph.png
 !/docs/assets/hysimagent-wordmark-dark.png
