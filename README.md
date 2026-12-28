@@ -13,11 +13,16 @@ HySimAgent is a hydrological modeling agent. Select a gauging station or a point
 
 ## Video overview
 
-<p align="center">
-  <a href="docs/assets/hysimagent-demo-en.mp4?raw=true"><img src="docs/assets/hysimagent-demo-en.jpg" width="680" alt="Download the 49-second HySimAgent demo showing the BLUMENAU watershed and simulated discharge"></a>
-  <br>
-  <a href="docs/assets/hysimagent-demo-en.mp4?raw=true">Download the English demo (49 s, MP4, 9.1 MB)</a>
-</p>
+<div align="center">
+<table align="center" width="680"><tr><td width="680" align="left">
+
+https://github.com/user-attachments/assets/02e89a8e-fc83-4b7e-9f94-0676e1881724
+
+</td></tr></table>
+
+[Download the English demo (49 s, MP4, 9.1 MB)](docs/assets/hysimagent-demo-en.mp4?raw=true)
+
+</div>
 
 ## From outlet to streamflow
 
