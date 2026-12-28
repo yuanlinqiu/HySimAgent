@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "package": "hydrological-knowledge",
+  "release": "hydrological-knowledge-v1-public-rc2",
+  "scope": "project",
+  "source_archive": "vic-expert-knowledge-20261116-r1.zip",
+  "source_archive_sha256": "9fb80299b690596e12954cd1ff167e13400484fe3b4f51ce58ab99ab3f395fa8",
+  "source_manifest": "references/provenance/manifest.json",
+  "source_manifest_sha256": "43165d4f5fb5e43425ab60966e7984c2b335299bc35aef9fcdf1aee282994df3",
+  "source_payload_files": 268,
+  "integration": {
+    "upstream_commit": "1f9bbc1d60f1f92bdd39973a2db0c52d0341fecd",
+    "base_repair_commit": "a19c6d6154d3eb1f8492c2eec8e0cf910864623b",
+    "date": "2026-11-16"
+  },
+  "local_overrides": [
+    {
+      "path": "SKILL.md",
+      "source_sha256": "acebd7b92d9795836cac9f459ace98871ab57bbf3803471af7354842bdd55e9e",
+      "installed_sha256": "0204d2a8c2fafbc5dea3d4abc381c9a707f71df223c6db2ba2a4485fc03f6e56",
+      "reason": "Use the project skill ID and title for hydrological interpretation. Preserve the scientific guidance.",
+      "previously_recorded_installed_sha256": "77a5824632809bf7e197ef48599069caa0c55b393e907cdfdcbab86c2bd90e16"
+    },
+    {
+      "path": "deployment-context.md",
+      "source_sha256": "7f0c4db70e5066d65460d71a939fca60d67fba85d7b608d66848547be8134eb5",
+      "installed_sha256": "d89a7f3d6684f90228f566a62e31d05aedb14d2554fd78d3386db0972fdc4dda",
+      "reason": "Integrate current main configuration/provenance guidance while retaining the approved portable expert contract.",
+      "previously_recorded_installed_sha256": "d5b6303e19c28d417f724283b98d001a1978969e75b52726a6e2efc8345ed919"
+    },
+    {
+      "path": "references/parameters/README.md",
+      "source_sha256": "61c2b31e5a4a2581d01fab9124dc008d805478ac020290be51675c989ffb8736",
+      "installed_sha256": "6fa1bc4647defd70b72f4e35e747b9170c181a3f4b520489881ee3ec642f8166",
+      "reason": "Integrate current main configuration/provenance guidance while retaining the approved portable expert contract.",
+      "previously_recorded_installed_sha256": "6fa1bc4647defd70b72f4e35e747b9170c181a3f4b520489881ee3ec642f8166"
+    },
+    {
+      "path": "references/parameters/init_moist.md",
+      "source_sha256": "57adcfede2767d069f807aabea71707d57d176dde4eda4622c2399b2baafbe4c",
+      "installed_sha256": "80b46a3ab89c654d63162d06ab2a3fdb0ed65db454a724a7d8e84f5d6d07b443",
+      "reason": "Integrate current main configuration/provenance guidance while retaining the approved portable expert contract.",
+      "previously_recorded_installed_sha256": "80b46a3ab89c654d63162d06ab2a3fdb0ed65db454a724a7d8e84f5d6d07b443"
+    },
+    {
+      "path": "references/topics/outputs-observations-and-balance.md",
+      "source_sha256": "3acbd2b38939e9e252b2f67563e62c0d3d97b1ee5e84e9682e601ccbf6d4fc61",
+      "installed_sha256": "eecf6a4508c0342eaddf1066f8617f3970f621f6d782a7e0667c1059e926be83",
+      "reason": "Integrate current main configuration/provenance guidance while retaining the approved portable expert contract.",
+      "previously_recorded_installed_sha256": "7938fbb49a4fb2344cc46d9fdb715b672da3cb8a0cef36aaa20a52b07044ac8a"
+    },
+    {
+      "path": "references/regime-index.md",
+      "source_sha256": "ca9f4942825ae3df37f603aafb367e23db04c446791cff2fff33278f4f51d5f1",
+      "installed_sha256": "7597e1698a7f88f9aff3ce1925b801451607f1c5fcb8d7c871ca9fcdd6904b66",
+      "reason": "Retain the scope of the P38 study and add HySimAgent diagnostic checks alongside the aridity classes reported in P53.",
+      "previously_recorded_installed_sha256": "d7eb12ab24c70d50411b235abcfb8b7156278b107104784fcacdf8cf405a5bc0"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "source_sha256": "77f98d8600963fd265993d9aac59d40c21948ebb028196ef5eb93cf8856828de",
+      "installed_sha256": "7e70c646bb7dcdeda62be1bffadf1a570ba8d089dfb2806a4a5edff1c7ebad17",
+      "reason": "Show the project skill name and invoke its question-led hydrology guidance.",
+      "previously_recorded_installed_sha256": "7e70c646bb7dcdeda62be1bffadf1a570ba8d089dfb2806a4a5edff1c7ebad17"
+    }
+  ],
+  "integrity_scope": "source_* fields identify the historical archive. installed_manifest_sha256 identifies the installed public manifest, which indexes all payload files except itself and this installation record. local_overrides tracks only the seven previously recorded integration changes; its installed_sha256 values identify the current files.",
+  "source_release": "20261116-r1",
+  "source_package": "vic-expert-knowledge",
+  "source_manifest_scope": "Path relative to the skill root in source_archive. source_payload_files counts all regular files in that ZIP, including its own source manifest.",
+  "installed_manifest": "references/provenance/manifest.json",
+  "installed_manifest_sha256": "591c11208420cbe8e0e9a65f8be1faa5f4bc81c0019f0d3efdb44b3aa6452c16",
+  "installed_payload_files": 272
+}

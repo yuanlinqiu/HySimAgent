@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "output_root": "",
+  "default_profile": "local",
+  "profiles": {
+    "local": {
+      "harness": "",
+      "executable": "/absolute/path/to/selected-executable",
+      "protocol": "",
+      "config_file": "shared.local.toml"
+    }
+  }
+}

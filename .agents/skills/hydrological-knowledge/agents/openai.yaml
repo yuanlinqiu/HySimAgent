@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hydrological Knowledge"
+  short_description: "Interpret hydrological processes, parameters and model results"
+  default_prompt: "Use $hydrological-knowledge to answer my hydrology question using the relevant sources and any available run evidence."

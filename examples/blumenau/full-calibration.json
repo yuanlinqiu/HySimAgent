@@ -1,0 +1,56 @@
+{
+  "space": {
+    "extraction_mode": "merit",
+    "outlet_mode": "point",
+    "grdc_station_id": "3653352",
+    "name": "BLUMENAU",
+    "snap_radius_m": 5000,
+    "minimum_channel_area_km2": 1
+  },
+  "task_name": "GRDC 3653352 BLUMENAU calibration 2003-2010 validation 2011-2015",
+  "purpose": "calibration",
+  "period": {
+    "start": "2001-01-01",
+    "end": "2015-12-31"
+  },
+  "calibration": {
+    "observation_source": "grdc",
+    "grdc_station_id": "3653352",
+    "calibration_start": "2003-01-01",
+    "calibration_end": "2010-12-31",
+    "validation_start": "2011-01-01",
+    "validation_end": "2015-12-31",
+    "minimum_valid_fraction": 0.6,
+    "algorithm": "cmaes",
+    "max_evaluations": 50,
+    "candidate_workers": 3,
+    "model_threads": 2,
+    "max_total_cores": 6,
+    "parameter_overrides": {
+      "infilt": {
+        "lower": 0.001,
+        "upper": 0.4
+      },
+      "Ds": {
+        "lower": 0.001,
+        "upper": 1.0
+      },
+      "Dsmax": {
+        "lower": 0.01,
+        "upper": 30.0
+      },
+      "Ws": {
+        "lower": 0.01,
+        "upper": 0.99
+      },
+      "D2": {
+        "lower": 0.05,
+        "upper": 1.0
+      },
+      "D3": {
+        "lower": 0.5,
+        "upper": 2.5
+      }
+    }
+  }
+}

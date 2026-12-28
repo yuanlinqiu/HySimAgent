@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "status": "candidate_case_artifacts_indexed",
+  "scope": "Repository Case artifacts only; input datasets are external and have a separate inventory. This manifest does not grant data redistribution rights.",
+  "manifest_excludes_itself": true,
+  "input_package_manifest": "source-package-manifest.json",
+  "historical_analysis": "historical/analysis-example.md",
+  "historical_analysis_code": "historical/analyze_metrics.py",
+  "historical_analysis_calculation": "historical/metric-analysis.json",
+  "files": [
+    {
+      "path": "DATA.md",
+      "bytes": 8660,
+      "sha256": "85cf837d2576483f5b904781fbc5047416b8f1d0e2ee696571cd6bb6e57eaa55",
+      "purpose": "Case documentation"
+    },
+    {
+      "path": "FULL_MODELING.md",
+      "bytes": 5810,
+      "sha256": "c7899d176d8d7a9721a8edb6825a322d27e7dec1dd0885c3135eaa3471f7404d",
+      "purpose": "Historical full-period input access, preparation, configuration and acceptance"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5905,
+      "sha256": "c498c9977dc2995fbecb8c0eaa6744413211ba5052824353a28e402c8dce55d8",
+      "purpose": "Case documentation"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 10079,
+      "sha256": "b25908a275d547535b294fe8b27562a5b68ad0e884366cb4f6806ad7979f689c",
+      "purpose": "Case documentation"
+    },
+    {
+      "path": "configure.py",
+      "bytes": 7817,
+      "sha256": "76d8c2d115fd77a046a4d7d74c2b872c063aa53f34e5006d09f3bb2acc3c217c",
+      "purpose": "Bind external input package to existing shared workflow registration"
+    },
+    {
+      "path": "data-package-receipt.json",
+      "bytes": 3441,
+      "sha256": "bce582d08346ec45479bcdf04208728c9f5326f0f704961b659909dc9c1cadf2",
+      "purpose": "Accompanying Case archive, delivery layout, source notices and verification checksums"
+    },
+    {
+      "path": "full-calibration.json",
+      "bytes": 1235,
+      "sha256": "583ffd44e95ce35d60439d976677be99aa4581881f0c08f52d7cca59d2ac0d38",
+      "purpose": "GRDC 3653352 full-period shared-backend draft"
+    },
+    {
+      "path": "historical/README.md",
+      "bytes": 2454,
+      "sha256": "eddd0401cf3313c503db1d7d563b7c0c60bbcd7975b9b254b360622a23081b88",
+      "purpose": "Case documentation"
+    },
+    {
+      "path": "historical/analysis-example.md",
+      "bytes": 12358,
+      "sha256": "bd33769b19e6c7b15a1921da6750c0af79d159a177a629c161ce78f3acbd68e9",
+      "purpose": "Worked analysis of the historical calibrated result, with evidence limits and conditional follow-up checks"
+    },
+    {
+      "path": "historical/analyze_metrics.py",
+      "bytes": 2137,
+      "sha256": "4fc56ba018a8029514fa42f4face3ff5594d80e55a0d7cb4c58d0486a4379972",
+      "purpose": "Reproduce arithmetic from published historical metrics and parameter context"
+    },
+    {
+      "path": "historical/metric-analysis.json",
+      "bytes": 1599,
+      "sha256": "3a804a1b70fe62e74630c570305a1712ad92680bbc72cc02ea3bfdb49696d96e",
+      "purpose": "Recorded arithmetic output; not independent rescoring"
+    },
+    {
+      "path": "historical/metrics.json",
+      "bytes": 2236,
+      "sha256": "960b6117954386e79cd3c989437117b7a27eab9705dec0efdbdab75e9aa9d8af",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "historical/parameter-context.json",
+      "bytes": 4607,
+      "sha256": "dea6edf744a79cd6f2b5d436ba747b216083cdc3911aa8048699575621791415",
+      "purpose": "Frozen historical bounds, units, mappings, initial-state handling and source hashes"
+    },
+    {
+      "path": "historical/parameters.json",
+      "bytes": 178,
+      "sha256": "8749abda8de103488826bac1afc979a4cd47234929bd9940b83b32ad9e0cf259",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "historical/provenance.json",
+      "bytes": 1892,
+      "sha256": "b331828c2ff749c14902f1a2e489bf170117377f664cec00033851a04a2c39e7",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "historical/simulated_flow.csv",
+      "bytes": 162329,
+      "sha256": "1edbd7f2abee19999ce11cb0b7fbce640b517dcad4c0bd78fe193023f70ea0c2",
+      "purpose": "Historical simulated discharge only; observations excluded"
+    },
+    {
+      "path": "model-grid-limits.json",
+      "purpose": "Verified single-axis model grids for the regional case at 0.1 degrees",
+      "bytes": 1726,
+      "sha256": "b9937494a6eaa428d7676d83e6db74a1d35d6edcd8b67e0736b9d426cd0e2f15"
+    },
+    {
+      "path": "network-comparison-v6.json",
+      "bytes": 4757,
+      "sha256": "a7c4f17ab82acdcbd8858b6d33a479b1a12517dae4cf907a6ddcd0f1b74a8f0d",
+      "purpose": "Paired v6 regional and global simulations at the gauge, tributary and estuary"
+    },
+    {
+      "path": "numerical-comparison.json",
+      "bytes": 156734,
+      "sha256": "fa3ce1df72a67e2316f3d113effc4eb63eec63e3e9e28a9e1984ad7809449e82",
+      "purpose": "Paired v5 regional and global simulations at the BLUMENAU gauge"
+    },
+    {
+      "path": "portable-metadata-comparison.json",
+      "bytes": 10437,
+      "sha256": "289f87b330362980fc4ebc508fe6ed660e01bce098730d87bfc185885c3c61bc",
+      "purpose": "Exact raw-value and scientific-metadata check after provenance-path sanitization"
+    },
+    {
+      "path": "prompts/analysis.md",
+      "bytes": 990,
+      "sha256": "97bf37e6cbb4da1b9b2673ea0c4c07572402f4a6019dc2774dbd314b6f922201",
+      "purpose": "Natural-language request for historical result analysis"
+    },
+    {
+      "path": "prompts/full-modeling.md",
+      "bytes": 1484,
+      "sha256": "2fec2c4acd93a6e50e63d8560def45378cf814b18d9bcd84bffb6a80bba02338",
+      "purpose": "Full-period calibration and validation planning request"
+    },
+    {
+      "path": "prompts/modeling.md",
+      "bytes": 1346,
+      "sha256": "53bf79257914a2e8ad6aad31907fad5ba203298b91b423d9f4adb923b4f33ae0",
+      "purpose": "Natural-language request for the short modeling example"
+    },
+    {
+      "path": "reference/README.md",
+      "bytes": 2040,
+      "sha256": "75314ef25d534b885b912c11613ba3777660e205c7d324a841904475f395e899",
+      "purpose": "Case documentation"
+    },
+    {
+      "path": "reference/grid.json",
+      "bytes": 449,
+      "sha256": "352d6ae3e82bb44cebc26be3b4a4026e2bfa936a7b35caa5cf88343444f88214",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "reference/provenance.json",
+      "bytes": 27530,
+      "sha256": "8648296f91b7e015cc98abc2a337fc7c5a049aa1386825165a9fff2bed1ba835",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "reference/streamflow.csv",
+      "bytes": 1779,
+      "sha256": "15becf2e870079b0447e458a1f726cc8936643cd892ff1f79dad316b2dd730ba",
+      "purpose": "Actual 60-day cold-start simulated discharge"
+    },
+    {
+      "path": "reference/summary.json",
+      "bytes": 1601,
+      "sha256": "af81017249c97e150bb51867e22bef2d7ef2d1234ca33a7b14f8a8586073de34",
+      "purpose": "Case result or provenance artifact"
+    },
+    {
+      "path": "short-simulation.json",
+      "bytes": 421,
+      "sha256": "fe94b8bead275d12d235cc9bd27b950fbc13fd78c198272f5e84e3baeb27f298",
+      "purpose": "Short simulation request"
+    },
+    {
+      "path": "source-package-manifest.json",
+      "bytes": 38103,
+      "sha256": "812ac56adc45d34f213837baca107ab05456dfeebb4664530d0a64e137e48b9a",
+      "purpose": "Portable input inventory, component terms and conditional source attribution"
+    },
+    {
+      "path": "spatial-comparison.json",
+      "bytes": 4919,
+      "sha256": "bc1b51656ed3287d22d0ee4d499f7dfd3347d1c6264c1809f9c89a8a298c490a",
+      "purpose": "Paired source spatial evidence"
+    }
+  ]
+}

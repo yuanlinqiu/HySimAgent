@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "unpublished_network_case_candidate",
+  "publication_authorized": false,
+  "public_download_url": null,
+  "archive_name": "blumenau_sources_v6.tar.gz",
+  "archive_root": "blumenau_sources_v6/",
+  "archive_bytes": 27444930,
+  "archive_sha256": "a5aa9cadc38194e141799c831154ae312c5c726de4e32d52fbf6baaae3fb1e9b",
+  "archive_member_count": 58,
+  "data_file_count": 26,
+  "data_bytes": 30724110,
+  "source_manifest_sha256": "812ac56adc45d34f213837baca107ab05456dfeebb4664530d0a64e137e48b9a",
+  "file_manifest_sha256": "d7bfeedb5b562bbd8a1e50eeef7a505d4dbf5c83181c8fb03668bfe5217ca334",
+  "license_text_count": 4,
+  "license_sources": [
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "retrieved_utc": "2026-12-09T15:09:44.918498Z",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "content": "Complete official legalcode.txt, unchanged bytes"
+    },
+    {
+      "path": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt",
+      "retrieved_utc": "2026-12-09T15:09:44.918498Z",
+      "bytes": 19347,
+      "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+      "content": "Complete official legalcode.txt, unchanged bytes"
+    },
+    {
+      "path": "LICENSES/CC-BY-NC-SA-4.0.txt",
+      "source_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt",
+      "retrieved_utc": "2026-12-09T15:09:44.918498Z",
+      "bytes": 20850,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+      "content": "Complete official legalcode.txt, unchanged bytes"
+    },
+    {
+      "path": "LICENSES/UCSD-NOTICE.txt",
+      "source_url": "https://www.reachhydro.org/home/ucsd-license",
+      "retrieved_utc": "2026-12-09T15:09:44.918498Z",
+      "bytes": 1837,
+      "sha256": "e86f7a9b9fc89287d72a54a4c75a31a88559ee49a0520ba146897b62389431ce",
+      "source_html_sha256": "b1d0861be96216572f93abe5106bf7f2c2a9ebb96b5e4c570b769b0db385ec82",
+      "content": "Complete applicability line, copyright and permission notice, contact address and three disclaimer paragraphs. HTML tags removed; paragraph whitespace only normalized. The official notice uses the term software, which is retained verbatim."
+    }
+  ],
+  "remaining_condition": "Check the download terms for MSWEP V280 and MSWX V100 against GloH2O sections 5.3, 6.1, 6.2 and 7 before redistribution. Separate written consent has not been verified. The MERIT-Basins v01_bugfix1 partition 64 producer remains unresolved. The contributor CC BY-NC-SA 4.0 and UCSD notices apply according to producer.",
+  "acceptance_scope": "The archive checksum, size and member inventory identify the packaged data. Consult the component notices for applicable terms.",
+  "created_utc": "2026-12-11T02:17:16.759820+00:00",
+  "delivery_layout": {
+    "archive_path_from_repository_root": "case-data/blumenau_sources_v6.tar.gz",
+    "extracted_data_root": "case-data/blumenau_sources_v6",
+    "separate_source_archive": "Place the accompanying frozen data attachment at the same archive path.",
+    "preparation_required": "Verify and unpack the prepared Case; no global-source download or annual concatenation is required."
+  },
+  "archive_regular_files": 36,
+  "notices_updated_on": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "vicglobal_root": "${VICGLOBAL_ROOT}",
+  "basins": {
+    "28047166": {
+      "routing": "../../preprocessing/rvic_route_prep/configs/my_basin.local.ini",
+      "parameters": "../../preprocessing/vic_parameter_prep/configs/my_basin.local.ini",
+      "meteorology": "../../preprocessing/met_forcing_prep/configs/my_basin.local.ini"
+    }
+  },
+  "runtime": {
+    "routing_python": "../../.venv/route-prep/bin/python",
+    "parameters_python": "../../.venv/vic-parameter-prep/bin/python",
+    "meteorology_python": "../../.venv/met-forcing-prep/bin/python",
+    "python": "../../.venv/rvic/bin/python",
+    "metsim_python": "../../.venv/metsim/bin/python",
+    "vic_binary": "${VIC_BINARY}"
+  },
+  "templates": {
+    "vic_global": "../vic/global_param.txt",
+    "metsim": "../metsim/metsim.ini",
+    "convolution": "../rvic/convolution.cfg"
+  },
+  "data_versions": {
+    "routing": "1.0.1",
+    "vicglobal": "v1.6d",
+    "merit_dem": "REPLACE_WITH_REGISTERED_LOCAL_DEM_SNAPSHOT",
+    "era5land": "REPLACE_WITH_REGISTERED_LOCAL_ERA5_SNAPSHOT"
+  },
+  "source_verification": {
+    "mode": "metadata"
+  }
+}

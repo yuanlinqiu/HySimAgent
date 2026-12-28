@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "entrypoint": "python -m backend.run_cli",
+  "status": "active",
+  "configuration_discovery": {
+    "catalog": "config/tasks/catalog.json",
+    "entrypoint": "scripts/orchestration/run_task.py",
+    "arguments": ["--request", "REQUEST_JSON", "--inspect"],
+    "sections": ["overview", "references", "paths", "defaults", "workflow"],
+    "scope": "Read-only registered-task normalization; no source inventory, model launch or execution confirmation digest"
+  },
+  "workflow": [
+    "MERIT routing and domain",
+    "VICGlobal parameters and MERIT DEM snow bands",
+    "ERA5-Land or MSWEP + MSWX daily preparation",
+    "MetSim",
+    "VIC",
+    "RVIC",
+    "fixed descriptive analysis with optional configured observation comparison"
+  ],
+  "entrypoints": {
+    "orchestration": "scripts/orchestration/run_task.py",
+    "routing": "preprocessing/rvic_route_prep",
+    "vic_parameters": "preprocessing/vic_parameter_prep",
+    "meteorology": "preprocessing/met_forcing_prep",
+    "simulation": "python -m backend.run_cli",
+    "calibration": "scripts/calibration/run_calibration.py"
+  },
+  "basin_definition": "complete MERIT-Basins catchment upstream of the selected COMID, including nonterminal main-stem and tributary outlets, with native D8 verification of station outlets",
+  "routing": {
+    "dataset": "MERIT Hydro",
+    "direction_encoding": "arcgis",
+    "upstream_area": "MERIT Hydro official upstream drainage area (upa) on the native D8 grid",
+    "outlet_mode": "vector_reach",
+    "search_radius_m": 10000,
+    "resolution_degrees": 0.1
+  },
+  "parameters": "Matching regional VICGlobal nearest complete soil/vegetation profile with target domain retained",
+  "elevation_and_snow_bands": "MERIT DEM",
+  "meteorology": "ERA5-Land precomputed UTC daily tp/tmin/tmax/wind (daily_total, dates unchanged), or hourly tp/t2m/u10/v10 aggregated to UTC daily MetSim input with next-day precipitation endpoint; alternatively MSWEP V2.8 daily precipitation plus MSWX V1.0 daily Tmin/Tmax/Wind read directly from original YYYYDOY NetCDF files",
+  "meteorological_history_days": 90,
+  "merit_integrated_assembly_supported": true,
+  "local_input_preparation": {
+    "entrypoint": "scripts/orchestration/prepare_inputs.py",
+    "guide": "docs/orchestration/INPUT_PREPARATION.md",
+    "upstream_vector_assembly": true,
+    "requires_registered_local_source_partitions": true,
+    "native_window_preparation": true,
+    "requires_official_upstream_area": true,
+    "task_request_generation": true,
+    "model_execution": false,
+    "data_download": false
+  },
+  "orchestration": {
+    "guide": "docs/orchestration/README.md",
+    "scope": "registered local input profiles; single COMID; 0.1 degree; direct execution with independent simulation preprocessing in parallel; calibration supports parallel candidates within the resource budget",
+    "tasks": [
+      "simulate",
+      "calibrate"
+    ],
+    "upstream_vector_assembly": false,
+    "data_download": false,
+    "calibration_adapter": true,
+    "grdc_normal_simulation_adapter": true,
+    "natural_language_parser": false,
+    "structured_draft": true,
+    "confirmation": "normalized request digest",
+    "time_policy": "explicit engineering or calendar-year warmup plus evaluation/calibration",
+    "resource_enforcement": "cumulative polling budgets and inherited per-file hard limit",
+    "detached_local_executor": true,
+    "source_checksum_mode": "metadata or explicitly listed cached-sha256"
+  },
+  "analysis": [
+    "outlet hydrographs",
+    "mean precipitation",
+    "mean air temperature",
+    "mean VIC surface runoff",
+    "mean VIC baseflow"
+  ],
+  "observation_evaluation": {
+    "guide": "docs/results-analysis.md",
+    "configuration_example": "config/analysis/evaluation.example.json",
+    "simulation_configuration": "analysis.evaluation_config",
+    "orchestration_configuration": "analysis.evaluation_config with task=simulate and time_policy.purpose=evaluation",
+    "formats": ["csv_ymd", "csv_date", "grdc_daily"],
+    "frequency": "daily mean m3/s",
+    "default_metrics": ["nse", "kge_2009", "pbias", "rmse", "mae", "log_nse"],
+    "optional_metrics": ["volume_error_m3"],
+    "pbias_sign": "positive_is_overprediction",
+    "minimum_valid_fraction_default": 0.6,
+    "sample_policy": "fixed observation masks; no filling; invalid simulated values fail",
+    "day_timezone": "UTC or explicitly unknown; no automatic date shift",
+    "outputs": ["metrics.json", "metrics.csv", "paired_daily.csv", "hydrograph/scatter/FDC in PNG/PDF/SVG"],
+    "model_execution": false,
+    "accuracy_threshold_acceptance": false
+  },
+  "calibration": {
+    "guide": "docs/calibration/README.md",
+    "station_suitability_guide": "preprocessing/rvic_route_prep/GRDC.md",
+    "scope": "single-station calibration with prepared forcing",
+    "optimizer": "CMA-ES",
+    "default_algorithm": "cmaes",
+    "algorithms": {"cmaes": "CMA-ES", "sceua": "SPOTPY SCE-UA"},
+    "candidate_parallelism": {
+      "algorithms": ["cmaes", "sceua"],
+      "default_workers": 1,
+      "request_fields": ["candidate_workers", "model_threads", "max_total_cores"],
+      "default_model_threads": "resources.threads"
+    },
+    "objective": "KGE 2009 on calibration dates only",
+    "validation_used_for_selection": false,
+    "best_full_rerun_observation_evaluation": true
+  },
+  "not_automated": [
+    "unbounded coordinate-based delineation, automatic study extent expansion or source acquisition",
+    "basin input preparation from COMID without registered local source data",
+    "automatic data registration and acquisition",
+    "spin-up experiments",
+    "observation acquisition",
+    "automatic hydrological accuracy-threshold acceptance"
+  ],
+  "simulation_execution": "local direct",
+  "grdc_station_simulation": {
+    "entrypoint": "scripts/orchestration/run_task.py",
+    "guide": "docs/orchestration/README.md#normal-simulation-at-a-grdc-station",
+    "request_target": "station.source=grdc and station.station_id",
+    "parent_selection": "explicit registered basin.comid; no automatic station-to-COMID selection",
+    "required_inputs": ["GRDC catalog with identity, WGS84 coordinates and positive reported area", "grdc profile", "fixed data_versions.grdc"],
+    "daily_observations_required": false,
+    "vic_domain": "complete selected MERIT parent basin",
+    "rvic_domain": "station upstream subset on the parent VIC grid",
+    "sampling": "accepted native D8 snapped station",
+    "spatial_failure": "block; no parent-outlet substitution",
+    "acceptance_scope": "synthetic configuration, preparation and real RVIC routing checks; real basin simulation and hydrological accuracy not evaluated"
+  },
+  "managed_custom_station": {
+    "entrypoint": "python -m backend.run_cli",
+    "guide": "docs/orchestration/WORKBENCH.md",
+    "vic_domain": "complete upstream area of the reviewed MERIT reach",
+    "outlet_check": "native MERIT Hydro D8",
+    "calibration_observations": "station-bound UTC daily CSV: year,month,day,discharge_m3_s"
+  }
+}

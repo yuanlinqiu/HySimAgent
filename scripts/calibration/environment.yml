@@ -1,0 +1,14 @@
+name: vic-calibration
+channels:
+  - local
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - cma=4.6.0
+  - spotpy=1.6.7
+  - numpy>=2,<3
+  - scipy>=1.13,<2
+  - pandas>=2.2,<3
+  - netcdf4>=1.7,<2
+  - pytest>=8,<10

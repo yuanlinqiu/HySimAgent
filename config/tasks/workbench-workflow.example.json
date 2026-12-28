@@ -1,0 +1,73 @@
+{
+  "meteorology_source": "mswep-mswx-yearly",
+  "enabled": false,
+  "output_root": "/path/to/dedicated/workbench",
+  "calibration_python": "/path/to/VIC5-rvic/.venv/calibration/bin/python",
+  "vicglobal_regions": {
+    "1": "africa",
+    "65": "samerica"
+  },
+  "input_preparation": {
+    "schema_version": 1,
+    "output_dir": "/path/to/dedicated/workbench/generated-inputs",
+    "request": {
+      "schema_version": 2,
+      "task": "simulate",
+      "task_id": "my_basin_2000_2001_001",
+      "basin": {
+        "comid": 17048521
+      },
+      "period": {
+        "start": "2000-01-01",
+        "end": "2001-12-31"
+      },
+      "time_policy": {
+        "purpose": "engineering",
+        "warmup": null,
+        "evaluation": null
+      },
+      "forcing": {
+        "mode": "run"
+      },
+      "execution_policy": {
+        "checks": "inputs_once"
+      },
+      "output_root": "/path/to/dedicated/workbench/generated-tasks",
+      "resources": {
+        "threads": 6,
+        "min_free_gb": 100,
+        "max_task_seconds": 21600,
+        "max_task_gb": 20,
+        "max_file_gb": 5,
+        "max_log_mb": 64,
+        "max_memory_gb": 9,
+        "max_archive_gb": 20,
+        "check_interval_seconds": 5
+      }
+    },
+    "runtime": {
+      "routing_python": "/path/to/VIC5-rvic/.venv/route-prep/bin/python",
+      "parameters_python": "/path/to/VIC5-rvic/.venv/vic-parameter-prep/bin/python",
+      "meteorology_python": "/path/to/VIC5-rvic/.venv/met-forcing-prep/bin/python",
+      "python": "/path/to/VIC5-rvic/.venv/rvic/bin/python",
+      "metsim_python": "/path/to/VIC5-rvic/.venv/metsim/bin/python",
+      "vic_binary": "/path/to/VIC-5.1.0/vic/drivers/image/vic_image.exe"
+    },
+    "preparation": {
+      "buffer_m": 10000,
+      "max_native_pixels": 150000000,
+      "max_memory_gb": 16,
+      "min_free_gb": 5,
+      "max_output_gb": 2,
+      "maximum_area_relative_error": 0.01
+    },
+    "profile_overrides": {
+      "meteorology": {
+        "build": {
+          "hourly_cache_max_mb": 1024,
+          "year_workers": 2
+        }
+      }
+    }
+  }
+}

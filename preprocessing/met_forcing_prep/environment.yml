@@ -1,0 +1,14 @@
+name: met_forcing_prep
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - netcdf4>=1.7,<2
+  - numpy>=1.26,<3
+  - pandas>=2,<4
+  - rasterio>=1.4,<2
+  - xarray>=2024.7
+  - cdsapi>=0.7,<1
+  - setuptools>=68
+  - pip

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Run Diagnostics"
+  short_description: "Inspect recorded runs, diagnose failures and resume safely"
+  default_prompt: "Use $model-run-diagnostics to inspect my recorded run, explain its status and help recover it within the authorized scope."

@@ -1,0 +1,33 @@
+{
+  "vicglobal_root": "/path/to/VICGlobal/parameters_continents",
+  "vicglobal_sources": {
+    "africa": {
+      "parameters": "africa/africa_params.nc",
+      "domain": "africa/africa_domain.nc"
+    },
+    "australia": {
+      "parameters": "australia/australia_params.nc",
+      "domain": "australia/australia_domain.nc"
+    },
+    "eurasia": {
+      "parameters": "eurasia/eurasia_params.nc",
+      "domain": "eurasia/eurasia_domain.nc"
+    },
+    "kamchatka": {
+      "parameters": "kamchatka/kamchatka_params.nc",
+      "domain": "kamchatka/kamchatka_domain.nc"
+    },
+    "namerica": {
+      "parameters": "namerica/namerica_params.nc",
+      "domain": "namerica/namerica_domain.nc"
+    },
+    "oceania": {
+      "parameters": "oceania/oceania_params.nc",
+      "domain": "oceania/oceania_domain.nc"
+    },
+    "samerica": {
+      "parameters": "samerica/samerica_params.nc",
+      "domain": "samerica/samerica_domain.nc"
+    }
+  }
+}

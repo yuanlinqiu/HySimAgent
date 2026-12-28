@@ -1,0 +1,251 @@
+{
+  "status": "passed_exact_values_and_scientific_metadata",
+  "changed_files": 8,
+  "scientific_variables_checked": 32,
+  "total_data_bytes": 24540294,
+  "files": [
+    {
+      "path": "MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2009.nc",
+      "frozen_input_sha256": "30f90027fe1d595477a2df93fc310edc46d3f6ac3553498bf8cb171d0499b2ce",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWEP/V280/Past/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "833d58d38087e4bd7cb5cf1a826a28fa6335ba2a09f8bdafbecf6399ba4bcd1b"
+        },
+        "precipitation": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "ef04fbfde26b1ada334f4c3d87764ed46d94d878094a625ad2d708f849c69f2f"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2009.nc",
+      "frozen_input_sha256": "ec2c6b18a916d9d715f3652ad2f21fdf80686c82fddc9cd2788c8d58c2de2c83",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmin/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "833d58d38087e4bd7cb5cf1a826a28fa6335ba2a09f8bdafbecf6399ba4bcd1b"
+        },
+        "air_temperature": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "0a0b9c82ea3eb14b0bbac3ff41d1758727dec15c969d9ec5003175e7ee3f0b98"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2009.nc",
+      "frozen_input_sha256": "bfc4d82b41b531ad4495b913d0f5dc1b4a733c32e521f2cfe14454331230235e",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmax/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "833d58d38087e4bd7cb5cf1a826a28fa6335ba2a09f8bdafbecf6399ba4bcd1b"
+        },
+        "air_temperature": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "bd8935f0f5c3c0deebb9a3069dc70c037c6e950cead91cad299b696af71eed44"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2009.nc",
+      "frozen_input_sha256": "bf6d7f56c59508273980735f6e3ea4c0a75cdf7a090c834d1a8858f64f38c472",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Wind/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "675014f084799cec1c55d1926b3879c66ce8a7b9e14be5f26d0afa76f43ad153"
+        },
+        "wind_speed": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "ed85d8699c7fbd1286f28e2aa5488ec74a63821d53569bdbaf0bf44cde4f57d0"
+        }
+      }
+    },
+    {
+      "path": "MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2010.nc",
+      "frozen_input_sha256": "aafe027992feaba5f82bd4ac41359ea3d7b10031bbc42a8b7604e4a605e585e8",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWEP/V280/Past/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "d7ae98da629847464aa3dea90d810f6516f4210a2164923ed42d88e013e039b2"
+        },
+        "precipitation": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "353eb0850de2e6d21f6ca430f51aa52369d62864e08ef8eb1f30cb230d83f933"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2010.nc",
+      "frozen_input_sha256": "fde79ca98d96ccc93ef0228d25cc433f2ed44c51f2d677463a60f9f67f896985",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmin/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "d7ae98da629847464aa3dea90d810f6516f4210a2164923ed42d88e013e039b2"
+        },
+        "air_temperature": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "f1eb992cb0a7fd5fd38e103b54d666cb1e780e5dbb815ec850c6a7a3b70a2573"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2010.nc",
+      "frozen_input_sha256": "427a5b2098b4b8fd7e2a887d1f35cd4bbd942fe6d4b331b62a1028c83bec4c83",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmax/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "d7ae98da629847464aa3dea90d810f6516f4210a2164923ed42d88e013e039b2"
+        },
+        "air_temperature": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "36925b969d98a2580a2ceb348abd27d8d07792d85b75db36397897a561936b46"
+        }
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2010.nc",
+      "frozen_input_sha256": "7bacfc320245e45e46e894ee34cf8a1c071a707a5bf511801f81cfd13f6dc857",
+      "changed_global_attributes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Wind/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      },
+      "variables": {
+        "lon": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "a25fa14ba8ef438a01c6bd721eba2230dd2eda9c679843944edcc0ea805eac20"
+        },
+        "lat": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "8d2a28c68c6c4904333736d253c8bbbd5ab6f9bdf5c11d291908cdf625bbca73"
+        },
+        "time": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "fb9c3d6b9191fa1fa0455df590cd9fd1b9c3d1c34f4e941dc7397ff58917f372"
+        },
+        "wind_speed": {
+          "raw_values_equal": true,
+          "all_variable_metadata_equal": true,
+          "sha256": "2c8955b288ae556fa90c39dbe138d3ee970765ea0dd1d816338bc76d9a9ad73f"
+        }
+      }
+    }
+  ],
+  "scope": "Portable copies of v5 inputs; metadata-only changes after the frozen global/cropped numerical comparison.",
+  "model_rerun_performed": false,
+  "reason_no_rerun": "All source dimensions, raw variable bytes and variable attributes are identical; only two non-scientific global provenance path attributes changed."
+}

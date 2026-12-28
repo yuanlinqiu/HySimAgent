@@ -1,0 +1,13 @@
+name: vic-parameter-prep
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - netcdf4>=1.7,<2
+  - numpy>=1.26,<3
+  - xarray>=2024.7
+  - rasterio>=1.3,<2
+  - pyproj>=3.6,<4
+  - setuptools>=68
+  - pip

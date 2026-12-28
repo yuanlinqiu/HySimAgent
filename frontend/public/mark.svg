@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">VIC-RVIC</title>
+  <path fill="#2386ca" d="M2 11h11c4.4 0 7.1 1.9 9.1 5.6l9 16.2-9.5 12.4Z"/>
+  <path fill="#3bb8b2" d="M62 11H50.4c-5.2 0-7.7 2.2-10.2 6.6l-7.6 13.2C43.3 23.5 52 22.5 62 11Z"/>
+  <path fill="#2666be" d="M62 11c-5.1 10.7-16.2 14.7-24.3 22.1C31 39.3 28 46.3 27 54.4c-.4 3.2-2.7 3.9-4.6.6l-4.2-7.3c1.6-7.8 7.1-15.3 14.3-21C42.4 19 52.2 17.8 62 11Z"/>
+</svg>

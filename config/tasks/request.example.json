@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "task": "simulate",
+  "task_id": "my_registered_basin_engineering",
+  "basin": {
+    "comid": 28047166
+  },
+  "period": {
+    "start": "2000-01-01",
+    "end": "2000-01-02"
+  },
+  "time_policy": {
+    "purpose": "engineering",
+    "warmup": null,
+    "evaluation": null
+  },
+  "forcing": {
+    "mode": "run"
+  },
+  "registry": "registry.local.json",
+  "output_root": "${VIC_TASK_OUTPUT_ROOT}",
+  "resources": {
+    "threads": 1,
+    "min_free_gb": 5,
+    "command_timeout_seconds": 3600,
+    "max_task_seconds": 7200,
+    "max_task_gb": 20,
+    "max_file_gb": 5,
+    "max_log_mb": 64,
+    "max_memory_gb": 4,
+    "max_archive_gb": 20,
+    "check_interval_seconds": 1
+  }
+}

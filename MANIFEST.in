@@ -1,0 +1,5 @@
+include src/rvic/LICENSE.txt src/rvic/README.md
+recursive-include src/metsim *.py *.toml *.md *.json LICENSE
+recursive-include src/rvic/clib *.c
+prune src/metsim/build
+global-exclude *.pyc *.nbc *.nbi

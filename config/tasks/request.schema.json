@@ -1,0 +1,438 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VIC registered task",
+  "description": "Shape contract; run_task.py --validate also enforces cross-field dates, registered paths, profiles and environments.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task",
+    "task_id",
+    "basin",
+    "period",
+    "time_policy",
+    "forcing",
+    "registry"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "task": {
+      "enum": [
+        "simulate",
+        "calibrate"
+      ]
+    },
+    "task_id": {
+      "description": "Task directory name under output_root. Use a new identity for a separate experiment.",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,100}$"
+    },
+    "basin": {
+      "description": "The selected outlet COMID and its complete upstream basin; the outlet need not be terminal.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "comid"
+      ],
+      "properties": {
+        "comid": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "string",
+              "pattern": "^[1-9][0-9]*$"
+            }
+          ]
+        }
+      }
+    },
+    "period": {
+      "description": "Complete VIC simulation dates. The runner does not add warmup years or shorten this range.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "registry": {
+      "description": "Explicit registry JSON. Relative paths resolve from this request's directory; runtime notes are not auto-loaded.",
+      "type": "string",
+      "minLength": 1
+    },
+    "station": {
+      "description": "GRDC discharge target within the registered parent basin. Ordinary simulation requires station metadata and a grdc profile, without daily observations. Legacy calibration.station_id remains supported; when both IDs are supplied they must match.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "station_id"],
+      "properties": {
+        "source": {"const": "grdc"},
+        "station_id": {"type": "string", "pattern": "^[0-9]+$"}
+      }
+    },
+    "output_root": {
+      "description": "Task output parent; relative to this request's directory. If omitted, new tasks use the registered results_dir in config/tasks/storage.local.json. The task directory is output_root/task_id.",
+      "type": "string",
+      "minLength": 1
+    },
+    "analysis": {
+      "description": "Optional observed-flow evaluation for simulate/evaluation tasks. The evaluation JSON path resolves from this request; its observation paths resolve from that JSON.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evaluation_config"],
+      "properties": {
+        "evaluation_config": {"type": "string", "minLength": 1}
+      }
+    },
+    "time_policy": {
+      "description": "Declare purpose and warmup/evaluation explicitly. VIC warmup differs from MetSim's 90-day meteorological history.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "purpose",
+        "warmup",
+        "evaluation"
+      ],
+      "properties": {
+        "purpose": {
+          "enum": [
+            "engineering",
+            "evaluation",
+            "calibration"
+          ]
+        },
+        "warmup": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start",
+                "end"
+              ],
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evaluation": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start",
+                "end"
+              ],
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "calibration": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start",
+                "end"
+              ],
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "validation": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "start",
+                "end"
+              ],
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "forcing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "description": "run generates final VIC forcing from prepared ERA5-Land or MSWEP + MSWX meteorology; reuse consumes existing final VIC forcing.",
+          "enum": [
+            "run",
+            "reuse"
+          ]
+        },
+        "prefix": {
+          "description": "Existing final VIC forcing filename prefix for reuse; relative to the request directory, not a daily source archive.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "reuse"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "prefix"
+            ]
+          }
+        }
+      ]
+    },
+    "calibration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "station_id",
+        "missing_observations"
+      ],
+      "properties": {
+        "station_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,172}$"
+        },
+        "missing_observations": {
+          "enum": [
+            "block",
+            "simulate"
+          ]
+        },
+        "archive_root": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "resources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "min_free_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 5
+        },
+        "command_timeout_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 86400
+        },
+        "max_task_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 20
+        },
+        "max_file_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 5
+        },
+        "max_log_mb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 64
+        },
+        "max_task_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 604800
+        },
+        "max_memory_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 4
+        },
+        "max_archive_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 100
+        },
+        "threads": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1
+        },
+        "check_interval_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 10,
+          "default": 1
+        }
+      }
+    },
+    "execution_policy": {
+      "description": "When omitted, normal simulation uses inputs_once and calibration uses full. This controls checks, not scientific acceptance.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checks"
+      ],
+      "properties": {
+        "checks": {
+          "enum": [
+            "inputs_once",
+            "full"
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"required": ["analysis"]},
+      "then": {"properties": {
+        "task": {"const": "simulate"},
+        "time_policy": {"properties": {"purpose": {"const": "evaluation"}}}
+      }}
+    },
+    {"properties": {"calibration": {"properties": {"station_id": {"pattern": "^[0-9]+$"}}}}},
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "calibrate"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "calibration"
+        ],
+        "properties": {
+          "time_policy": {
+            "required": [
+              "calibration",
+              "validation"
+            ],
+            "properties": {
+              "purpose": {
+                "const": "calibration"
+              }
+            }
+          },
+          "execution_policy": {
+            "properties": {
+              "checks": {
+                "const": "full"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "simulate"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "time_policy": {
+            "properties": {
+              "purpose": {
+                "enum": [
+                  "engineering",
+                  "evaluation"
+                ]
+              }
+            }
+          }
+        },
+        "not": {
+          "required": [
+            "calibration"
+          ]
+        }
+      }
+    }
+  ]
+}

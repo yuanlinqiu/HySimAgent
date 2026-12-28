@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vic-parameter-prep"
+version = "0.1.0"
+description = "Read-only VICGlobal subsetting and VIC5 parameter preparation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "netCDF4>=1.7,<2",
+    "numpy>=1.26,<3",
+    "xarray>=2024.7",
+    "rasterio>=1.3,<2",
+    "pyproj>=3.6,<4",
+]
+
+[project.scripts]
+vic-parameter-prep = "vic_parameter_prep.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

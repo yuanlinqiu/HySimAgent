@@ -1,0 +1,10 @@
+# Fill in the endpoint and exact model ID supplied by your chosen provider.
+# For several models on this endpoint, use model = ["first-id", "second-id"].
+base_url = ""
+model = ""
+
+# See docs/configuration/harness.md in the repository for optional per-adapter settings.
+
+# Name of an environment variable available to the launcher process.
+# Keep the value in your local credential environment.
+api_key_env = "VIC_MODEL_API_KEY"

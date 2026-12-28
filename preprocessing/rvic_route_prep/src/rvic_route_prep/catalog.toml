@@ -1,0 +1,35 @@
+[datasets.hydrosheds_v1]
+title = "HydroSHEDS Core v1.1 flow direction"
+kind = "flow_direction"
+pattern = "**/*dir*.tif"
+ftype = "d8"
+supported = true
+recommended = false
+resolution = "3, 15 or 30 arc-second"
+license = "HydroSHEDS license; attribution and redistribution terms apply"
+url = "https://www.hydrosheds.org/hydrosheds-core-downloads"
+notes = "Requires a complete paired basin polygon and native ArcGIS D8/upstream-area rasters for the fixed-basin workflow."
+
+[datasets.hydrography90m]
+title = "Hydrography90m"
+kind = "reference"
+pattern = ""
+ftype = ""
+supported = false
+recommended = false
+resolution = "3 arc-second"
+license = "CC BY-NC 4.0"
+url = "https://hydrography.org/hydrography90m/hydrography90m_layers"
+notes = "Good stream/catchment QA reference, but its published layers are not a drop-in ArcGIS-D8 RVIC source."
+
+[datasets.merit_hydro]
+title = "MERIT Hydro paired flow direction and upstream area"
+kind = "flow_direction"
+pattern = "**/*dir*.tif"
+ftype = "d8"
+supported = true
+recommended = true
+resolution = "3 arc-second geographic raster"
+license = "Use the license supplied with the selected MERIT data distribution."
+url = "https://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_Hydro/"
+notes = "Complete MERIT-Basins upstream polygon and matching outlet reach, paired native ArcGIS D8/upstream area, vector_reach outlet selection, and a geographic 0.1-degree domain."

@@ -1,0 +1,53 @@
+{
+  "status": "historical_result_reuse_not_a_new_run",
+  "station": "BLUMENAU",
+  "grdc_station_id": "3653352",
+  "historical_batch": "formal20_cal_20261128",
+  "selected_results": "formal10_cal_20261130",
+  "logical_task_id": "b4595ac081c949cda85d66d822095ced",
+  "execution_run_id": "f276d7e4c31d4ac2a485474645c355d8",
+  "historical_code_commit": "0c81fbf51bf6fcb388788b327c00d429d3d20259",
+  "historical_code_commit_status": "verified_against_parent_freeze_manifest",
+  "periods": {
+    "warmup": [
+      "2001-01-01",
+      "2002-12-31"
+    ],
+    "calibration": [
+      "2003-01-01",
+      "2010-12-31"
+    ],
+    "validation": [
+      "2011-01-01",
+      "2015-12-31"
+    ]
+  },
+  "source_versions": {
+    "merit_basins": "v01_bugfix1",
+    "merit_hydro": "v1.0.1 official UPA",
+    "merit_dem": "v1.0.3",
+    "vicglobal": "v1.6d",
+    "mswep": "V280",
+    "mswx": "V100"
+  },
+  "grid_degrees": 0.1,
+  "vic_step_hours": 6,
+  "routed_flow_step_days": 1,
+  "observations_included": false,
+  "original_evidence_hashes": {
+    "metrics.json": "960b6117954386e79cd3c989437117b7a27eab9705dec0efdbdab75e9aa9d8af",
+    "parameters.json": "8749abda8de103488826bac1afc979a4cd47234929bd9940b83b32ad9e0cf259",
+    "Q.csv": "038d7fc060ea09c2f90a0856e95dfe2f4f92e4c3313862fb2f4830d47f00c2c0",
+    "calibration.ini": "4f51c6e1dac396512ed4525879215c3d22a8db0518ab7d50f6d56ce21992b1bd",
+    "vic_parameters.nc": "933b365e3579013c0a816d9d8dbdce997d5a2fac6260084458ee2a7e0596ae2b"
+  },
+  "public_flow_columns": [
+    "date",
+    "Q_sim_m3_s"
+  ],
+  "flow_rows": 5478,
+  "simulated_flow_sha256": "1edbd7f2abee19999ce11cb0b7fbce640b517dcad4c0bd78fe193023f70ea0c2",
+  "parent_freeze_sha256": "06062057968c45828d6564f4dc876a47f1f01a495dfd1791845d9cf485233d54",
+  "parameter_context": "parameter-context.json",
+  "parameter_context_sha256": "dea6edf744a79cd6f2b5d436ba747b216083cdc3911aa8048699575621791415"
+}

@@ -1,0 +1,1147 @@
+{
+  "schema_version": 1,
+  "status": "source_subset_values_verified",
+  "package_version": "blumenau_sources_v6",
+  "supersedes_source_subset": "blumenau_sources_v5_terms_candidate",
+  "purpose": "river_network_point_outlet_case",
+  "short_simulation": {
+    "start": "2010-01-01",
+    "end": "2010-03-01"
+  },
+  "meteorology_years": [
+    2009,
+    2010
+  ],
+  "source_subset_bounds": [
+    -50.75,
+    -28.25,
+    -48.3,
+    -26.0
+  ],
+  "source_domain": {
+    "union_bounds": [
+      -50.357083333333335,
+      -27.875416666666663,
+      -48.63791666666667,
+      -26.376249999999995
+    ],
+    "buffer_m": 10000,
+    "projected_buffer_bounds": [
+      -50.46853400598483,
+      -27.958349992141628,
+      -48.526653795047075,
+      -26.293931014112307
+    ],
+    "native_read_margin_pixels": 3,
+    "native": {
+      "direction": {
+        "bounds": [
+          -50.47125,
+          -27.96125,
+          -48.52375,
+          -26.291249999999998
+        ],
+        "shape": [
+          2004,
+          2337
+        ]
+      },
+      "upstream_area": {
+        "bounds": [
+          -50.47125,
+          -27.96125,
+          -48.52375,
+          -26.291249999999998
+        ],
+        "shape": [
+          2004,
+          2337
+        ]
+      }
+    },
+    "dem_window_bounds": [
+      -50.507083333333334,
+      -28.02541666666666,
+      -48.48791666666667,
+      -26.226249999999997
+    ],
+    "netcdf_bounds": [
+      -50.75,
+      -28.25,
+      -48.3,
+      -26.0
+    ]
+  },
+  "files": [
+    {
+      "path": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.dbf",
+      "bytes": 14245,
+      "sha256": "ddf37c301061d3abe8b6155da4838063a4ef5f79c207151fe41930b7687b539e",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "bytes": 1661228,
+      "sha256": "d1ed37006c13eb6cfdc4deaea9d6269afe19fe1cd4c57a572bf94cbe5175e94a",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shx",
+      "bytes": 2732,
+      "sha256": "fafd91ec77f6da22b820d071eb6ccfe246f5fd468f08f9f4ba73178834e9ed3d",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.dbf",
+      "bytes": 103491,
+      "sha256": "ae8e109df7d1deacfaaf2bc7685962e349d3bb6212f343655eb4ed68154850e7",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "bytes": 433548,
+      "sha256": "54cab79ec4f6ba45d5faaf08b2a7635e8f5f7af7da2ee65bafef898db4139802",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shx",
+      "bytes": 2732,
+      "sha256": "0548977c7f34ce68ea1e7692ffb37efe3cca4c17689df1d55ef45476ba7ee9b5",
+      "source": "upstream-data/MERIT/Basins/v01_bugfix1/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+      "features": 329,
+      "geometries_and_attributes_equal_source": true,
+      "terms_component": "MERIT-Basins",
+      "attribution": "ATTRIBUTION.md"
+    },
+    {
+      "path": "MERIT/DEM/s30w050_dem.vrt",
+      "bytes": 597,
+      "sha256": "52cfeb02bf38366047995d05b9e4bdbc9e91f9a51b087be7fd8fac5326458e8a",
+      "terms_component": "MERIT-DEM",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MERIT/DEM/tiles/dem_tif_s30w060/s30w050_dem.tif",
+      "source_layout_preserved": true,
+      "no_resampling": true
+    },
+    {
+      "path": "MERIT/DEM/s30w050_dem_window.tif",
+      "bytes": 12686084,
+      "sha256": "2e1e375b82c6f783c83aac854fab1578606fafe9bbd165160bc38fcf198c3a2a",
+      "terms_component": "MERIT-DEM",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MERIT/DEM/tiles/dem_tif_s30w060/s30w050_dem.tif",
+      "read_window": [
+        0,
+        1468,
+        1817,
+        2164
+      ],
+      "source_layout_preserved": true,
+      "no_resampling": true,
+      "value_hash": "3a27c165e46f0b8b1ce253de56296420525820497a4ead2517783e9a6bff9fa2"
+    },
+    {
+      "path": "MERIT/DEM/s30w055_dem.vrt",
+      "bytes": 598,
+      "sha256": "73f47aa4171db8981625cdda0b4eaee0a400229b6de864d2cfc6ae7558743dfd",
+      "terms_component": "MERIT-DEM",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MERIT/DEM/tiles/dem_tif_s30w060/s30w055_dem.tif",
+      "source_layout_preserved": true,
+      "no_resampling": true
+    },
+    {
+      "path": "MERIT/DEM/s30w055_dem_window.tif",
+      "bytes": 4382480,
+      "sha256": "d30e506d25d5e19b031b2c2bacffd33080372a50678d3bfb14aeda727c4aacdd",
+      "terms_component": "MERIT-DEM",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MERIT/DEM/tiles/dem_tif_s30w060/s30w055_dem.tif",
+      "read_window": [
+        5389,
+        1468,
+        611,
+        2164
+      ],
+      "source_layout_preserved": true,
+      "no_resampling": true,
+      "value_hash": "9c7847ec3373b8cbda1b6a8e01cc2f73f35f39e1cb29a30a92f5a3bf3132f5d0"
+    },
+    {
+      "path": "MERIT/Hydro/direction.tif",
+      "bytes": 1299284,
+      "sha256": "4fd442a5324c0270f794bd7619917ba818b6727fde41d12367db059ecd3e3dcb",
+      "terms_component": "MERIT-Hydro",
+      "attribution": "ATTRIBUTION.md",
+      "source_windows": [
+        {
+          "source": "upstream-data/MERIT/Hydro/v1.0.1/dir_3arcsec/tiles/dir_s30w060/s30w050_dir.tif",
+          "bytes": 3133522,
+          "read_window": [
+            0,
+            1549,
+            1772,
+            2004
+          ],
+          "destination_window": [
+            565,
+            0,
+            1772,
+            2004
+          ],
+          "value_hash": "dcb41b008e76fd1868955d373bb76b4b4e5ff3f2d916d3e8034f42e7b2e4e3ba"
+        },
+        {
+          "source": "upstream-data/MERIT/Hydro/v1.0.1/dir_3arcsec/tiles/dir_s30w060/s30w055_dir.tif",
+          "bytes": 10900616,
+          "read_window": [
+            5435,
+            1549,
+            565,
+            2004
+          ],
+          "destination_window": [
+            0,
+            0,
+            565,
+            2004
+          ],
+          "value_hash": "ec9666cace6232f8cb89162d656f14588c95985b2f05305f3687cc332738bb2f"
+        }
+      ],
+      "value_hash": "206470cee23eee0423a0864a1a4fe7d27aea97278935898664678a48126186d3",
+      "values_equal_source_slice": true,
+      "bounds": [
+        -50.47125,
+        -27.96125,
+        -48.52375,
+        -26.291249999999998
+      ],
+      "shape": [
+        2004,
+        2337
+      ]
+    },
+    {
+      "path": "MERIT/Hydro/upstream_area.tif",
+      "bytes": 6405068,
+      "sha256": "5072e6316f30a0edb86373afce660b44042ee5e11314b80cfb6a217366cdd9a1",
+      "terms_component": "MERIT-Hydro",
+      "attribution": "ATTRIBUTION.md",
+      "source_windows": [
+        {
+          "source": "upstream-data/MERIT/Hydro/v1.0.1/upa_3arcsec/tiles/upa_s30w060/s30w050_upa.tif",
+          "bytes": 12229854,
+          "read_window": [
+            0,
+            1549,
+            1772,
+            2004
+          ],
+          "destination_window": [
+            565,
+            0,
+            1772,
+            2004
+          ],
+          "value_hash": "636e73a5d9da1b74d9cbd0055814f77ff97bba855688b69de70ce0ae71a28f1b"
+        },
+        {
+          "source": "upstream-data/MERIT/Hydro/v1.0.1/upa_3arcsec/tiles/upa_s30w060/s30w055_upa.tif",
+          "bytes": 67978814,
+          "read_window": [
+            5435,
+            1549,
+            565,
+            2004
+          ],
+          "destination_window": [
+            0,
+            0,
+            565,
+            2004
+          ],
+          "value_hash": "d836b1a7266b0cbc9c9f4ee9e334ebac9b37f5498a56a529943a75f3b6599933"
+        }
+      ],
+      "value_hash": "0a5b8a721958df3a48d4885dddaf79ff1d71605ca50efe83f9693f29bbce2485",
+      "values_equal_source_slice": true,
+      "bounds": [
+        -50.47125,
+        -27.96125,
+        -48.52375,
+        -26.291249999999998
+      ],
+      "shape": [
+        2004,
+        2337
+      ]
+    },
+    {
+      "path": "MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2009.nc",
+      "bytes": 347773,
+      "sha256": "c57017b60227563b5ac00b1bd554eb59a4290bb58862004c4fd5ad86ea834363",
+      "terms_component": "MSWEP",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2009.nc",
+      "source_bytes": 1356545466,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "e79892d6da3eb06042f24748ced483ef1ec54463f092bab476a6803fab3e44c1",
+        "precipitation": "c7231c55837e97baa20204a64e6e9ce07cc0af5aaf0feb60a88c8c0fcc280858"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWEP/V280/Past/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2010.nc",
+      "bytes": 345649,
+      "sha256": "7db9ee8d3cbaf6ecde8fdc144f66529beb4b910a18b1a155f07a4f5299ea5dc6",
+      "terms_component": "MSWEP",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWEP/V280/Past/Daily_ByYear/MSWEP_Prec_2010.nc",
+      "source_bytes": 1337455791,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "dfc40c40578f9a9b5aa846c12ee4dcd6966eb54242102c91749256c6089f7cfb",
+        "precipitation": "24100c9543a5966ef2b8dc897ef33c139f4091fa2e7b7aea9c1b2e5592b5e2cc"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWEP/V280/Past/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2009.nc",
+      "bytes": 355468,
+      "sha256": "9ada8ce500ec6db37a53c0ee980abf9b80be5383ea121e2d38958c638b753ce9",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2009.nc",
+      "source_bytes": 1464282704,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "e79892d6da3eb06042f24748ced483ef1ec54463f092bab476a6803fab3e44c1",
+        "air_temperature": "6da76b1b8b0f2c59fb208a5bb6c5edd7bce452030ac0063a60ff0ccb1061a6c1"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmax/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2010.nc",
+      "bytes": 356649,
+      "sha256": "170979a897034cf88712badd107f4bd62f677dd2089ae0bb2fd11ef83af31998",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Tmax/Daily_ByYear/MSWX_Tmax_2010.nc",
+      "source_bytes": 1462396440,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "dfc40c40578f9a9b5aa846c12ee4dcd6966eb54242102c91749256c6089f7cfb",
+        "air_temperature": "7fe5d8052d22f50135350692bb8b923c53d7555b71a5cc695409fe88800dfa19"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmax/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2009.nc",
+      "bytes": 357877,
+      "sha256": "f461411c2c04e49079be20cf7401488719367096f8183b1ca020ae2bb3e6646b",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2009.nc",
+      "source_bytes": 1473716338,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "e79892d6da3eb06042f24748ced483ef1ec54463f092bab476a6803fab3e44c1",
+        "air_temperature": "4225204ee1371584a181bf0248e81916a81c48dffdc5e3bc60a7928d4bbeadd0"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmin/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2010.nc",
+      "bytes": 357863,
+      "sha256": "3944f0fddf3cdd7ddfa9ee7043403ad7576799392c6f3d27eaaf706efbb8be2a",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Tmin/Daily_ByYear/MSWX_Tmin_2010.nc",
+      "source_bytes": 1470657874,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "dfc40c40578f9a9b5aa846c12ee4dcd6966eb54242102c91749256c6089f7cfb",
+        "air_temperature": "520206a0a1601f61201bf456ebf4a82cb9c326d5da2eaf605e0c15060040340d"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Tmin/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2009.nc",
+      "bytes": 397652,
+      "sha256": "ea0ba4d0eb13f5751ae5769c6b7a52d2d88ea24a2dde43d5fbdd95395079a789",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2009.nc",
+      "source_bytes": 1433235263,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "62670aa5f29a5d797b048b3afeb1c102a7dd05f266503c1354273cf07da972ad",
+        "wind_speed": "745f9c898a4dbe70ba59ddf3ae3cfec1581de9749a6ddc2862e7df94751a842a"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Wind/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2010.nc",
+      "bytes": 399777,
+      "sha256": "affd50967cdd0a79de758531dd0d175227d22be283d98d35e4235094fa0c315c",
+      "terms_component": "MSWX",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/MSWX/V100/Past/Wind/Daily_ByYear/MSWX_Wind_2010.nc",
+      "source_bytes": 1432818669,
+      "source_slices": {
+        "lon": [
+          1293,
+          1317
+        ],
+        "lat": [
+          1160,
+          1182
+        ]
+      },
+      "variable_value_hashes": {
+        "lon": "d3cda490adfd7195ddc3b604b016f2e5d00c25d47002517256e4957023582985",
+        "lat": "605229c187cdc72351c7a26a250a8a76eb061c976c0b76533c50f4a839f98cca",
+        "time": "22f8262b8e54117ee83ca30d517d9f4ee14afdeb0a9868f56465ef03ecd94441",
+        "wind_speed": "04c8d288369f0778f9274f07693cce728ce56db96fb594c20821951d70c85b12"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {
+        "annual_source_directory": "upstream-data/MSWX/V100/Past/Wind/Daily",
+        "annual_processing_code": "merge_annual.py (source SHA-256 recorded in annual_processing_code_sha256)"
+      }
+    },
+    {
+      "path": "VICGlobal/samerica/samerica_domain.nc",
+      "bytes": 22596,
+      "sha256": "3a0a1684a7b746a654c82707deb5bd9056bfa5e04bcc2c371a4cbdbb187c1cff",
+      "terms_component": "VICGlobal",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/VICGlobal/parameters_continents/samerica/samerica_domain.nc",
+      "source_bytes": 19980324,
+      "source_slices": {
+        "lon": [
+          655,
+          694
+        ],
+        "lat": [
+          442,
+          478
+        ]
+      },
+      "variable_value_hashes": {
+        "lat": "506f4c99d8f4ce46b8789c41068ae59658192ae1edc04d5472d0d61e58f06b9d",
+        "lon": "3d38c05b09eb8260c9ff7ec5ca30010f9b571b2dabf29775fa4f5e77861929f8",
+        "mask": "e4d2d0c5b0fc2887c9629871a931cb3414f4aab6ecd8feee241a86f478f08051",
+        "frac": "b2ed5374ab541873d8e1ffc59fe8b017bcf3430b7eaf423aa1699a797a177bd5",
+        "area": "a78c198306ea348622f800adca558068f4c8c5ee1618a885cfff12c43a33102b"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {}
+    },
+    {
+      "path": "VICGlobal/samerica/samerica_params.nc",
+      "bytes": 790419,
+      "sha256": "3c01ee532b9db198e0645d8b5537191e07835cdb0a08ed52a29d629775f5f528",
+      "terms_component": "VICGlobal",
+      "attribution": "ATTRIBUTION.md",
+      "source": "upstream-data/VICGlobal/parameters_continents/samerica/samerica_params.nc",
+      "source_bytes": 11479534086,
+      "source_slices": {
+        "lon": [
+          655,
+          694
+        ],
+        "lat": [
+          442,
+          478
+        ]
+      },
+      "variable_value_hashes": {
+        "lat": "506f4c99d8f4ce46b8789c41068ae59658192ae1edc04d5472d0d61e58f06b9d",
+        "lon": "3d38c05b09eb8260c9ff7ec5ca30010f9b571b2dabf29775fa4f5e77861929f8",
+        "layer": "f257bfbbf5efacd8d1c4f9c79d6d86a6a847903532d2b48f8d631f35178d05e7",
+        "snow_band": "864670a082789156d0cc55bd6430690688ae9c9820afb7b66e1a5f7ae9045f3d",
+        "veg_class": "ffb27547f1ab599509bc6067ddf2b7cdde3402ac319ff5061dbc969ad4a22e38",
+        "root_zone": "f257bfbbf5efacd8d1c4f9c79d6d86a6a847903532d2b48f8d631f35178d05e7",
+        "month": "ec7c9c3c2ddf60c6b3b0d499815a565e870356167837cc246c30536a3ab74f94",
+        "mask": "7421d99d8aae8e4f2a01992a04f4988aac60076b9c8ce0b16d4827e250f39f1f",
+        "lons": "7b0cd8f360017c87c679d761877d8bb7e51f03457d379f3d3075d166bb25db4c",
+        "lats": "a386019f167e0290821a7d839d6ef69feb1ae01a4ee37d8c5395e382352eea98",
+        "infilt": "798b59fc7c617f5eeaa53e51186c19619c08e5cce8c3b1d88ec1848f6e327d7f",
+        "Ds": "64d83d099357dee0fda32674f972c3a3de6e5bd65f085082c30f83340f53b717",
+        "Dsmax": "a78d830b2bfb538ef1a02fa46dbf7525e6627cfe2547d67db2a70ab998e0fc6d",
+        "Ws": "e97b218c4ce5cb1eb0a21ed7b8cb81a0a87bf25edd3597b61281c86ad3c6f478",
+        "c": "e683e0586961b0eb79d5eb6e271dbe2537a18395235009de92ed77c007ca8c4e",
+        "elev": "b1c6f9e72dd2185cfdf624bde26999a7649b23206c29325addbefd9f973d9705",
+        "avg_T": "0325634c4b2581309a1731d5d91b3239da3187f2f218b0e04be0979e74cb2630",
+        "dp": "41dfe95a466408f749bb1449cd7a4c7b81028e73a68ed6236627db00ffc63410",
+        "off_gmt": "b9e03cf05fe1a2d543bdc7465816a07754f6dd454838abdf98f7498535477043",
+        "rough": "64d83d099357dee0fda32674f972c3a3de6e5bd65f085082c30f83340f53b717",
+        "snow_rough": "3b48d4bc0ae6a089a89392a38efbd201dfd43368182c81708df54d4b6c8c25b4",
+        "annual_prec": "6a51bb735b88733d589245bbfe611c6b1e0022d62f8645f80611547221f91df3",
+        "July_Tavg": "feb78fc8c38f2ed83265207128447065848cf4c81bafc049012e6ad0b620d1a4",
+        "cellnum": "b0083b90caf6691d4397959df106c48cd12012a065f0aedd1ce42912567b36c9",
+        "run_cell": "e4d2d0c5b0fc2887c9629871a931cb3414f4aab6ecd8feee241a86f478f08051",
+        "gridcell": "1c3da63cda978f3d8d1a43ac607bd6ddef55693b7b59f99ee8be07506b85d093",
+        "fs_active": "f867b482ef6a9e28824bf0e2a2aec640bba49e09332e485e12cfe86d1b3ac62e",
+        "Nveg": "cc32bc931a0377a9bbccc5488e2b599fd4ea9b76fc74c4b8f58c2316484351f6",
+        "overstory": "52da483e0628fbd49f6190c201fc79a3bde8f1e49b78f7be53c8e6eb56fceb71",
+        "expt": "0adee0cec7833fe25a030978e98e5db9a083a42a2ed82de1cef5b1e2a3001c90",
+        "Ksat": "1fa39a6a3780744105a7aa66ab1f609c06379e0de3f280857f25a9242764c41b",
+        "phi_s": "17360d4ca1f5839b56953130576036c2a036b618f603f4817e0139c837befc67",
+        "init_moist": "e85a460eb1e09f95cabb2fa8a7d6c37f31ddd32b0c867a1482abdf615da9fc36",
+        "depth": "ce09c4cfa3dc0532c27155e1ebbdd0e5f0c6f4f65f5ea2062474fffb17796fe5",
+        "bubble": "b8b76b5c6dee70b6d21af25f75bc11cf5e9c0cc0b03ffc66ece804eb926b6867",
+        "quartz": "345721fd775b1e6e2e315c27dbe3c9b3df98b2963bf0f42f7e12c1c57f2f7770",
+        "bulk_density": "229882c9d6673e2d5176e4c84998d71c583a67cea8fbb1ba91b45f98723e0c89",
+        "soil_density": "91ccf8012f4a4fb5cff0ca39613e3cd1b2ea3f61bd77bb775fd1efffe3d4ddfc",
+        "Wcr_FRACT": "6c88c98338c0ffb9758e471427472d4a266e9a38ce31d78c14327de8b5df933e",
+        "Wpwp_FRACT": "1091ea284414377cdfc6fad07686d719307c9b1c094de9f2ca6cb49bd25bd439",
+        "resid_moist": "ac58a0109bd6990539baab7416e3ea4196af9d0a3aa91e5bbec48858e7e07bd2",
+        "AreaFract": "e7bd421db85c327158e9f7654d1012e73f22c2eb6cd556ce11561e7bf015ea20",
+        "elevation": "7ebef3a4762baf6c4095b8fd28091e9120922a2e839609649efbe9d4e01a7cf3",
+        "Pfactor": "e7bd421db85c327158e9f7654d1012e73f22c2eb6cd556ce11561e7bf015ea20",
+        "Cv": "80e475911bbebe758ef4585a81388b63c31b46508e93e095b60ff89d53639d6a",
+        "rarc": "d82d24550ec2fea0ab7f14cacfe9674c6e5823d0248fef1ed0652eb3fdea21d6",
+        "rmin": "ab13641aad5b8074ec190078f4191aae85bc457f1b1291100e49decf7028ef9a",
+        "wind_h": "ae040739d8294919c296bd4862aedc162e94d61de7cf9959dc804345cc6d5bfc",
+        "RGL": "6e27de13ca7e1936bc182d50b915337549080a61df188f010e353d00d5883f05",
+        "rad_atten": "b077eef733c0b6b464bae3fa44c3fc0588332b84fa6b9281beda0bdde45451d8",
+        "wind_atten": "b077eef733c0b6b464bae3fa44c3fc0588332b84fa6b9281beda0bdde45451d8",
+        "trunk_ratio": "22edaf080291fe450b2848bdbda2c6d781ad3e92e679ceb7641c0d9d8d3944df",
+        "root_depth": "555d97913b5ab5d32583fa40e790a89a785603b8f69834260930eb1603aa8c4a",
+        "root_fract": "40aecc6207af998fb250cabad2bf074ec44142a589bcdb4c9daa2cb4e6619ca8",
+        "LAI": "07430495fdf6c46544fc100c091021179aa03191c52be358eb87f0cd3a32e791",
+        "albedo": "f1499ae7c81b25edbf20ef97cd44eede8bf5f6fe5040c04c22698aab04a0a39f",
+        "veg_rough": "c32f83ddb81956cf7960a483c973bdd3df9b431e79f5fa531e01bdaa7204c39a",
+        "displacement": "ffc75d5fb8c3404e1b1becf0ac20c6935679cc8f12f05bdd7b62e3c23d0118a7",
+        "fcanopy": "9b44dd255cb5018e84ff84e4d83be4356081f1ba8cb99f9ae95f7a9d28cb5794"
+      },
+      "values_equal_source_slice": true,
+      "variable_attributes_equal_source": true,
+      "portable_metadata_changes": {}
+    }
+  ],
+  "checks": [
+    {
+      "kind": "vector_subset",
+      "source_partition": "64",
+      "features": 329,
+      "near_station_seed_count": 16,
+      "seed_bbox": [
+        -49.17,
+        -27.02,
+        -48.96,
+        -26.81
+      ],
+      "rule": "Station-envelope source features plus their complete downstream paths and upstream closures; whole geometries and original topology retained. Expanded after the v3 candidate topology audit found a missing downstream reach.",
+      "comids": [
+        64043654,
+        64043705,
+        64047633,
+        64047634,
+        64047635,
+        64047636,
+        64047639,
+        64047641,
+        64047643,
+        64047644,
+        64047646,
+        64047648,
+        64047649,
+        64047653,
+        64047654,
+        64047658,
+        64047661,
+        64047663,
+        64047667,
+        64047671,
+        64047674,
+        64047676,
+        64047681,
+        64047683,
+        64047686,
+        64047693,
+        64047703,
+        64047708,
+        64047712,
+        64047728,
+        64047743,
+        64047757,
+        64047769,
+        64047776,
+        64047786,
+        64047807,
+        64047810,
+        64047816,
+        64047823,
+        64047827,
+        64047838,
+        64047844,
+        64047867,
+        64047876,
+        64047888,
+        64047901,
+        64047956,
+        64047976,
+        64048097,
+        64048106,
+        64048124,
+        64048237,
+        64048273,
+        64048284,
+        64048286,
+        64048288,
+        64048300,
+        64048311,
+        64048319,
+        64048321,
+        64048354,
+        64048372,
+        64048411,
+        64048439,
+        64048446,
+        64048447,
+        64048484,
+        64048491,
+        64048510,
+        64048517,
+        64048541,
+        64048576,
+        64048577,
+        64048597,
+        64048612,
+        64048645,
+        64048648,
+        64048661,
+        64048678,
+        64048694,
+        64048724,
+        64048733,
+        64048765,
+        64048781,
+        64048786,
+        64048791,
+        64048806,
+        64048827,
+        64048842,
+        64048850,
+        64048875,
+        64048907,
+        64048923,
+        64048930,
+        64048939,
+        64048948,
+        64048978,
+        64048981,
+        64048987,
+        64049005,
+        64049034,
+        64049038,
+        64049054,
+        64049071,
+        64049077,
+        64049081,
+        64049155,
+        64049162,
+        64049191,
+        64049205,
+        64049225,
+        64049257,
+        64049264,
+        64049279,
+        64049281,
+        64049300,
+        64049308,
+        64049321,
+        64049354,
+        64049370,
+        64049402,
+        64049465,
+        64049482,
+        64049496,
+        64049510,
+        64049581,
+        64049598,
+        64049611,
+        64049624,
+        64049658,
+        64049662,
+        64049669,
+        64049680,
+        64049750,
+        64049788,
+        64049796,
+        64049846,
+        64049874,
+        64049940,
+        64049958,
+        64049964,
+        64049998,
+        64050006,
+        64050019,
+        64050045,
+        64050057,
+        64050069,
+        64050103,
+        64050110,
+        64050120,
+        64050126,
+        64050146,
+        64050166,
+        64050168,
+        64050176,
+        64050195,
+        64050201,
+        64050208,
+        64050209,
+        64050223,
+        64050232,
+        64050273,
+        64050278,
+        64050290,
+        64050291,
+        64050306,
+        64050333,
+        64050347,
+        64050711,
+        64050790,
+        64050795,
+        64050914,
+        64051018,
+        64051060,
+        64051078,
+        64051114,
+        64051203,
+        64051331,
+        64051355,
+        64051382,
+        64051399,
+        64051410,
+        64051433,
+        64051452,
+        64051456,
+        64051499,
+        64051500,
+        64051534,
+        64051553,
+        64051560,
+        64051565,
+        64051602,
+        64051669,
+        64051700,
+        64051709,
+        64051727,
+        64051728,
+        64051760,
+        64051786,
+        64051797,
+        64051837,
+        64051853,
+        64051934,
+        64051989,
+        64051992,
+        64051999,
+        64052012,
+        64052042,
+        64052077,
+        64052091,
+        64052108,
+        64052127,
+        64052152,
+        64052165,
+        64052172,
+        64052185,
+        64052209,
+        64052226,
+        64052244,
+        64052255,
+        64052260,
+        64052262,
+        64052296,
+        64052297,
+        64052306,
+        64052311,
+        64052318,
+        64052319,
+        64052337,
+        64052386,
+        64052391,
+        64052396,
+        64052410,
+        64052423,
+        64052434,
+        64052437,
+        64052445,
+        64052446,
+        64052465,
+        64052480,
+        64052482,
+        64052484,
+        64052485,
+        64052489,
+        64052502,
+        64052522,
+        64052536,
+        64052564,
+        64052577,
+        64052587,
+        64052600,
+        64052654,
+        64052657,
+        64052672,
+        64052675,
+        64052692,
+        64052699,
+        64052726,
+        64052727,
+        64052746,
+        64052764,
+        64052765,
+        64052772,
+        64052775,
+        64052801,
+        64052814,
+        64052820,
+        64052846,
+        64052851,
+        64052870,
+        64052874,
+        64052901,
+        64052931,
+        64052966,
+        64052970,
+        64052975,
+        64052985,
+        64052997,
+        64053005,
+        64053006,
+        64053008,
+        64053014,
+        64053023,
+        64053058,
+        64053070,
+        64053080,
+        64053088,
+        64053095,
+        64053099,
+        64053102,
+        64053110,
+        64053119,
+        64053122,
+        64053140,
+        64053148,
+        64053178,
+        64053217,
+        64053242,
+        64053246,
+        64053264,
+        64053266,
+        64053271,
+        64053299,
+        64053308,
+        64053332,
+        64053334,
+        64053335,
+        64053336,
+        64053339,
+        64053344,
+        64053345,
+        64053349,
+        64053354,
+        64053384,
+        64053402,
+        64053404,
+        64053436,
+        64053446,
+        64053457,
+        64053502,
+        64053558,
+        64053561,
+        64053576,
+        64053581,
+        64053585,
+        64053674,
+        64053675,
+        64053694,
+        64053703
+      ],
+      "outputs": [
+        "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+        "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp"
+      ],
+      "historical_selected_comid_is_not_prescribed_to_new_agent": true
+    },
+    {
+      "kind": "global_vector_comparison",
+      "layers": [
+        {
+          "file": "MERIT/Basins/pfaf_level_02/riv_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+          "features": 329,
+          "properties": 15,
+          "all_fields_equal": true,
+          "exact_geometry_after_canonical_ordering": true,
+          "exact_geometry_in_original_serialized_order": 329,
+          "ordering_difference_comids": [],
+          "coordinates_tolerance": 0
+        },
+        {
+          "file": "MERIT/Basins/pfaf_level_02/cat_pfaf_64_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+          "features": 329,
+          "properties": 2,
+          "all_fields_equal": true,
+          "exact_geometry_after_canonical_ordering": true,
+          "exact_geometry_in_original_serialized_order": 326,
+          "ordering_difference_comids": [
+            64049281,
+            64048273,
+            64047712
+          ],
+          "coordinates_tolerance": 0
+        }
+      ]
+    },
+    {
+      "kind": "native_raster_source_windows",
+      "direction_and_upstream_area_no_resampling": true,
+      "independent_reopen_exact": true,
+      "dem_virtual_tiles_preserve_source_grid": true
+    },
+    {
+      "kind": "netcdf_source_slices",
+      "datasets": 10,
+      "raw_values_exact": true,
+      "variable_metadata_exact": true
+    }
+  ],
+  "total_bytes": 30724110,
+  "component_terms": {
+    "MERIT-Basins": {
+      "version": "v07_Basins_v01_bugfix1, partition 64",
+      "producer_branch": "unresolved",
+      "conditional_terms": [
+        {
+          "when": "Contributor-produced data/content",
+          "license": "CC-BY-NC-SA-4.0",
+          "text": "LICENSES/CC-BY-NC-SA-4.0.txt",
+          "adaptation_terms": "Where the CC branch applies and this subset constitutes adapted material, the HySimAgent adaptation is under CC BY-NC-SA 4.0."
+        },
+        {
+          "when": "UCSD/CW3E-produced data/content",
+          "license": "UCSD provider notice",
+          "text": "LICENSES/UCSD-NOTICE.txt"
+        }
+      ],
+      "recipient_choice": false,
+      "combined_license_created": false,
+      "source_url": "https://www.reachhydro.org/home/params/merit-basins"
+    },
+    "MERIT-Hydro": {
+      "version": "v1.0.1",
+      "selected_license": "CC-BY-NC-4.0",
+      "text": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_url": "https://global-hydrodynamics.github.io/MERIT_Hydro/"
+    },
+    "MERIT-DEM": {
+      "version": "v1.0.3",
+      "selected_license": "CC-BY-NC-4.0",
+      "text": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_url": "https://global-hydrodynamics.github.io/MERIT_DEM/"
+    },
+    "VICGlobal": {
+      "version": "v1.6d",
+      "license": "CC-BY-4.0",
+      "text": "LICENSES/CC-BY-4.0.txt",
+      "source_url": "https://zenodo.org/records/5038653"
+    },
+    "MSWEP": {
+      "version": "V280/v2.8",
+      "license": "CC-BY-NC-4.0",
+      "text": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_url": "https://www.gloh2o.org/"
+    },
+    "MSWX": {
+      "version": "V100",
+      "license": "CC-BY-NC-4.0",
+      "text": "LICENSES/CC-BY-NC-4.0.txt",
+      "source_url": "https://www.gloh2o.org/mswx/"
+    }
+  },
+  "acceptance_scope": "Source-subset verification. Runtime and model comparisons are tracked separately by case configuration and outlet."
+}

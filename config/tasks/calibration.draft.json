@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "task": "calibrate",
+  "task_id": null,
+  "basin": {
+    "comid": null
+  },
+  "period": {
+    "start": null,
+    "end": null
+  },
+  "time_policy": {
+    "purpose": "calibration",
+    "warmup": {
+      "start": null,
+      "end": null
+    },
+    "evaluation": {
+      "start": null,
+      "end": null
+    },
+    "calibration": {
+      "start": null,
+      "end": null
+    },
+    "validation": null
+  },
+  "forcing": {
+    "mode": "reuse",
+    "prefix": null
+  },
+  "registry": null,
+  "output_root": null,
+  "calibration": {
+    "station_id": null,
+    "algorithm": "cmaes",
+    "missing_observations": "block"
+  }
+}

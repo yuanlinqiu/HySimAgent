@@ -1,0 +1,42 @@
+{
+  "source": "metrics.json",
+  "source_sha256": "960b6117954386e79cd3c989437117b7a27eab9705dec0efdbdab75e9aa9d8af",
+  "scope": "Reconstruction from reported historical components, not independent rescoring",
+  "periods": {
+    "calibration": {
+      "kge_reconstructed": 0.6425647039562785,
+      "squared_distance_components": {
+        "correlation": 0.08236983274392423,
+        "variability_ratio": 0.0014461759511211411,
+        "mean_ratio": 0.04394398216281742
+      },
+      "squared_distance_share_percent": {
+        "correlation": 64.4723220398187,
+        "variability_ratio": 1.1319474441181352,
+        "mean_ratio": 34.39573051606316
+      },
+      "volume_bias_percent_from_beta": -20.962819982725943
+    },
+    "validation": {
+      "kge_reconstructed": 0.6608418294781604,
+      "squared_distance_components": {
+        "correlation": 0.03421282815095513,
+        "variability_ratio": 0.054104318465066296,
+        "mean_ratio": 0.026711118015699847
+      },
+      "squared_distance_share_percent": {
+        "correlation": 29.742975137886482,
+        "variability_ratio": 47.03567304808837,
+        "mean_ratio": 23.22135181402514
+      },
+      "volume_bias_percent_from_beta": -16.343536341838583
+    }
+  },
+  "parameter_context_sha256": "dea6edf744a79cd6f2b5d436ba747b216083cdc3911aa8048699575621791415",
+  "parameter_diagnostics": {
+    "D3_above_lower_bound_m": 0.005783479669738134,
+    "D3_position_within_search_interval_percent": 0.2891739834869067,
+    "ARNO_transition_potential_rate_mm_day": 14.245694374401538,
+    "total_soil_thickness_m": 1.1635212664567909
+  }
+}

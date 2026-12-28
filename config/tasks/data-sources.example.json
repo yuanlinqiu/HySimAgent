@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "spatial": {
+    "merit_root": "/path/to/MERIT-Basins/pfaf_level_02",
+    "crs_if_missing": null,
+    "missing_crs_reason": null,
+    "grdc_stations": "/path/to/GRDC/index/stations.csv",
+    "station_reference_areas": null
+  },
+  "sources": {
+    "hydro": {
+      "direction": "/path/to/MERIT-Hydro/direction",
+      "direction_pattern": "**/*.tif",
+      "upstream_area": "/path/to/MERIT-Hydro/v1.0.1/upa_3arcsec/tiles",
+      "upstream_area_pattern": "upa_*/*_upa.tif",
+      "area_provenance": "official",
+      "area_units": "km2"
+    },
+    "merit_dem": {
+      "root": "/path/to/MERIT-DEM",
+      "pattern": "dem_tif_*/*_dem.tif"
+    }
+  },
+  "vicglobal_profile": "../../.venv/runtime.vic-parameter-prep.local.json",
+  "meteorology": {
+    "era5land-hourly": {
+      "sources": {
+        "era5land": {
+          "root": "/path/to/ERA5-Land/global_hourly",
+          "file_pattern": "{variable}/era5land_{variable}_{year:04d}{month:02d}.nc"
+        }
+      },
+      "data_versions": {
+        "era5land": "REPLACE_WITH_REGISTERED_ERA5LAND_SNAPSHOT"
+      }
+    },
+    "era5land-daily": {
+      "sources": {
+        "era5land": {
+          "root": "/path/to/ERA5-Land/daily",
+          "temporal_mode": "daily",
+          "precipitation_mode": "daily_total",
+          "file_pattern": "{variable}/{variable}_{year:04d}.nc",
+          "tp_file_pattern": "total_precipitation/total_precipitation_{year:04d}.nc",
+          "tmin_file_pattern": "2m_temperature_min/2m_temperature_min_{year:04d}.nc",
+          "tmax_file_pattern": "2m_temperature_max/2m_temperature_max_{year:04d}.nc",
+          "wind_file_pattern": "10m_wind_speed/10m_wind_speed_{year:04d}.nc"
+        }
+      },
+      "data_versions": {
+        "era5land": "REPLACE_WITH_REGISTERED_ERA5LAND_SNAPSHOT"
+      }
+    },
+    "mswep-mswx-daily": {
+      "sources": {
+        "mswep_mswx": {
+          "dataset": "mswep_mswx",
+          "root": "/path/to/shared/read-only/weather",
+          "temporal_mode": "daily",
+          "precipitation_mode": "daily_total",
+          "time_basis": "utc",
+          "day_boundary_hour": 0,
+          "allow_metadata_override": false,
+          "gap_fill": "error",
+          "tp_file_pattern": "MSWEP/V280/Past/Daily/{year:04d}{doy:03d}.nc",
+          "tmin_file_pattern": "MSWX/V100/Past/Tmin/Daily/{year:04d}{doy:03d}.nc",
+          "tmax_file_pattern": "MSWX/V100/Past/Tmax/Daily/{year:04d}{doy:03d}.nc",
+          "wind_file_pattern": "MSWX/V100/Past/Wind/Daily/{year:04d}{doy:03d}.nc",
+          "file_layout": "daily"
+        }
+      },
+      "data_versions": {
+        "mswep": "REPLACE_WITH_REGISTERED_LOCAL_MSWEP_V280_SNAPSHOT",
+        "mswx": "REPLACE_WITH_REGISTERED_LOCAL_MSWX_V100_SNAPSHOT"
+      }
+    },
+    "mswep-mswx-yearly": {
+      "sources": {
+        "mswep_mswx": {
+          "dataset": "mswep_mswx",
+          "root": "/path/to/MSWEP/V280/Past/Daily_ByYear",
+          "mswx_root": "/path/to/MSWX/V100/Past",
+          "mswep_version": "V280",
+          "mswx_version": "V100",
+          "file_layout": "yearly",
+          "file_pattern": "MSWEP_Prec_{year:04d}.nc",
+          "temporal_mode": "daily",
+          "precipitation_mode": "daily_total",
+          "time_basis": "utc",
+          "day_boundary_hour": 0,
+          "time_reference": "UTC",
+          "time_reference_source": "REPLACE_WITH_THE_UTC_DAY_BASIS_FOR_THIS_REGISTERED_ANNUAL_ARCHIVE",
+          "allow_metadata_override": false,
+          "gap_fill": "error"
+        }
+      },
+      "data_versions": {
+        "mswep": "REPLACE_WITH_REGISTERED_LOCAL_MSWEP_V280_SNAPSHOT",
+        "mswx": "REPLACE_WITH_REGISTERED_LOCAL_MSWX_V100_SNAPSHOT"
+      }
+    }
+  },
+  "data_versions": {
+    "merit_basins": "REPLACE_WITH_REGISTERED_MERIT_BASINS_SNAPSHOT",
+    "routing": "REPLACE_WITH_REGISTERED_MERIT_HYDRO_SNAPSHOT",
+    "vicglobal": "REPLACE_WITH_REGISTERED_VICGLOBAL_SNAPSHOT",
+    "merit_dem": "REPLACE_WITH_REGISTERED_MERIT_DEM_SNAPSHOT",
+    "grdc": "REPLACE_WITH_REGISTERED_GRDC_SNAPSHOT"
+  },
+  "calibration": {
+    "observation_roots": [
+      "/path/to/observations"
+    ]
+  }
+}

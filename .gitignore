@@ -1,0 +1,178 @@
+# Python caches and packaging
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local regression tests; publish only the focused portable regression suite.
+/tests/*
+!/tests/README.md
+!/tests/workflow/
+!/tests/calibration/
+!/tests/models/
+!/tests/orchestration/
+/tests/*/*
+!/tests/workflow/fixtures/
+/tests/workflow/fixtures/*
+!/tests/workflow/fixtures/basin.ini
+!/tests/workflow/test_forcing_publication.py
+!/tests/workflow/test_model_templates.py
+!/tests/workflow/test_local_workflow.py
+!/tests/models/test_model_sources.py
+!/tests/models/test_rvic_restart.py
+!/tests/models/test_metsim_vic_output.py
+!/tests/models/test_rvic_vic_input.py
+!/tests/workflow/test_vic_io_workflow.py
+!/tests/calibration/test_calibration_station_routing.py
+!/tests/calibration/test_custom_station_calibration.py
+!/tests/calibration/test_d8_station_calibration.py
+!/tests/orchestration/test_station_task.py
+!/tests/orchestration/test_config_inspection.py
+!/tests/orchestration/test_storage_registration.py
+!/tests/orchestration/test_analysis_configuration.py
+!/tests/orchestration/test_vrt_sources.py
+!/tests/orchestration/test_meteorology_reporting.py
+!/tests/workflow/test_flow_evaluation.py
+!/tests/workflow/test_result_analysis.py
+!/tests/calibration/test_calibration_recovery.py
+!/tests/calibration/test_parallel_sceua.py
+!/tests/calibration/test_native_initial_water.py
+!/tests/calibration/test_image_parameter_defaults.py
+/preprocessing/*/tests/
+!/preprocessing/vic_parameter_prep/tests/
+/preprocessing/vic_parameter_prep/tests/*
+!/preprocessing/vic_parameter_prep/tests/test_image_defaults.py
+!/preprocessing/met_forcing_prep/tests/
+/preprocessing/met_forcing_prep/tests/*
+!/preprocessing/met_forcing_prep/tests/test_precomputed_daily.py
+!/preprocessing/met_forcing_prep/tests/test_mswep_mswx.py
+!/preprocessing/rvic_route_prep/tests/
+/preprocessing/rvic_route_prep/tests/*
+!/preprocessing/rvic_route_prep/tests/test_input_preparation.py
+!/preprocessing/rvic_route_prep/tests/test_grdc_station_parameters.py
+!/preprocessing/rvic_route_prep/tests/test_grdc_search_window.py
+!/preprocessing/rvic_route_prep/tests/test_custom_merit.py
+!/preprocessing/rvic_route_prep/tests/test_custom_merit_routing.py
+!/preprocessing/rvic_route_prep/tests/test_station_preparation.py
+!/preprocessing/rvic_route_prep/tests/test_native_direction.py
+/scripts/orchestration/tests/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Native build outputs
+build/
+dist/
+*.so
+*.o
+
+# Runtime outputs
+backend/.cache/
+logs/
+/result/*
+!/result/.gitkeep
+*.log
+*.log.tar
+
+# Local data
+obs/
+
+# Local forcing data. These are large external inputs and must not be managed
+# by git, otherwise pulls/resets can replace local source data.
+forcings
+forcings/
+
+# Historical standalone input layout; active inputs are configured explicitly.
+/parameters/
+
+# Isolated preprocessing candidates and reports
+preprocessing/**/outputs/
+
+# Local editor and agent state
+.vscode/
+.agents/
+!/.agents/
+/.agents/*
+!/.agents/prompts/
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/model-run-diagnostics/
+!/.agents/skills/hydrological-knowledge/
+!/.agents/skills/basin-modeling/
+.codex/
+AGENTS.md
+!/AGENTS.md
+.bootstrap_backups/
+
+# Calibration/runtime scratch state
+*.tmp
+*.bak
+*.calib_backup
+cma_state.pkl
+*.swp
+
+# Local archived experimental workflows
+/etc/
+
+# Portable script guides; other documentation and detailed reports stay local.
+/docs/*
+!/docs/README.md
+!/docs/assets/
+!/docs/results-analysis.md
+!/docs/orchestration/
+!/docs/calibration/
+!/docs/diagnostics/
+!/docs/setup/
+!/docs/configuration/
+/docs/*/*
+!/docs/assets/blumenau-workbench.png
+!/docs/assets/workbench-interface.png
+!/docs/assets/hysimagent-workflow.png
+!/docs/assets/LICENSE-LobeHub.txt
+!/docs/assets/blumenau-hydrograph.png
+!/docs/assets/hysimagent-wordmark-dark.png
+!/docs/setup/FIRST_RUN.md
+!/docs/setup/bootstrap.md
+!/docs/setup/local-inputs.md
+!/docs/configuration/basins.md
+!/docs/configuration/harness.md
+!/docs/orchestration/README.md
+!/docs/orchestration/INPUT_PREPARATION.md
+!/docs/orchestration/HARNESS.md
+!/docs/orchestration/WORKBENCH.md
+!/docs/calibration/README.md
+
+# Machine-specific preprocessing cases.
+/preprocessing/*/configs/*.local.ini
+
+# Detailed preprocessing reports are local and created only when needed.
+/preprocessing/*/docs/
+
+# Machine-specific prepared simulation cases.
+/config/workflow/*.local.ini
+
+# Machine-specific unified task requests and data registries.
+/config/tasks/*.local.json
+
+# Machine-specific calibration cases.
+/config/calibration/*.local.ini
+
+# Machine-specific observation evaluation configurations.
+/config/analysis/*.local.json
+
+# Machine-specific diagnostic roots; portable registry is config/diagnostics.json.
+/config/diagnostics.local.json
+!/docs/diagnostics/EVIDENCE.md
+
+# User-approved, frozen handoff evidence; scope this exception to one package.
+!/docs/handoffs/
+/docs/handoffs/*
+!/docs/handoffs/shared_backend_20261117/
+!/docs/handoffs/shared_backend_20261117/**

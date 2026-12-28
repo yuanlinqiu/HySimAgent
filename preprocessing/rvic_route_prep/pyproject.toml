@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vic-rvic-route-prep"
+version = "0.2.0"
+description = "Published-basin geographic grids and validated RVIC routing parameters"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "netCDF4>=1.7,<2",
+    "numpy>=2,<3",
+    "pyflwdir>=0.5.12,<0.6",
+    "rasterio>=1.4,<2",
+    "pyproj>=3.6,<4",
+    "shapely>=2,<3",
+    "pyogrio>=0.9,<1",
+    "networkx>=3.2,<4",
+    "matplotlib>=3.8,<4",
+]
+
+[project.scripts]
+rvic-route-prep = "rvic_route_prep.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rvic_route_prep = ["catalog.toml"]

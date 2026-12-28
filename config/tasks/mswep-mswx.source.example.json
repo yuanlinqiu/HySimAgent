@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "mswep_mswx": {
+      "dataset": "mswep_mswx",
+      "root": "/path/to/MSWEP/V280/Past/Daily_ByYear",
+      "mswx_root": "/path/to/MSWX/V100/Past",
+      "mswep_version": "V280",
+      "mswx_version": "V100",
+      "file_layout": "yearly",
+      "file_pattern": "MSWEP_Prec_{year:04d}.nc",
+      "temporal_mode": "daily",
+      "precipitation_mode": "daily_total",
+      "time_basis": "utc",
+      "day_boundary_hour": 0,
+      "time_reference": "UTC",
+      "time_reference_source": "REPLACE_WITH_THE_UTC_DAY_BASIS_FOR_THIS_REGISTERED_ANNUAL_ARCHIVE",
+      "allow_metadata_override": false,
+      "gap_fill": "error"
+    }
+  },
+  "data_versions": {
+    "mswep": "REPLACE_WITH_REGISTERED_LOCAL_MSWEP_V280_SNAPSHOT",
+    "mswx": "REPLACE_WITH_REGISTERED_LOCAL_MSWX_V100_SNAPSHOT"
+  }
+}

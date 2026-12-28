@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "mswep_mswx": {
+      "dataset": "mswep_mswx",
+      "root": "/path/to/shared/read-only/weather",
+      "temporal_mode": "daily",
+      "precipitation_mode": "daily_total",
+      "time_basis": "utc",
+      "day_boundary_hour": 0,
+      "allow_metadata_override": false,
+      "gap_fill": "error",
+      "tp_file_pattern": "MSWEP/V280/Past/Daily/{year:04d}{doy:03d}.nc",
+      "tmin_file_pattern": "MSWX/V100/Past/Tmin/Daily/{year:04d}{doy:03d}.nc",
+      "tmax_file_pattern": "MSWX/V100/Past/Tmax/Daily/{year:04d}{doy:03d}.nc",
+      "wind_file_pattern": "MSWX/V100/Past/Wind/Daily/{year:04d}{doy:03d}.nc",
+      "file_layout": "daily"
+    }
+  },
+  "data_versions": {
+    "mswep": "REPLACE_WITH_REGISTERED_LOCAL_MSWEP_V280_SNAPSHOT",
+    "mswx": "REPLACE_WITH_REGISTERED_LOCAL_MSWX_V100_SNAPSHOT"
+  }
+}

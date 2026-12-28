@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "historical_product_commit": "0c81fbf51bf6fcb388788b327c00d429d3d20259",
+  "parameters": {
+    "infilt": {
+      "value": 0.17460669508604562,
+      "unit": "1",
+      "definition": "Dimensionless shape parameter for the variable infiltration curve.",
+      "historical_search_bounds": [
+        0.001,
+        0.4
+      ],
+      "variable": "infilt",
+      "scope": "One calibrated value applied uniformly to all active basin cells"
+    },
+    "Ds": {
+      "value": 0.7105475931888948,
+      "unit": "1",
+      "definition": "Baseflow rate fraction at the transition to the nonlinear ARNO branch.",
+      "historical_search_bounds": [
+        0.001,
+        1.0
+      ],
+      "variable": "Ds",
+      "scope": "One calibrated value applied uniformly to all active basin cells"
+    },
+    "Dsmax": {
+      "value": 20.048895402583405,
+      "unit": "mm/day",
+      "definition": "Maximum baseflow rate per unit land area in the ARNO formulation.",
+      "historical_search_bounds": [
+        0.01,
+        30.0
+      ],
+      "variable": "Dsmax",
+      "scope": "One calibrated value applied uniformly to all active basin cells"
+    },
+    "Ws": {
+      "value": 0.942197307300494,
+      "unit": "1",
+      "definition": "Relative lower-layer soil-water threshold for the nonlinear ARNO branch.",
+      "historical_search_bounds": [
+        0.01,
+        0.99
+      ],
+      "variable": "Ws",
+      "scope": "One calibrated value applied uniformly to all active basin cells"
+    },
+    "D2": {
+      "value": 0.5577377867870528,
+      "unit": "m",
+      "definition": "Thickness of the second soil layer, not cumulative depth.",
+      "historical_search_bounds": [
+        0.05,
+        1.0
+      ],
+      "variable": "depth",
+      "scope": "One calibrated value applied uniformly to all active basin cells",
+      "zero_based_layer_index": 1,
+      "one_based_soil_layer": 2
+    },
+    "D3": {
+      "value": 0.5057834796697381,
+      "unit": "m",
+      "definition": "Thickness of the third soil layer, not cumulative depth.",
+      "historical_search_bounds": [
+        0.5,
+        2.5
+      ],
+      "variable": "depth",
+      "scope": "One calibrated value applied uniformly to all active basin cells",
+      "zero_based_layer_index": 2,
+      "one_based_soil_layer": 3
+    }
+  },
+  "soil_layers": {
+    "D1": {
+      "variable": "depth",
+      "zero_based_layer_index": 0,
+      "unit": "m",
+      "active_cell_min": 0.1,
+      "active_cell_max": 0.1,
+      "calibrated": false,
+      "description": "The first-layer source thickness was retained; D1 is not a searched parameter."
+    },
+    "total_soil_thickness_m": 1.1635212664567909,
+    "active_cell_count": 145,
+    "inactive_cells": "Excluded from parameter range checks; they retain source values."
+  },
+  "baseflow_formulation": "ARNO",
+  "D2_D3_naming_note": "D2 and D3 here are soil-layer thickness labels in calibration.ini, not the alternate NIJSSEN2001 baseflow coefficients with the same names.",
+  "parameter_file_units_note": "The historical parameter NetCDF variables do not include unit attributes. Units are taken from the VIC image-driver definitions and checked against the installed VIC 5.1.0 source header; they are not inferred from the search bounds.",
+  "historical_constraints": {
+    "arno_shape": "convex",
+    "max_draws": 10000,
+    "note": "The listed ranges are the actual frozen search bounds, not a claim that every point in their Cartesian product was feasible. The historical constraints.py also enforces ARNO/soil/native-state/root-profile legality on the storage-precision values."
+  },
+  "depth_change_initial_moisture": "For changed depth layers, init_moist is scaled by new_depth/source_depth, preserving the source volumetric moisture; D1 is unchanged.",
+  "source_evidence": {
+    "calibration.ini_sha256": "4f51c6e1dac396512ed4525879215c3d22a8db0518ab7d50f6d56ce21992b1bd",
+    "final/vic_parameters.nc_sha256": "933b365e3579013c0a816d9d8dbdce997d5a2fac6260084458ee2a7e0596ae2b",
+    "historical_code_file_sha256": {
+      "scripts/calibration/parameter_fields.py": "0fc8abc6fa018fd8c0aa4b301122a31caa61ff6e1039f626fbd8f6ef98069b6e",
+      "scripts/calibration/model.py": "fe27ac0fe9d50f1007cff7cd6524206e1436e75e409a906b7ad4170049e223b5",
+      "scripts/calibration/constraints.py": "0aecc64769ad44d64f6a2d05421613488dad14915866d8d6165c801b0791fb74"
+    },
+    "VIC_5.1.0_vic_def.h_sha256": "de338d2cb0c05f7233d502b7638e9f0dcdce1381090e3f4b3e647739e30e4161"
+  },
+  "unit_definition_reference": "https://vic.readthedocs.io/en/vic.5.0.0/Documentation/Drivers/Image/Params/"
+}

@@ -1,0 +1,33 @@
+# =========================================================================== #
+# rvic: VIC5-rvic normal simulation environment.
+#
+# Purpose:
+#   Run local VIC/RVIC simulations.
+#   Includes the local RVIC 1.1.1 patches for NumPy 2.x and cftime compatibility.
+#
+# Create:
+#   conda env create --prefix "$PWD/.venv/rvic" -f environment.yml
+#
+# Update:
+#   conda env update --prefix "$PWD/.venv/rvic" -f environment.yml --prune
+# Install the checkout separately with pip --no-deps --no-build-isolation -e .
+# Keep Python 3.9 to match the accepted RVIC runtime and compiled C extension.
+# =========================================================================== #
+name: rvic
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9
+  - numpy=2.0.2
+  - scipy=1.13.1
+  - netcdf4=1.7.2
+  - cftime
+  - xarray=2024.7.0
+  - pandas=2.3.1
+  - matplotlib=3.9.4
+  - cdo=2.5.0
+  - gcc_linux-64
+  - setuptools>=64
+  - pytest>=8,<9
+  - pip

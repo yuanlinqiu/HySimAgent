@@ -1,0 +1,18 @@
+{
+  "task_name": "BLUMENAU short deployment check",
+  "purpose": "engineering",
+  "space": {
+    "extraction_mode": "merit",
+    "outlet_mode": "point",
+    "name": "BLUMENAU (GRDC 3653352)",
+    "longitude": -49.0653,
+    "latitude": -26.9181,
+    "reference_area_km2": 11803.0,
+    "snap_radius_m": 5000.0,
+    "minimum_channel_area_km2": 1.0
+  },
+  "period": {
+    "start": "2010-01-01",
+    "end": "2010-03-01"
+  }
+}

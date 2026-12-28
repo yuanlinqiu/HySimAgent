@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "record_type": "configuration_catalog",
+  "path_base": "repository_root",
+  "guide": "docs/orchestration/README.md#configuration-inspection",
+  "scope": "Configuration discovery; owners remain responsible for parsing and validation. This is not a run or artifact inventory.",
+  "documents": {
+    "task_request": {
+      "role": "editable_input",
+      "template": "config/tasks/request.example.json",
+      "schema": "config/tasks/request.schema.json",
+      "owner": "scripts/orchestration/request.py:normalize",
+      "entrypoint": "scripts/orchestration/run_task.py",
+      "inspect_arguments": ["--request", "REQUEST_JSON", "--inspect"],
+      "validation_arguments": ["--request", "REQUEST_JSON", "--validate"],
+      "path_base": "request_json_directory",
+      "controls": ["task", "task_id", "basin.comid", "station", "period", "time_policy", "forcing", "registry", "output_root", "resources", "execution_policy"]
+    },
+    "registry": {
+      "role": "editable_input",
+      "template": "config/tasks/registry.example.json",
+      "owner": "scripts/orchestration/request.py:normalize",
+      "path_base": "registry_json_directory",
+      "consumed_via": "task_request.registry",
+      "controls": ["basins[COMID] profiles", "runtime", "templates", "vicglobal_root", "data_versions", "source_verification"],
+      "inspection": "Inspect a task request selecting the intended COMID; the registry alone does not specify a task."
+    },
+    "data_sources": {
+      "role": "editable_input",
+      "template": "config/tasks/data-sources.example.json",
+      "location_pattern": "config/tasks/data-sources.local.json",
+      "owner": "scripts/orchestration/data_sources.py:load_data_sources",
+      "path_base": "data_sources_json_directory",
+      "guide": "docs/configuration/basins.md#raw-source-registration"
+    },
+    "storage_registration": {
+      "role": "editable_input",
+      "template": "config/tasks/storage.example.json",
+      "location_pattern": "config/tasks/storage.local.json",
+      "owner": "scripts/orchestration/storage_registration.py:load_storage",
+      "entrypoint": "scripts/orchestration/storage_registration.py",
+      "path_base": "storage_root",
+      "guide": "docs/configuration/basins.md#local-storage-registration",
+      "controls": ["storage_root", "results_dir", "archives_dir", "cache_dir"]
+    },
+    "input_preparation": {
+      "role": "editable_input",
+      "template": "config/tasks/input-prep.example.json",
+      "owner": "scripts/orchestration/prepare_inputs.py:read_config",
+      "entrypoint": "scripts/orchestration/prepare_inputs.py",
+      "interpreter": ".venv/route-prep/bin/python",
+      "validation_arguments": ["--config", "INPUT_PREP_JSON", "--plan"],
+      "path_base": "input_preparation_json_directory",
+      "guide": "docs/orchestration/INPUT_PREPARATION.md",
+      "handoff": "prepared manifest outputs reference the generated registry and task request"
+    },
+    "preprocessing_profile": {
+      "role": "editable_input",
+      "format": "INI",
+      "consumed_via": "registry.basins[COMID]",
+      "path_base": "profile_ini_directory",
+      "unified_precedence": "Task request and accepted upstream products supply case, output, domain and period fields; inspect defaults.profile_fields_managed_by_task."
+    },
+    "runtime_note": {
+      "role": "handoff_note",
+      "location_pattern": ".venv/runtime.*.local.json",
+      "auto_loaded_by_task_runner": false,
+      "execution_source": "task_request.registry.runtime",
+      "guide": "docs/setup/local-inputs.md"
+    },
+    "normalized_request": {
+      "role": "generated_snapshot",
+      "editable": false,
+      "owner": "scripts/orchestration/engine.py",
+      "source_field": "provenance.request",
+      "recovery": "Use the owning task and its recorded fingerprints; the saved request is not a portable input request."
+    },
+    "run_state": {
+      "role": "execution_evidence",
+      "editable": false,
+      "unified_status_entrypoint": "scripts/orchestration/run_task.py",
+      "unified_status_arguments": ["--status", "EXACT_TASK_DIRECTORY"],
+      "guide": ".agents/skills/model-run-diagnostics/SKILL.md",
+      "recovery": "Read the exact owner and referenced attempts; preserved state is not a request template."
+    }
+  }
+}

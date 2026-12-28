@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n>HySimAgent · Workbench</title>
+  <link rel="stylesheet" href="./vendor/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./chat.css">
+  <link rel="stylesheet" href="./settings.css">
+  <script src="./i18n-en.js" defer></script>
+  <script src="./i18n-service-en.js" defer></script>
+  <script src="./i18n.js" defer></script>
+  <script src="./vendor/leaflet.js" defer></script>
+  <script src="./calibration.js" defer></script>
+  <script src="./station-reference.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./scrollbar.js" defer></script>
+  <script src="./chat-history.js" defer></script>
+  <script src="./chat-selection.js" defer></script>
+  <script src="./chat.js" defer></script>
+  <script src="./chat-window.js" defer></script>
+  <script src="./chat-bubble.js" defer></script>
+  <script src="./runs.js" defer></script>
+  <script src="./settings.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到地图</a>
+  <svg class="icon-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-river" viewBox="0 0 24 24"><path d="M12 3v18M4 4l8 7 8-7M5 12l7 6 7-6"/><circle cx="12" cy="21" r="1"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3V11a9 9 0 0 1 18 0Z"/><path d="M7 9h8M7 13h5"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7M12 7v5l3 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-9 9 9 5 9-5M3 17l9 5 9-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-config" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zm0 0 9 5 9-5M12 12v10M7 5l9 5"/></symbol>
+  </defs></svg>
+
+  <header class="app-header glass">
+    <div class="workbench-identity">
+      <a class="brand" href="./" aria-label="HySimAgent home" data-i18n>
+        <img class="brand-wordmark" src="./hysimagent-wordmark.svg" width="635" height="126" alt="HySimAgent">
+      </a>
+      <span class="model-identity" role="group" aria-label="Supported hydrological model" title="Supported hydrological model" data-i18n>
+        <img src="./mark.svg" width="21" height="21" alt="">
+        <span>VIC-RVIC</span>
+      </span>
+    </div>
+    <nav class="top-nav" aria-label="工作区导航">
+      <button class="top-link active" data-view="map" aria-current="page" data-i18n>Workbench</button>
+      <button class="top-link" data-view="history">提取记录<span id="history-count" class="count" hidden>0</span></button>
+    </nav>
+    <div class="header-actions"><span class="service-status" id="service-status"><span class="status-dot"></span><span id="runtime-name">连接中</span></span><select id="language-select" aria-label="界面语言"><option value="zh-CN" lang="zh-CN">中文</option><option value="en" lang="en">English</option></select><button class="icon-button" id="theme-toggle" aria-label="切换深色主题" title="切换主题"><svg class="icon"><use href="#i-sun"/></svg></button><button id="open-settings" class="settings-trigger" data-i18n aria-haspopup="dialog" aria-controls="settings-dialog"><svg class="icon" aria-hidden="true"><use href="#i-config"/></svg><span>Settings</span></button></div>
+  </header>
+
+  <div class="workspace">
+    <aside class="basin-panel glass" aria-label="流域选择"><div class="basin-panel-scroll"><div class="basin-panel-content">
+      <h1>选择你的流域</h1>
+      <details id="location-tools" class="location-tools" open><summary><span class="panel-title">坐标定位</span><svg class="icon"><use href="#i-target"/></svg></summary><form id="coordinate-form" class="coordinate-form">
+        <div class="field-row"><label>经度<input id="longitude" name="longitude" type="number" min="-180" max="180" step="any" placeholder="103.5000" required></label><label>纬度<input id="latitude" name="latitude" type="number" min="-85" max="85" step="any" placeholder="28.0000" required></label></div>
+        <p id="reach-search-hint" class="field-hint"></p>
+        <button class="button secondary full" type="submit"><svg class="icon"><use href="#i-target"/></svg>定位河段</button>
+      </form></details>
+      <div class="selection-empty" id="selection-empty"><span class="empty-marker"><svg class="icon"><use href="#i-pin"/></svg></span><p>在地图上选择河段</p></div>
+      <section id="selection" class="selection" hidden aria-label="已选河段">
+        <div class="section-label"><h2 class="panel-title">当前河段</h2><button class="icon-button small" id="clear-selection" aria-label="清除所选河段"><svg class="icon"><use href="#i-close"/></svg></button></div>
+        <div class="comid-value"><span>COMID</span><strong id="selected-comid">—</strong></div>
+        <dl class="metadata"><div><dt>上游面积</dt><dd><span id="selected-area">—</span><span class="unit"> km²</span></dd></div><div id="distance-row"><dt>吸附距离</dt><dd id="selected-distance">—</dd></div></dl>
+        <label class="candidate-label" id="candidate-label" hidden>附近河段<select id="candidates" aria-label="附近河段"></select></label>
+        <label class="outlet-mode">汇流位置<select id="outlet-mode"><option value="point">选定点</option><option value="reach">河段出口</option></select></label>
+        <div class="outlet-mode"><span>建模域</span><span id="extraction-mode">MERIT 完整上游</span></div>
+        <details class="station-settings" id="station-settings">
+          <summary><span class="station-settings-title"><svg class="icon" aria-hidden="true"><use href="#i-config"/></svg><span id="station-settings-label">自定义站点</span></span><svg class="icon station-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="station-fields">
+            <label>站点名称<input id="station-name" type="text" maxlength="80" placeholder="自动命名"></label>
+            <label id="reference-area-field" class="station-parameter"><span>参考上游面积</span><span class="station-input"><input id="reference-area" type="number" aria-label="参考上游面积（km²，可选）" aria-describedby="snap-area-hint" min="0" step="any" placeholder="可选"><span aria-hidden="true">km²</span></span></label>
+            <div id="grdc-area-field" class="station-registered-area" hidden><span>登记上游面积</span><strong id="grdc-area-value">未登记</strong></div>
+            <p id="snap-area-hint" class="field-hint">填写参考面积后，仅在面积偏差不超过 10% 的河道中吸附。</p>
+            <label class="station-parameter"><span>站点出口最大吸附距离</span><span class="station-input"><input id="snap-radius" type="number" aria-label="站点出口最大吸附距离（m）" min="1" max="5000" step="1" required><span aria-hidden="true">m</span></span></label>
+            <label class="station-parameter"><span>最小成河面积</span><span class="station-input"><input id="channel-area" type="number" aria-label="最小成河面积（km²）" min="0.001" max="100000000" step="any" value="1"><span aria-hidden="true">km²</span></span></label>
+          </div>
+        </details>
+        <div id="station-outlet" class="station-outlet" hidden><span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>汇流点</span><strong id="station-coordinate"></strong></div>
+        <button class="button primary full" id="delineate"><svg class="icon"><use href="#i-river"/></svg><span aria-live="polite">提取上游流域</span></button>
+      </section>
+      <section class="result-summary" id="result-summary" hidden aria-label="提取结果">
+        <div class="section-label" id="basin-area-label">上游流域</div>
+        <div class="area-value"><strong id="basin-area">—</strong><span>km²</span></div>
+        <dl class="metadata" id="station-area-summary" hidden><div><dt>站点汇水面积</dt><dd><span id="station-area">—</span><span class="unit"> km²</span></dd></div></dl>
+        <div id="reference-area-comparison" class="reference-area-comparison" hidden><dl><div><dt id="reference-area-label">参考面积</dt><dd id="reference-area-value"></dd></div><div><dt>相对偏差</dt><dd id="reference-area-difference"></dd></div></dl><p id="reference-area-warning" role="status" hidden></p></div>
+        <div class="unit-summary"><div class="section-label" id="unit-label">汇水单元</div><div class="area-value"><strong id="unit-count">—</strong></div></div>
+        <div class="result-actions"><button class="button secondary full" id="export-boundary"><svg class="icon"><use href="#i-download"/></svg>导出边界</button><button class="button subtle full" id="configure"><svg class="icon"><use href="#i-config"/></svg>配置模拟</button><button class="button subtle full" id="open-runs" title="运行详情：未运行"><svg class="icon" id="run-state-icon" aria-hidden="true"><use id="run-state-glyph" href="#i-history"/></svg>运行详情</button></div>
+      </section>
+    </div></div></aside>
+
+    <main id="main" class="map-workspace glass" tabindex="-1">
+      <section id="map-view" class="map-view" aria-label="流域地图">
+        <div class="map-heading"><div><h2>从一条河流开始</h2></div><div class="map-heading-actions"><button class="icon-button" id="reset-map" aria-label="返回初始视图" title="初始视图"><svg class="icon"><use href="#i-map"/></svg></button><button class="icon-button" id="fit-basin" aria-label="缩放到所选流域" title="缩放到流域" disabled><svg class="icon"><use href="#i-target"/></svg></button><button class="icon-button" id="layer-toggle" aria-label="地图图层" aria-controls="layer-menu" aria-expanded="false"><svg class="icon"><use href="#i-layers"/></svg></button></div></div>
+        <div class="map-container"><div id="map" aria-label="MERIT 河网地图"></div>
+          <div class="layer-menu" id="layer-menu" hidden>
+            <fieldset><legend>底图</legend><label><input type="radio" name="basemap" value="topo" checked>地形</label><label><input type="radio" name="basemap" value="street">街道</label><label><input type="radio" name="basemap" value="none">无底图</label></fieldset>
+            <fieldset><legend>MERIT-Basins</legend><label><input type="checkbox" id="rivers-visible" checked>河网</label><label><input type="checkbox" id="units-visible">单元面</label><label><input type="checkbox" id="basin-visible" checked>上游流域</label></fieldset>
+            <fieldset><legend>站点</legend><label><input type="checkbox" id="grdc-visible" disabled>GRDC 站点</label><p class="field-hint" id="grdc-layer-note" data-i18n hidden>No GRDC station catalog is available on this workbench.</p></fieldset>
+          </div>
+          <div class="map-state" id="map-state" role="status"><span class="spinner" id="map-state-spinner" aria-hidden="true"></span><span id="map-state-label">加载河网</span></div>
+          <div class="map-legend"><span><i class="legend-river"></i>河网</span><span><i class="legend-basin"></i>上游流域</span><span id="grdc-legend" hidden><i class="legend-grdc"></i>GRDC</span></div>
+        </div>
+        <div class="map-footer"><span id="coordinate-readout">—</span></div>
+      </section>
+      <section id="history-view" class="history-view" hidden aria-label="提取记录">
+        <div class="map-heading"><div><h2>提取记录</h2></div><svg class="icon"><use href="#i-history"/></svg></div>
+        <div id="history-empty" class="history-empty"><svg class="icon"><use href="#i-map"/></svg><h3>还没有提取记录</h3><button class="button secondary" data-view="map">打开地图<svg class="icon"><use href="#i-arrow"/></svg></button></div>
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </main>
+
+  </div>
+    <button id="chat-toggle" class="chat-toggle" aria-label="打开流域对话" aria-controls="assistant-panel" aria-expanded="false" aria-describedby="chat-bubble-help" title="点击打开对话，拖动移动气泡"><svg class="icon"><use href="#i-chat"/></svg><span class="chat-notice" hidden></span></button>
+    <p class="sr-only" id="chat-bubble-help">点击打开或收起对话，拖动移动气泡。聚焦后可用方向键移动，按 Shift 加速，Home 恢复默认位置。拖动时按 Escape 取消。</p>
+    <aside class="assistant-panel glass" id="assistant-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+      <p class="sr-only" id="chat-window-help">拖动标题栏移动，拖动边缘或角落调整大小。聚焦标题栏或右下角后可用方向键调整，按 Shift 加速，按 Home 或双击标题栏恢复默认。拖动时按 Escape 取消。</p>
+      <div class="assistant-header"><div class="assistant-title"><span class="assistant-logo" id="chat-logo" aria-hidden="true"></span><label class="chat-harness-picker"><strong id="chat-title">流域助手</strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select id="chat-harness" aria-label="切换 Harness" disabled></select></label><label class="chat-model-picker"><span class="sr-only">选择模型</span><select id="chat-model" disabled></select><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div><div class="assistant-tools"><button class="chat-connect" id="chat-connect" title="连接助手" aria-label="连接助手"><span id="chat-status">未连接</span></button><button class="icon-button small" id="chat-close" aria-label="收起对话" title="收起对话"><svg class="icon"><use href="#i-close"/></svg></button></div></div>
+      <div class="chat-selection">
+        <button type="button" class="text-button" id="chat-profiles-refresh" aria-controls="chat-harness chat-model">刷新列表</button>
+      </div>
+      <div class="chat-body" id="chat-body"><div class="chat-empty" id="chat-empty"><div class="chat-mark"><svg class="icon"><use href="#i-chat"/></svg></div><h2>你的流域助手</h2></div>
+        <div id="context-card" class="context-card" hidden><div class="context-heading"><svg class="icon"><use href="#i-map"/></svg><strong>当前流域</strong></div><span id="context-comid"></span><dl><div><dt id="context-area-label">面积</dt><dd id="context-area">—</dd></div><div><dt id="context-unit-label">汇水单元</dt><dd id="context-units">—</dd></div></dl></div>
+        <div id="draft-card" class="draft-card" hidden><div class="context-heading"><svg class="icon"><use href="#i-box"/></svg><strong>模拟配置</strong></div><p id="draft-period"></p><button class="text-button" id="edit-draft">编辑配置<svg class="icon"><use href="#i-arrow"/></svg></button><button class="text-button" id="export-saved-draft" hidden>导出配置<svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+        <div id="chat-messages" class="chat-messages" role="log" aria-label="对话消息" aria-live="polite"></div>
+        <div id="chat-activity" class="chat-activity" role="status" hidden></div>
+      </div>
+      <p id="chat-error" class="chat-error" role="alert" hidden></p>
+      <div class="chat-compose"><label for="chat-input" class="sr-only">发送给流域助手</label><textarea id="chat-input" rows="2" maxlength="16000" placeholder="选择提取记录后开始对话" disabled></textarea><div class="compose-toolbar"><button class="chat-run" id="chat-run" hidden>开始模拟<svg class="icon"><use href="#i-arrow"/></svg></button><button class="send-button" id="chat-send" disabled aria-label="发送消息" title="发送消息"><svg class="icon"><use id="chat-send-icon" href="#i-up"/></svg></button></div></div>
+    </aside>
+
+  <dialog id="settings-dialog" aria-labelledby="settings-heading" data-i18n>
+    <header class="settings-heading"><h2 id="settings-heading">Settings</h2><button type="button" id="settings-close" class="icon-button" aria-label="Close settings"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <div class="settings-layout">
+      <nav class="settings-nav" aria-label="Settings sections">
+        <button type="button" id="settings-connections-tab" aria-controls="settings-connections" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-config"/></svg>Connections</button>
+        <button type="button" id="settings-guide-tab" aria-controls="settings-guide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v15"/></svg>User guide</button>
+      </nav>
+      <section class="settings-page" id="settings-connections" aria-labelledby="settings-connections-heading">
+        <h3 id="settings-connections-heading">Model API</h3>
+        <p class="settings-intro">Choose your CLI and model in the conversation.</p>
+        <div id="settings-summary" class="settings-summary" hidden>
+          <div><span id="settings-endpoint" class="settings-kicker"></span><strong id="settings-default"></strong></div>
+          <button type="button" id="settings-edit" class="button secondary"></button>
+        </div>
+        <form id="settings-connection-form" autocomplete="off" hidden>
+          <fieldset id="settings-fields">
+            <div class="settings-row">
+              <label>Provider<select id="settings-provider"><option value="custom">Custom API</option><option value="openai">OpenAI</option><option value="deepseek">DeepSeek</option></select></label>
+              <label>API base URL<input id="settings-url" type="url" required maxlength="2048" spellcheck="false" autocomplete="off" placeholder="https://api.example.org/v1"></label>
+            </div>
+            <label>API key<input id="settings-key" type="password" maxlength="8192" autocomplete="new-password" spellcheck="false" aria-describedby="settings-key-hint"></label>
+            <p id="settings-key-hint" class="settings-note"></p>
+            <label>Model IDs<textarea id="settings-model" rows="3" required autocomplete="off" spellcheck="false" aria-describedby="settings-model-hint"></textarea></label>
+            <p id="settings-model-hint" class="settings-note">Enter one ID per line. The connection test sends up to three short requests using only the first model to check API compatibility.</p>
+          </fieldset>
+          <div class="settings-actions"><button type="submit" id="settings-test" class="button secondary">Test connection</button><button type="button" id="settings-save" class="button settings-save" disabled>Save connection</button><button type="button" id="settings-cancel" class="text-button">Cancel</button></div>
+        </form>
+        <div class="settings-feedback"><p id="settings-status" role="status" aria-live="polite"></p><button type="button" id="settings-retry" class="text-button" hidden>Retry</button></div>
+        <button type="button" id="settings-restore" class="text-button" hidden>Restore default from configuration file</button>
+        <section class="settings-cli-section" id="settings-cli-section" hidden aria-labelledby="settings-cli-heading">
+          <div class="settings-cli-title"><h4 id="settings-cli-heading">CLIs on this host</h4><button type="button" id="settings-scan" class="text-button">Check again</button></div>
+          <p id="settings-cli-help" class="settings-note" hidden>Install a CLI to start a conversation. <button type="button" id="settings-cli-guide" class="text-button">Open the installation guide</button></p>
+          <ul id="settings-cli-list" class="settings-cli-list"></ul>
+        </section>
+      </section>
+      <section class="settings-page" id="settings-guide" aria-labelledby="settings-guide-heading" hidden>
+        <h3 id="settings-guide-heading">User guide</h3><p class="settings-intro">These guides are available offline.</p>
+        <div id="settings-guide-topics" class="settings-guide-topics" aria-label="Guide topics"></div>
+        <p id="settings-guide-status" role="status"></p>
+        <article id="settings-guide-article" class="settings-guide-article" lang="en" tabindex="-1"></article>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="config-dialog" aria-labelledby="config-title"><form id="config-form" class="dialog-scroll"><div class="config-scroll-content">
+    <div class="dialog-heading"><div><span class="eyebrow">COMID <span id="config-comid"></span></span><h2 id="config-title">模拟配置</h2></div><button type="button" class="icon-button" id="close-config" aria-label="关闭配置"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="dialog-fields">
+      <dl class="config-fixed"><div><dt>汇流位置</dt><dd id="config-outlet"></dd></div><div><dt>网格</dt><dd>0.1°</dd></div><div><dt>执行环境</dt><dd>本地</dd></div></dl>
+      <p id="config-grid-notice" role="status" hidden></p>
+      <label>任务名称<input type="text" id="task-name" maxlength="80" required></label>
+      <label>用途<select id="purpose"><option value="engineering">试运行</option><option value="calibration">率定</option></select></label>
+      <div><div class="field-row"><label><span id="simulation-start-label">开始日期</span><input id="start-date" type="date" required value="2000-01-01"></label><label><span id="simulation-end-label">结束日期</span><input id="end-date" type="date" required value="2001-12-31"></label></div><p id="calibration-warmup-hint" class="field-hint" hidden>模拟包含预热期：开始日期须比最早评分日期至少提前一个日历年。</p></div>
+      <fieldset id="calibration-observations" class="calibration-fields" hidden disabled>
+        <legend>流量观测</legend>
+        <label>观测来源<select id="observation-source"><option value="custom">自定义站点 CSV</option><option value="grdc">GRDC 站点</option></select></label>
+        <div id="custom-observation-fields"><label for="observation-path">流量文件路径</label><div class="path-field"><input type="text" id="observation-path" placeholder="path/to/站点日流量.csv" autocomplete="off" required><button type="button" class="button secondary" id="browse-observations">选择文件</button></div><p class="field-hint">表头为 year,month,day,discharge_m3_s，日均流量单位 m³/s。模型按 UTC 计日，观测按原日期配对。</p></div>
+        <label id="grdc-observation-fields" hidden>GRDC 站号<input type="text" id="grdc-station-id" inputmode="numeric" placeholder="填写明确的 GRDC 站号" autocomplete="off" required disabled></label>
+        <p id="grdc-bound-hint" class="field-hint" hidden></p>
+        <button type="button" class="button secondary" id="check-observations" data-state="idle" aria-labelledby="observation-status"><svg class="icon" id="observation-check-icon" aria-hidden="true"><use href="#i-activity"/></svg><span id="observation-status" role="status">检查流量数据</span></button>
+        <ul id="observation-check-items" class="observation-check-items" aria-live="polite"></ul>
+      </fieldset>
+      <fieldset id="calibration-periods" class="calibration-fields" hidden disabled>
+        <legend>率定设置</legend>
+        <div class="field-row"><label>率定开始<input id="calibration-start" type="date" required></label><label>率定结束<input id="calibration-end" type="date" required></label></div>
+        <label class="check-option"><input id="validation-enabled" type="checkbox">设置独立验证期</label>
+        <div class="field-row" id="validation-fields" hidden><label>验证开始<input id="validation-start" type="date" required disabled></label><label>验证结束<input id="validation-end" type="date" required disabled></label></div>
+        <p class="field-hint">验证期不参与参数选择，且须与率定期分开。</p>
+        <label>优化算法<select id="calibration-algorithm" required></select></label>
+        <div class="field-row"><label>最大评估次数<input id="max-evaluations" type="number" step="1" required></label><label>最低有效观测比例<input id="minimum-valid-fraction" type="number" step="any" required></label></div>
+        <p class="field-hint">优化目标为率定期 KGE 2009。</p>
+        <div class="field-row">
+          <label>候选并发数<input id="candidate-workers" type="number" step="1" required aria-describedby="calibration-resource-hint"></label>
+          <label>单候选 VIC 线程数<input id="model-threads" type="number" step="1" aria-describedby="calibration-resource-hint"></label>
+        </div>
+        <p class="field-hint" id="calibration-resource-hint">线程数留空时使用已登记的模拟配置。运行时会按执行环境的 CPU 限制和单候选线程数约束实际并发。</p>
+      </fieldset>
+      <p id="config-error" class="form-error" role="alert" hidden></p>
+    </div>
+    <div class="dialog-actions"><button type="button" class="button subtle" id="download-draft">导出配置</button><button type="submit" class="button primary">保存配置</button></div>
+  </div></form></dialog>
+  <dialog id="observation-file-dialog" aria-labelledby="observation-file-title"><div class="dialog-scroll">
+    <div class="dialog-heading"><h2 id="observation-file-title">选择流量 CSV</h2><button type="button" class="icon-button" id="close-observation-files" aria-label="关闭文件选择"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="dialog-fields"><p class="field-hint">浏览后端可访问的文件目录。</p><label>目录路径<div class="path-field"><input type="text" id="observation-directory" autocomplete="off"><button type="button" class="button secondary" id="open-observation-directory">打开</button></div></label><div class="file-browser-toolbar"><button type="button" class="text-button" id="observation-parent">上一级</button><select id="observation-roots" aria-label="已登记目录"><option value="">已登记目录</option></select></div><p id="observation-file-status" role="status"></p><ul id="observation-files" class="observation-files" aria-label="目录和 CSV 文件"></ul></div>
+  </div></dialog>
+  <dialog id="delete-dialog" aria-labelledby="delete-title"><div class="dialog-scroll">
+    <div class="dialog-heading"><h2 id="delete-title">删除提取记录</h2><button type="button" class="icon-button" id="close-delete" aria-label="关闭删除窗口"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="dialog-fields"><p>删除这条记录及其配置、对话。</p><label id="clear-results-option" class="check-option"><input type="checkbox" id="clear-results">同时清除本地模型结果（不可恢复）</label><ul id="delete-output-list" hidden></ul><p id="delete-error" class="form-error" role="alert" hidden></p></div>
+    <div class="dialog-actions"><button type="button" class="button subtle" id="cancel-delete">取消</button><button type="button" class="button danger" id="delete-confirm">删除记录</button></div>
+  </div></dialog>
+  <dialog id="run-dialog" aria-labelledby="run-title"><div class="dialog-scroll">
+    <div class="dialog-heading"><div><h2 id="run-title">运行详情</h2><span id="run-basin"></span></div><button class="icon-button" id="close-runs" aria-label="关闭运行详情"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="run-content">
+      <div class="run-toolbar"><label>运行记录<select id="run-select" aria-label="运行记录"></select></label><button class="button subtle" id="refresh-runs">刷新</button></div>
+      <p id="run-fetch-error" class="form-error" role="alert" hidden></p>
+      <p id="run-empty" class="run-empty">尚未提交模拟</p>
+      <div id="run-detail" hidden>
+        <div class="run-overview"><strong id="run-status"></strong><span id="run-elapsed"></span></div>
+        <div class="run-tabs" role="tablist" aria-label="运行详情视图"><button role="tab" id="run-progress-tab" aria-controls="run-progress" aria-selected="true">运行进度</button><button role="tab" id="run-results-tab" aria-controls="run-results" aria-selected="false" tabindex="-1">结果</button></div>
+        <section id="run-progress" role="tabpanel" aria-labelledby="run-progress-tab">
+          <ol id="run-stages" class="run-stages"></ol><p id="run-error" class="run-error" role="alert" hidden></p><p id="run-recovery" class="run-recovery" hidden></p>
+          <div class="run-actions"><button class="button danger" id="run-cancel" hidden>终止模拟</button><button class="button primary" id="run-resume" hidden>继续运行</button><button class="button secondary" id="run-retry" hidden>新建尝试并运行</button></div>
+        </section>
+        <section id="run-results" role="tabpanel" aria-labelledby="run-results-tab" hidden>
+          <p id="run-results-state" role="status"></p><div id="run-results-content" hidden><dl id="run-result-summary" class="run-result-summary"></dl><section id="run-evaluation" class="run-evaluation" aria-label="分期流量评价" hidden></section><div id="run-chart" class="run-chart"></div><div id="run-files" class="run-files"></div><details id="run-images"><summary>分析图</summary><div id="run-image-list"></div></details><details id="run-table-details"><summary>逐日数据</summary><div class="run-table-wrap"><table class="run-table"><thead><tr><th scope="col">日期</th><th scope="col" id="run-precipitation-heading" hidden>降水（mm/日）</th><th scope="col">模拟（m³/s）</th><th scope="col" id="run-observed-heading" hidden>观测（m³/s）</th></tr></thead><tbody id="run-table-body"></tbody></table></div><div class="run-pagination"><button class="button subtle" id="run-prev">上一页</button><span id="run-page"></span><button class="button subtle" id="run-next">下一页</button></div></details></div>
+        </section>
+      </div>
+    </div>
+  </div></dialog>
+  <dialog id="run-stop-dialog" aria-labelledby="run-stop-title"><div class="dialog-scroll"><div class="dialog-heading"><h2 id="run-stop-title">终止这次模拟？</h2></div><div class="dialog-fields"><p>停止本次模型计算，保留已有结果。</p></div><div class="dialog-actions"><button class="button subtle" id="run-stop-dismiss">继续计算</button><button class="button danger" id="run-stop-confirm">终止模拟</button></div></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript>请启用 JavaScript 以使用地图。</noscript>
+</body>
+</html>

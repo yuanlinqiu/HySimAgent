@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "control_root": "../../backend/.cache/workbench",
+  "spatial_config": "workbench-spatial.local.json",
+  "workflow_config": "workbench-workflow.local.json",
+  "task_archive_root": "../../../../data/results/runs"
+}

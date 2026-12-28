@@ -1,0 +1,4067 @@
+{
+  "schema_version": 1,
+  "status": "passed_exact_scientific_values_with_documented_identity_differences",
+  "source_subset": "blumenau_sources_v5",
+  "period": {
+    "start": "2010-01-01",
+    "end": "2010-03-01",
+    "days": 60
+  },
+  "comparison_policy": "Exact raw variable values, dimensions, masks and interpretation attributes. No numeric tolerance.",
+  "observation_comparison": false,
+  "calibration_executed": false,
+  "files": {
+    "routing.domain": {
+      "variables": {
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "global_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "frac": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7b553429c8392c7308e9730c9a64b3b5eb2f6be90a021c16ebd4d85613f96682",
+          "global_raw_value_sha256": "7b553429c8392c7308e9730c9a64b3b5eb2f6be90a021c16ebd4d85613f96682",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "global_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "routing.routing": {
+      "variables": {
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "flow_direction": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "80d1efc5ad1e4146b74713f044252a6aeb56dbf800ed0e791366887ec178ac10",
+          "global_raw_value_sha256": "80d1efc5ad1e4146b74713f044252a6aeb56dbf800ed0e791366887ec178ac10",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "flow_distance": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "13ed101e632b65b849a6d506e93db5fecd79d29dcdec98ebaf91d7908765a511",
+          "global_raw_value_sha256": "13ed101e632b65b849a6d506e93db5fecd79d29dcdec98ebaf91d7908765a511",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "bceaea72bc98ff9932e757140ea640d847cdb594497eb0b6f88b614844b4fe3c",
+          "global_raw_value_sha256": "bceaea72bc98ff9932e757140ea640d847cdb594497eb0b6f88b614844b4fe3c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "original_upstream_area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5ff10247070205b4a2a3831dd1e12466a7d4a84806446197ab00b61928e0ea3e",
+          "global_raw_value_sha256": "5ff10247070205b4a2a3831dd1e12466a7d4a84806446197ab00b61928e0ea3e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "global_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "routing.parameter_file": {
+      "variables": {
+        "timesteps": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "global_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "full_time_length": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "global_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "subset_length": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "global_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "unit_hydrograph_dt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "global_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3313e63243b302398f4290158037cd94a25eaeea5194109e88d71d997331e5b7",
+          "global_raw_value_sha256": "3313e63243b302398f4290158037cd94a25eaeea5194109e88d71d997331e5b7",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "97eb9358311afefd23a2b58bc16f021c8312f0af170d74f44e84453ecab11834",
+          "global_raw_value_sha256": "97eb9358311afefd23a2b58bc16f021c8312f0af170d74f44e84453ecab11834",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "global_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8",
+          "global_raw_value_sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "global_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_number": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "global_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "global_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_upstream_area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4a7905365a163d90a91dd1a5603749237fb37f2ae162ea719484f60a035ad379",
+          "global_raw_value_sha256": "4a7905365a163d90a91dd1a5603749237fb37f2ae162ea719484f60a035ad379",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_upstream_gridcells": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f00061f6703ccf02a5d5d1ad9d83f2d4db90c9481268364eccdada3e2214d0fe",
+          "global_raw_value_sha256": "f00061f6703ccf02a5d5d1ad9d83f2d4db90c9481268364eccdada3e2214d0fe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_name": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": false,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d0da2c4db5752b1876b2febf3cca2ab2277b69f9e577ae907384a42372f3198d",
+          "global_raw_value_sha256": "bae143f1c3df5214043960ff4c9a694a83ea4fa8ae7ef3a16c6575fd6823fcbb",
+          "comparison_class": "generated_station_identity"
+        },
+        "source_lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7d07b3b1b1a6005011a0d079b0dd208ef4db6d9846c31c7770bc97f3ec1576f6",
+          "global_raw_value_sha256": "7d07b3b1b1a6005011a0d079b0dd208ef4db6d9846c31c7770bc97f3ec1576f6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "ad6dabf737430e75cab83146b1228409f820b45431896ddfd26b313880894217",
+          "global_raw_value_sha256": "ad6dabf737430e75cab83146b1228409f820b45431896ddfd26b313880894217",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "afd9dfda78c4a4ca093addfefed91a1209737acad8ed87ebe2001d5a682a2a68",
+          "global_raw_value_sha256": "afd9dfda78c4a4ca093addfefed91a1209737acad8ed87ebe2001d5a682a2a68",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "dd10d1e9c5705dde845f533808f5ac768b9c22da5f990a99e053a81b526415a4",
+          "global_raw_value_sha256": "dd10d1e9c5705dde845f533808f5ac768b9c22da5f990a99e053a81b526415a4",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "41bfcd8e1af879395829d41e71a0ad2126a1452cbe41fab611c931a611ed6339",
+          "global_raw_value_sha256": "41bfcd8e1af879395829d41e71a0ad2126a1452cbe41fab611c931a611ed6339",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_time_offset": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "global_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source2outlet_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "global_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "unit_hydrograph": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "db4f697f1ad2c8bbb8a3793192d4f2d9b981eb633d4b838b276755db11bf21a6",
+          "global_raw_value_sha256": "db4f697f1ad2c8bbb8a3793192d4f2d9b981eb633d4b838b276755db11bf21a6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "timesteps": 50,
+        "outlets": 1,
+        "nc_chars": 256,
+        "sources": 145,
+        "tracers": 1
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "routing.rvic_domain": {
+      "variables": {
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "global_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "frac": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "8a7c763a89aad4824ec6e3376a7f44cbc8a55f55bc68cc092f5a2b3a451df148",
+          "global_raw_value_sha256": "8a7c763a89aad4824ec6e3376a7f44cbc8a55f55bc68cc092f5a2b3a451df148",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "global_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "parameters.parameters": {
+      "variables": {
+        "layer": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4636993d3e1da4e9d6b8f87b79e8f7c6d018580d52661950eabc3845c5897a4d",
+          "global_raw_value_sha256": "4636993d3e1da4e9d6b8f87b79e8f7c6d018580d52661950eabc3845c5897a4d",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "veg_class": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "c440c0bea05174c9aa7823310488e6ef6d9ea5003a96d2be57da2df20981ff6d",
+          "global_raw_value_sha256": "c440c0bea05174c9aa7823310488e6ef6d9ea5003a96d2be57da2df20981ff6d",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "root_zone": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4636993d3e1da4e9d6b8f87b79e8f7c6d018580d52661950eabc3845c5897a4d",
+          "global_raw_value_sha256": "4636993d3e1da4e9d6b8f87b79e8f7c6d018580d52661950eabc3845c5897a4d",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "month": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "05ce013160e1a32d2b4b003290a245388b18b7978394feee4e6b20a44924494e",
+          "global_raw_value_sha256": "05ce013160e1a32d2b4b003290a245388b18b7978394feee4e6b20a44924494e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4ec7ed55a26b4df776a6bf1d6f44fc655a6d797b3649620d0f09e1da999a97eb",
+          "global_raw_value_sha256": "4ec7ed55a26b4df776a6bf1d6f44fc655a6d797b3649620d0f09e1da999a97eb",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lons": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "333816d934b58a24fe35aba0de948818731f7d74efa88e49311968b74b47a508",
+          "global_raw_value_sha256": "333816d934b58a24fe35aba0de948818731f7d74efa88e49311968b74b47a508",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lats": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "157d6bb6df71a25aa497e9edad3d576823110fab0e8f77c908b39a386ed6debd",
+          "global_raw_value_sha256": "157d6bb6df71a25aa497e9edad3d576823110fab0e8f77c908b39a386ed6debd",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "infilt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "fb6d6c9c69e46740564936a1a1acf539c8804c96c8ff3267c07695cbcd343b95",
+          "global_raw_value_sha256": "fb6d6c9c69e46740564936a1a1acf539c8804c96c8ff3267c07695cbcd343b95",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Ds": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "8103ff6ca1929decc506be7191620c325fc1cc0e9abbea1ecbf5a8d3661ca1b1",
+          "global_raw_value_sha256": "8103ff6ca1929decc506be7191620c325fc1cc0e9abbea1ecbf5a8d3661ca1b1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Dsmax": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "c49b1ba63e003c65153f4d1c93f6381f5d1a03a9f7f32799e9da49d5bc0bacfe",
+          "global_raw_value_sha256": "c49b1ba63e003c65153f4d1c93f6381f5d1a03a9f7f32799e9da49d5bc0bacfe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Ws": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3e1d2a79ff801180dbe96ab597690554fd13f1c8cb9e716cc5b3bc5fa32734cc",
+          "global_raw_value_sha256": "3e1d2a79ff801180dbe96ab597690554fd13f1c8cb9e716cc5b3bc5fa32734cc",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "c": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "cd38ebb922f2fd358b8f53434b1a737690de21125ae483e1dd949b51b5018be9",
+          "global_raw_value_sha256": "cd38ebb922f2fd358b8f53434b1a737690de21125ae483e1dd949b51b5018be9",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "avg_T": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "c3c9b04c63ee979a8ff7414d2112c2d8333f7dda4406ed6e6e318349e841e199",
+          "global_raw_value_sha256": "c3c9b04c63ee979a8ff7414d2112c2d8333f7dda4406ed6e6e318349e841e199",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "dp": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7a36982be718868f5f9522d695a1a1257f6bdadb660cbff34f13dc99de6e363c",
+          "global_raw_value_sha256": "7a36982be718868f5f9522d695a1a1257f6bdadb660cbff34f13dc99de6e363c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "off_gmt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "ad1fe321f731d2ed3be306a75e98ea1f9722834bfbb1078803e88c152efff469",
+          "global_raw_value_sha256": "ad1fe321f731d2ed3be306a75e98ea1f9722834bfbb1078803e88c152efff469",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "rough": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "8103ff6ca1929decc506be7191620c325fc1cc0e9abbea1ecbf5a8d3661ca1b1",
+          "global_raw_value_sha256": "8103ff6ca1929decc506be7191620c325fc1cc0e9abbea1ecbf5a8d3661ca1b1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "snow_rough": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "a2c99f6db3e7883fa34ab756175516e9a5a48dbe41828c3d82bc5f0cd6c5717a",
+          "global_raw_value_sha256": "a2c99f6db3e7883fa34ab756175516e9a5a48dbe41828c3d82bc5f0cd6c5717a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "annual_prec": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4927e1fe9cdabc8d6a07f114731488848e786d4dcfe5fa667603570b3735bad3",
+          "global_raw_value_sha256": "4927e1fe9cdabc8d6a07f114731488848e786d4dcfe5fa667603570b3735bad3",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "July_Tavg": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "833751e8a667df5439d4e3d0a966a0d39d12952c279fe9e3ac79e66778340b0a",
+          "global_raw_value_sha256": "833751e8a667df5439d4e3d0a966a0d39d12952c279fe9e3ac79e66778340b0a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "cellnum": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e20e29375d9c7fdfd171f91b0a698a93b1022203c4ef01256021283537a962de",
+          "global_raw_value_sha256": "e20e29375d9c7fdfd171f91b0a698a93b1022203c4ef01256021283537a962de",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "run_cell": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "global_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "gridcell": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "0c5e4e7053af6a67c877dcac4dbbe4f7ec5fe003a71e23d7e1061f0611950958",
+          "global_raw_value_sha256": "0c5e4e7053af6a67c877dcac4dbbe4f7ec5fe003a71e23d7e1061f0611950958",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "fs_active": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "122f2b70f6ccb385d50ec1ce7b7ed23f4bb212fe479bc39038f8481536fcebac",
+          "global_raw_value_sha256": "122f2b70f6ccb385d50ec1ce7b7ed23f4bb212fe479bc39038f8481536fcebac",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Nveg": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b003edc94bdad0dab584d4d22972987c56e6ce3ef4287f84675c7f0d6ad9f816",
+          "global_raw_value_sha256": "b003edc94bdad0dab584d4d22972987c56e6ce3ef4287f84675c7f0d6ad9f816",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "overstory": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b3abf880ac74416fc040dee87bac5d6a66ea43eda16bcb94909290a94b786610",
+          "global_raw_value_sha256": "b3abf880ac74416fc040dee87bac5d6a66ea43eda16bcb94909290a94b786610",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "expt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "87674ebb8e6e2b562b0972999f8acd88477916ad38e16cce5a367d3c043f0c6b",
+          "global_raw_value_sha256": "87674ebb8e6e2b562b0972999f8acd88477916ad38e16cce5a367d3c043f0c6b",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Ksat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b60f2c8f39082661cb857e45b805e8af8d3236d028ad845115c8789b17779b66",
+          "global_raw_value_sha256": "b60f2c8f39082661cb857e45b805e8af8d3236d028ad845115c8789b17779b66",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "phi_s": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "2369bc0e3485d1eb4f94c92650c5d229e8040da8c084c1b6afccccd5c9a5b196",
+          "global_raw_value_sha256": "2369bc0e3485d1eb4f94c92650c5d229e8040da8c084c1b6afccccd5c9a5b196",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "init_moist": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7ffe27a4e027cb8a3ead851e4dca3acd02f51c7640529b1649f5162e1e9b8a0c",
+          "global_raw_value_sha256": "7ffe27a4e027cb8a3ead851e4dca3acd02f51c7640529b1649f5162e1e9b8a0c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "depth": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b671ffdec947f11bf3051fcb24ccba6e1618ec1d89f0936738a88445c99d829c",
+          "global_raw_value_sha256": "b671ffdec947f11bf3051fcb24ccba6e1618ec1d89f0936738a88445c99d829c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "bubble": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "be4b29409f39067573a23c7ba9755504bfbc0b7ca29fd25cf842f0a5056fa289",
+          "global_raw_value_sha256": "be4b29409f39067573a23c7ba9755504bfbc0b7ca29fd25cf842f0a5056fa289",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "quartz": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3038e7060c92958f086cdd7706afd3caae61c538a2ae49906573c0dcc28ea144",
+          "global_raw_value_sha256": "3038e7060c92958f086cdd7706afd3caae61c538a2ae49906573c0dcc28ea144",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "bulk_density": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "2b6a0407c8e1e1f0388482cb075779cea34a3b2e3de5b595fa2828caef3ab6a7",
+          "global_raw_value_sha256": "2b6a0407c8e1e1f0388482cb075779cea34a3b2e3de5b595fa2828caef3ab6a7",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "soil_density": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "98d09b8704c2b15776689cc69f6d2bc384dddcaa724c6bf46f4322c8551a7e3c",
+          "global_raw_value_sha256": "98d09b8704c2b15776689cc69f6d2bc384dddcaa724c6bf46f4322c8551a7e3c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Wcr_FRACT": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "031bafbe636634e5244dfe51117f3945008f8cd417d5a339d492d59a3413c9d3",
+          "global_raw_value_sha256": "031bafbe636634e5244dfe51117f3945008f8cd417d5a339d492d59a3413c9d3",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Wpwp_FRACT": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5c08215b45ff706b9f928d2fed8e74dcbaa7a4efd2efc99f92e02ff57a4abd50",
+          "global_raw_value_sha256": "5c08215b45ff706b9f928d2fed8e74dcbaa7a4efd2efc99f92e02ff57a4abd50",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "resid_moist": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e5de309f5ef2a62e799302c8b6349e5eadc39be00983b349a4298a20ae21b4d5",
+          "global_raw_value_sha256": "e5de309f5ef2a62e799302c8b6349e5eadc39be00983b349a4298a20ae21b4d5",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Cv": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f915f783b362dc5fff9b8ea28e9e0e553916902f0f5eeb1adcf91361559f0b42",
+          "global_raw_value_sha256": "f915f783b362dc5fff9b8ea28e9e0e553916902f0f5eeb1adcf91361559f0b42",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "rarc": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7f8f56a0f6a388ac0fb0d3ef7644b6169a63f7ae34dae6ff7d8ff51891dc7745",
+          "global_raw_value_sha256": "7f8f56a0f6a388ac0fb0d3ef7644b6169a63f7ae34dae6ff7d8ff51891dc7745",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "rmin": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "ceb91daf47a035c426749127aaad65ee3048c1e5d646a9d67c8ea46527cb77fb",
+          "global_raw_value_sha256": "ceb91daf47a035c426749127aaad65ee3048c1e5d646a9d67c8ea46527cb77fb",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "wind_h": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "9169808f3ec267a58810841487bd0a840cbd88297f816eb23fe71b2a10aef70a",
+          "global_raw_value_sha256": "9169808f3ec267a58810841487bd0a840cbd88297f816eb23fe71b2a10aef70a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "RGL": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "8bf0c78c92962974c6f5e8f10c8ef462fe655e47647045e2f01e27b5a407faa1",
+          "global_raw_value_sha256": "8bf0c78c92962974c6f5e8f10c8ef462fe655e47647045e2f01e27b5a407faa1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "rad_atten": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "337dd51dda82236c5facfab525fbca3eaf7636c6a086379026c0b50e6b166426",
+          "global_raw_value_sha256": "337dd51dda82236c5facfab525fbca3eaf7636c6a086379026c0b50e6b166426",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "wind_atten": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "337dd51dda82236c5facfab525fbca3eaf7636c6a086379026c0b50e6b166426",
+          "global_raw_value_sha256": "337dd51dda82236c5facfab525fbca3eaf7636c6a086379026c0b50e6b166426",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "trunk_ratio": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "9fe5a691fb4f6f76e0ca11a8bbe1c551ce01346f5b6b779ab296db0505f90c23",
+          "global_raw_value_sha256": "9fe5a691fb4f6f76e0ca11a8bbe1c551ce01346f5b6b779ab296db0505f90c23",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "root_depth": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e76175f7c5178c8a5992fa9b47c01d6e030d3f747577a869486a500ff0ba5e2c",
+          "global_raw_value_sha256": "e76175f7c5178c8a5992fa9b47c01d6e030d3f747577a869486a500ff0ba5e2c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "root_fract": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "239a5f47fcf9fa0ca51c3a8c5dc8627e82888e150b33fb4ee7bbd64cbbc29fac",
+          "global_raw_value_sha256": "239a5f47fcf9fa0ca51c3a8c5dc8627e82888e150b33fb4ee7bbd64cbbc29fac",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "LAI": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5c2dfd9552c01d88f3829714e83414788b15a57a162015d5b7bf6d01f4bd0567",
+          "global_raw_value_sha256": "5c2dfd9552c01d88f3829714e83414788b15a57a162015d5b7bf6d01f4bd0567",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "albedo": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "040d7c93630cfef731064713d128374937809f4bcc7905c3f91fdc3701817b0b",
+          "global_raw_value_sha256": "040d7c93630cfef731064713d128374937809f4bcc7905c3f91fdc3701817b0b",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "veg_rough": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "72fd462532b3bb43dd0ed4cc2f9b1d4d725591c0fa12860ed35f5b6315244bb2",
+          "global_raw_value_sha256": "72fd462532b3bb43dd0ed4cc2f9b1d4d725591c0fa12860ed35f5b6315244bb2",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "displacement": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "8628b9f0b44e1d61af992483f8a99a8e827dcf1a537a7c3dd2258801671958ae",
+          "global_raw_value_sha256": "8628b9f0b44e1d61af992483f8a99a8e827dcf1a537a7c3dd2258801671958ae",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "fcanopy": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "783b1026ab9986c573736fd7ac9e4a5fc2fee62ab6506b35167a69092adfde8e",
+          "global_raw_value_sha256": "783b1026ab9986c573736fd7ac9e4a5fc2fee62ab6506b35167a69092adfde8e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "AreaFract": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "6bece56675f69e337761a4adf0d8e7ee5fd2a2b8e6e0a79b9e41db4080da9d4c",
+          "global_raw_value_sha256": "6bece56675f69e337761a4adf0d8e7ee5fd2a2b8e6e0a79b9e41db4080da9d4c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "elevation": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4896a18b08c53e7ab59023030de1d76ef3efe6f3667f2a5a7c6088a3aff54fed",
+          "global_raw_value_sha256": "4896a18b08c53e7ab59023030de1d76ef3efe6f3667f2a5a7c6088a3aff54fed",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "Pfactor": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "6bece56675f69e337761a4adf0d8e7ee5fd2a2b8e6e0a79b9e41db4080da9d4c",
+          "global_raw_value_sha256": "6bece56675f69e337761a4adf0d8e7ee5fd2a2b8e6e0a79b9e41db4080da9d4c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "elev": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f4a6e7ea7a505d3078f6773bec4046be6338f94a0bed40801d2a14c3248d4755",
+          "global_raw_value_sha256": "f4a6e7ea7a505d3078f6773bec4046be6338f94a0bed40801d2a14c3248d4755",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "dem_valid_fraction": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "60afadc342bfd777cd82a59f5fd7bf3b364fb99bb040d1aa07943dc8c44bd27f",
+          "global_raw_value_sha256": "60afadc342bfd777cd82a59f5fd7bf3b364fb99bb040d1aa07943dc8c44bd27f",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "snow_band": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4f6addc9659d6fb90fe94b6688a79f2a1fa8d36ec43f8f3e1d9b6528c448a384",
+          "global_raw_value_sha256": "4f6addc9659d6fb90fe94b6688a79f2a1fa8d36ec43f8f3e1d9b6528c448a384",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "nlayer": 3,
+        "veg_class": 17,
+        "root_zone": 3,
+        "month": 12,
+        "lat": 16,
+        "lon": 14,
+        "snow_band": 5
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "parameters.domain": {
+      "variables": {
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "global_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "frac": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7b553429c8392c7308e9730c9a64b3b5eb2f6be90a021c16ebd4d85613f96682",
+          "global_raw_value_sha256": "7b553429c8392c7308e9730c9a64b3b5eb2f6be90a021c16ebd4d85613f96682",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "global_raw_value_sha256": "d55d9ad6907daf787c84e32b21d39c4bce05233f313609de93c69cef5ddf6581",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "meteorology.domain": {
+      "variables": {
+        "elev": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b2553b8931d3c6e59bcd63f5a84eb2ce4e6f415c08e67efbc8edea561d78931e",
+          "global_raw_value_sha256": "b2553b8931d3c6e59bcd63f5a84eb2ce4e6f415c08e67efbc8edea561d78931e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "global_raw_value_sha256": "29318e97fc6e7de048241dcb707aa50c63131c03c6ce1ae06e3437373b67edd6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "elevation_valid_fraction": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "23876d81448eae18ef00a7c784ff1c256c495d756fb53a3fa7295b0640a7a0b5",
+          "global_raw_value_sha256": "23876d81448eae18ef00a7c784ff1c256c495d756fb53a3fa7295b0640a7a0b5",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "meteorology.initial_state": {
+      "variables": {
+        "prec": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7c3bec636073d28a29aa1e868723bed2227615170818cd05559a107356446ad2",
+          "global_raw_value_sha256": "7c3bec636073d28a29aa1e868723bed2227615170818cd05559a107356446ad2",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "t_min": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4897f3b3b25dabd0101e7cf086f3f383faf19453d0e2feb886286a0784558b81",
+          "global_raw_value_sha256": "4897f3b3b25dabd0101e7cf086f3f383faf19453d0e2feb886286a0784558b81",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "t_max": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f005e50209131d59646f2f850f2e62e8952aebb2c1c58101b3e0e34f0477aa09",
+          "global_raw_value_sha256": "f005e50209131d59646f2f850f2e62e8952aebb2c1c58101b3e0e34f0477aa09",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3597b0e76a8013df97d28bb3b866a9eb4cfa53adc025a3e2a2410ecf2a01d91a",
+          "global_raw_value_sha256": "3597b0e76a8013df97d28bb3b866a9eb4cfa53adc025a3e2a2410ecf2a01d91a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "time": 90,
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true,
+      "time_records": 90,
+      "time_first_last": [
+        "2009-10-03 00:00:00",
+        "2009-12-31 00:00:00"
+      ]
+    },
+    "meteorology.mswep_mswx_metsim_daily_2010.nc": {
+      "variables": {
+        "prec": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "344f3e30cc60f404802be107cd3e0544d826cb85ad937deb1c8162a7735542bf",
+          "global_raw_value_sha256": "344f3e30cc60f404802be107cd3e0544d826cb85ad937deb1c8162a7735542bf",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "t_min": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "775f69bbdd05c8377db205c18322177d7bb29f515c6f8a9ddcbab74795de5559",
+          "global_raw_value_sha256": "775f69bbdd05c8377db205c18322177d7bb29f515c6f8a9ddcbab74795de5559",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "t_max": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f8fd6d581108f51148d07780e4588c5c4a125ae74c3af8bfda4497e760f96ea2",
+          "global_raw_value_sha256": "f8fd6d581108f51148d07780e4588c5c4a125ae74c3af8bfda4497e760f96ea2",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "wind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "fe3ed51b44dcdc67825c8e2a9e713b630a492e0cb771e14ca9d8561b2bc164f4",
+          "global_raw_value_sha256": "fe3ed51b44dcdc67825c8e2a9e713b630a492e0cb771e14ca9d8561b2bc164f4",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "081984cd95c92b0900113a7c410b2f4c05da0333e32586cb24818ecf4258fd69",
+          "global_raw_value_sha256": "081984cd95c92b0900113a7c410b2f4c05da0333e32586cb24818ecf4258fd69",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "time": 365,
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true,
+      "time_records": 365,
+      "time_first_last": [
+        "2010-01-01 00:00:00",
+        "2010-12-31 00:00:00"
+      ]
+    },
+    "forcing.forcing_2010.nc": {
+      "variables": {
+        "AIR_TEMP": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "fc7cdea817fee3e4090257c8e057c9e78fc7e9d1cf40971f1893ba61c351b413",
+          "global_raw_value_sha256": "fc7cdea817fee3e4090257c8e057c9e78fc7e9d1cf40971f1893ba61c351b413",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "PREC": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e2ceef740b645798d36a9fedee02e916ae99e92b33bb228731e3c5ae7074a561",
+          "global_raw_value_sha256": "e2ceef740b645798d36a9fedee02e916ae99e92b33bb228731e3c5ae7074a561",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "SWDOWN": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "75254a3ba7d9356540e5fd56f5f9ad560359ffeccf7a27c94bec62cd4cb966c7",
+          "global_raw_value_sha256": "75254a3ba7d9356540e5fd56f5f9ad560359ffeccf7a27c94bec62cd4cb966c7",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "LWDOWN": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "59d15ba002f1a53d316e0096e1516ee2ef16296aa3a999ee5c2c5f0e686f43ae",
+          "global_raw_value_sha256": "59d15ba002f1a53d316e0096e1516ee2ef16296aa3a999ee5c2c5f0e686f43ae",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "VP": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "142078affb806f46489a8b890a72f965a2c34dfa8edcbe5392cd9f6d7525a80a",
+          "global_raw_value_sha256": "142078affb806f46489a8b890a72f965a2c34dfa8edcbe5392cd9f6d7525a80a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "PRESSURE": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "767dae9421b2739ed9990c0eb9e1fbce34fe96932a8bf4a45a20443dfa173476",
+          "global_raw_value_sha256": "767dae9421b2739ed9990c0eb9e1fbce34fe96932a8bf4a45a20443dfa173476",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "WIND": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "eeab3aa9525008f538a5b4f085281559d98d622b0aba3c335e26b0fe7fc70e23",
+          "global_raw_value_sha256": "eeab3aa9525008f538a5b4f085281559d98d622b0aba3c335e26b0fe7fc70e23",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "c0ad9f1afe956b7e4c96dec028743ade0d28819b17808d5a5676e124692f6f31",
+          "global_raw_value_sha256": "c0ad9f1afe956b7e4c96dec028743ade0d28819b17808d5a5676e124692f6f31",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "time": 1460,
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true,
+      "time_records": 1460,
+      "time_first_last": [
+        "2010-01-01 00:00:00",
+        "2010-12-31 18:00:00"
+      ]
+    },
+    "simulation.parameters": {
+      "variables": {
+        "timesteps": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "global_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "full_time_length": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "global_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "subset_length": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "global_raw_value_sha256": "85dd751867e3155c7f2e23e8446546906f5bf617d4d985ed474822613764d69e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "unit_hydrograph_dt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "global_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3313e63243b302398f4290158037cd94a25eaeea5194109e88d71d997331e5b7",
+          "global_raw_value_sha256": "3313e63243b302398f4290158037cd94a25eaeea5194109e88d71d997331e5b7",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "97eb9358311afefd23a2b58bc16f021c8312f0af170d74f44e84453ecab11834",
+          "global_raw_value_sha256": "97eb9358311afefd23a2b58bc16f021c8312f0af170d74f44e84453ecab11834",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "global_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8",
+          "global_raw_value_sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "global_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_number": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "global_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "global_raw_value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_upstream_area": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "4a7905365a163d90a91dd1a5603749237fb37f2ae162ea719484f60a035ad379",
+          "global_raw_value_sha256": "4a7905365a163d90a91dd1a5603749237fb37f2ae162ea719484f60a035ad379",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_upstream_gridcells": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f00061f6703ccf02a5d5d1ad9d83f2d4db90c9481268364eccdada3e2214d0fe",
+          "global_raw_value_sha256": "f00061f6703ccf02a5d5d1ad9d83f2d4db90c9481268364eccdada3e2214d0fe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_name": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": false,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d0da2c4db5752b1876b2febf3cca2ab2277b69f9e577ae907384a42372f3198d",
+          "global_raw_value_sha256": "bae143f1c3df5214043960ff4c9a694a83ea4fa8ae7ef3a16c6575fd6823fcbb",
+          "comparison_class": "generated_station_identity"
+        },
+        "source_lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "7d07b3b1b1a6005011a0d079b0dd208ef4db6d9846c31c7770bc97f3ec1576f6",
+          "global_raw_value_sha256": "7d07b3b1b1a6005011a0d079b0dd208ef4db6d9846c31c7770bc97f3ec1576f6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "ad6dabf737430e75cab83146b1228409f820b45431896ddfd26b313880894217",
+          "global_raw_value_sha256": "ad6dabf737430e75cab83146b1228409f820b45431896ddfd26b313880894217",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "afd9dfda78c4a4ca093addfefed91a1209737acad8ed87ebe2001d5a682a2a68",
+          "global_raw_value_sha256": "afd9dfda78c4a4ca093addfefed91a1209737acad8ed87ebe2001d5a682a2a68",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "dd10d1e9c5705dde845f533808f5ac768b9c22da5f990a99e053a81b526415a4",
+          "global_raw_value_sha256": "dd10d1e9c5705dde845f533808f5ac768b9c22da5f990a99e053a81b526415a4",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "41bfcd8e1af879395829d41e71a0ad2126a1452cbe41fab611c931a611ed6339",
+          "global_raw_value_sha256": "41bfcd8e1af879395829d41e71a0ad2126a1452cbe41fab611c931a611ed6339",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source_time_offset": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "global_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "source2outlet_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "global_raw_value_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "unit_hydrograph": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "db4f697f1ad2c8bbb8a3793192d4f2d9b981eb633d4b838b276755db11bf21a6",
+          "global_raw_value_sha256": "db4f697f1ad2c8bbb8a3793192d4f2d9b981eb633d4b838b276755db11bf21a6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "timesteps": 50,
+        "outlets": 1,
+        "nc_chars": 256,
+        "sources": 145,
+        "tracers": 1
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    },
+    "simulation.vic": {
+      "variables": {
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f22088772f75e50f0a9835e4d98495c4201216f59ff49dc5a9e3dbdd3850e7f2",
+          "global_raw_value_sha256": "f22088772f75e50f0a9835e4d98495c4201216f59ff49dc5a9e3dbdd3850e7f2",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "time_bnds": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e5daea941f8549a7a450d4edff2b45937f634dc59b11d231026f259116bcdb5b",
+          "global_raw_value_sha256": "e5daea941f8549a7a450d4edff2b45937f634dc59b11d231026f259116bcdb5b",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_PREC": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "705a998dfdc9eb6c1fc7aef763936f8705148ef3bec0b226797cf478823146c5",
+          "global_raw_value_sha256": "705a998dfdc9eb6c1fc7aef763936f8705148ef3bec0b226797cf478823146c5",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_RAINF": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "705a998dfdc9eb6c1fc7aef763936f8705148ef3bec0b226797cf478823146c5",
+          "global_raw_value_sha256": "705a998dfdc9eb6c1fc7aef763936f8705148ef3bec0b226797cf478823146c5",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_SNOWF": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "35afb8bef0d3598ca5b87393fb5774504cc57c62faefc5b3eff5427d015e362a",
+          "global_raw_value_sha256": "35afb8bef0d3598ca5b87393fb5774504cc57c62faefc5b3eff5427d015e362a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_AIR_TEMP": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "f9cda0ea94f98a019bffe3be524d51aee878e60a1a6087c1333a9cda79163a3d",
+          "global_raw_value_sha256": "f9cda0ea94f98a019bffe3be524d51aee878e60a1a6087c1333a9cda79163a3d",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_RUNOFF": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d9029716397c9d5258c9ba4c57227b1130589ce78d30fdf1ffbeba1f5519fc3c",
+          "global_raw_value_sha256": "d9029716397c9d5258c9ba4c57227b1130589ce78d30fdf1ffbeba1f5519fc3c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_BASEFLOW": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5c07b89ed4f7b7283ca692ef008db1e02f250683d3b3bbf5a1079b3ce95fb385",
+          "global_raw_value_sha256": "5c07b89ed4f7b7283ca692ef008db1e02f250683d3b3bbf5a1079b3ce95fb385",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_EVAP": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "a69a995cc9640b78abef876c8bfab283c8d5d57fc26ac8ce18e25567aad66f8d",
+          "global_raw_value_sha256": "a69a995cc9640b78abef876c8bfab283c8d5d57fc26ac8ce18e25567aad66f8d",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_SWE": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "35afb8bef0d3598ca5b87393fb5774504cc57c62faefc5b3eff5427d015e362a",
+          "global_raw_value_sha256": "35afb8bef0d3598ca5b87393fb5774504cc57c62faefc5b3eff5427d015e362a",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_SOIL_MOIST": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "a1e5d2e0f5de5519ee5bc6b10acc846d413bafc70f0f267dc6c511fe118cc3ab",
+          "global_raw_value_sha256": "a1e5d2e0f5de5519ee5bc6b10acc846d413bafc70f0f267dc6c511fe118cc3ab",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "snow_band": 5,
+        "front": 3,
+        "frost_area": 1,
+        "nlayer": 3,
+        "lon": 14,
+        "lat": 16,
+        "node": 10,
+        "root_zone": 3,
+        "veg_class": 17,
+        "time": 60,
+        "nv": 2
+      },
+      "dimensions_equal": true,
+      "variables_equal": true,
+      "time_records": 60,
+      "time_first_last": [
+        "2010-01-01 00:00:00",
+        "2010-03-01 00:00:00"
+      ]
+    },
+    "simulation.rvic": {
+      "variables": {
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "aad125de77ead0b971f57620388f73dc032eceafa0ba1332cbbf41056e172991",
+          "global_raw_value_sha256": "aad125de77ead0b971f57620388f73dc032eceafa0ba1332cbbf41056e172991",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "time_bnds": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "0dc48d13ab8edd968d8e52a530e1551498c3d7d8010cfddb3c871a07df1e933e",
+          "global_raw_value_sha256": "0dc48d13ab8edd968d8e52a530e1551498c3d7d8010cfddb3c871a07df1e933e",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "1fb444780b696265b8121bf0e85a4a74bf1bbad61753101f053b80e04dc395ab",
+          "global_raw_value_sha256": "1fb444780b696265b8121bf0e85a4a74bf1bbad61753101f053b80e04dc395ab",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "251112f0ca193ff585c66ba5919e36c922355a294f72d5f8f30cd78a46861046",
+          "global_raw_value_sha256": "251112f0ca193ff585c66ba5919e36c922355a294f72d5f8f30cd78a46861046",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "global_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "9f076b7eb7fdc0311cd3208cdbbebbf8014dd3a05e35191c96947b358a362b40",
+          "global_raw_value_sha256": "9f076b7eb7fdc0311cd3208cdbbebbf8014dd3a05e35191c96947b358a362b40",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "global_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_name": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": false,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "d0da2c4db5752b1876b2febf3cca2ab2277b69f9e577ae907384a42372f3198d",
+          "global_raw_value_sha256": "bae143f1c3df5214043960ff4c9a694a83ea4fa8ae7ef3a16c6575fd6823fcbb",
+          "comparison_class": "generated_station_identity"
+        },
+        "streamflow": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "24dde879aab1877179bb8eecf014e28130f9f2194b9e78bf7f5ff633ef3ae7e4",
+          "global_raw_value_sha256": "24dde879aab1877179bb8eecf014e28130f9f2194b9e78bf7f5ff633ef3ae7e4",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "time": 60,
+        "nv": 2,
+        "outlets": 1,
+        "nc_chars": 256
+      },
+      "dimensions_equal": true,
+      "variables_equal": true,
+      "time_records": 60,
+      "time_first_last": [
+        "2010-01-01 12:00:00",
+        "2010-03-01 12:00:00"
+      ]
+    },
+    "simulation.rvic_restart": {
+      "variables": {
+        "time": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "88b247d206205c4f05d011980824488a2c6642d2fbc713f58d7b1f8d176baeb8",
+          "global_raw_value_sha256": "88b247d206205c4f05d011980824488a2c6642d2fbc713f58d7b1f8d176baeb8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timesteps": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "global_raw_value_sha256": "99497192bf328b83b2a1aba35de790ef0e3164873cd7479b8d3652741a93eb06",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "unit_hydrograph_dt": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "global_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_type": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "3f710ac088db33363087de2b9a657541fe5447821debaa9fe5cbd538eb1a5f29",
+          "global_raw_value_sha256": "3f710ac088db33363087de2b9a657541fe5447821debaa9fe5cbd538eb1a5f29",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_step_sec": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "global_raw_value_sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_start_ymd": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "e37bd86d80d54b8f2a7faa1ea1fabd78687296238c1e061f0d81621763e5b1f8",
+          "global_raw_value_sha256": "e37bd86d80d54b8f2a7faa1ea1fabd78687296238c1e061f0d81621763e5b1f8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_start_tod": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "global_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_ref_ymd": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5fc80dac618bd48889c1d5d73b322ca951f9412e924ae010a02e827230d93fc2",
+          "global_raw_value_sha256": "5fc80dac618bd48889c1d5d73b322ca951f9412e924ae010a02e827230d93fc2",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_ref_tod": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "global_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_curr_ymd": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "1a712fe39a90c26c68cc9560a5a4546735ea8cc644a5e9796732fcd0b9e197ad",
+          "global_raw_value_sha256": "1a712fe39a90c26c68cc9560a5a4546735ea8cc644a5e9796732fcd0b9e197ad",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "timemgr_rst_curr_tod": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "global_raw_value_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "locfnh": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": false,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "c2a86b9f0979061dda2d90969a5826471336e50b3b6f921b151529e6ab7d18b6",
+          "global_raw_value_sha256": "0234c409b7c8580b41b2db1b6d5114d2dc540023360ff7d7434c0fead7df3a64",
+          "comparison_class": "run_local_output_filename"
+        },
+        "locfnhr": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": false,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "a7ff8e04ae9eec9a3492f644bd98d3478183d06e3df335224a81700af3e56f8e",
+          "global_raw_value_sha256": "19f58b98229f7345d8c933459c6211e6fad71ecc1a4db65b7b5c3a8366177e20",
+          "comparison_class": "run_local_output_filename"
+        },
+        "outlet_y_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "9f076b7eb7fdc0311cd3208cdbbebbf8014dd3a05e35191c96947b358a362b40",
+          "global_raw_value_sha256": "9f076b7eb7fdc0311cd3208cdbbebbf8014dd3a05e35191c96947b358a362b40",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_x_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "global_raw_value_sha256": "43c66c260828c9839f26474151db105481ff92f5e01377f75389d4ce3d2dd574",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "outlet_decomp_ind": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "global_raw_value_sha256": "88984d5296621df42a642877e38a4b79a37ada684b2d36b1881903f25c4f8ebe",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "LIQ_ring": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "9227ff64ed8ed7356f62df7ce730ae338e67c8f282bdee614a84546f3a80d222",
+          "global_raw_value_sha256": "9227ff64ed8ed7356f62df7ce730ae338e67c8f282bdee614a84546f3a80d222",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "time": 1,
+        "timesteps": 50,
+        "tapes": 1,
+        "max_chars": 406,
+        "outlets": 1
+      },
+      "dimensions_equal": false,
+      "variables_equal": true,
+      "time_records": 1,
+      "time_first_last": [
+        "2010-03-02 00:00:00",
+        "2010-03-02 00:00:00"
+      ]
+    },
+    "analysis.mean_fields": {
+      "variables": {
+        "lat": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "global_raw_value_sha256": "76df47c98fad2d6d45790f8ee686e49266b0563b34c5fe9a3852977cf3dcf3c6",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "lon": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "global_raw_value_sha256": "473f95e59e2166f32d3372c6511857db2e728e4136e87206053151726d562aa8",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "mask": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "global_raw_value_sha256": "5faeb5c08c140bc652e9225acf91ea21a75f4be1d99ad14f9fe8ca7163b4dcc1",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_PREC": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "155948974dd3a441bf3c4977a3462fc656c6d6f4f3e68aaa7f0aa75721faad92",
+          "global_raw_value_sha256": "155948974dd3a441bf3c4977a3462fc656c6d6f4f3e68aaa7f0aa75721faad92",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_AIR_TEMP": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "27fa6905b63c56d168e57d225119d4e3121191235857bfe1fdc53b8d9a582222",
+          "global_raw_value_sha256": "27fa6905b63c56d168e57d225119d4e3121191235857bfe1fdc53b8d9a582222",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_RUNOFF": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "40cd9fbca666649a1f873b12827081b3c9f4884269e18366101988ba1a90ab46",
+          "global_raw_value_sha256": "40cd9fbca666649a1f873b12827081b3c9f4884269e18366101988ba1a90ab46",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        },
+        "OUT_BASEFLOW": {
+          "dimensions_equal": true,
+          "dtype_equal": true,
+          "values_equal": true,
+          "attributes_equal": {
+            "units": true,
+            "calendar": true,
+            "_FillValue": true,
+            "missing_value": true,
+            "scale_factor": true,
+            "add_offset": true,
+            "standard_name": true
+          },
+          "cropped_raw_value_sha256": "2e7b681fe9fc0547ffc55e4bda45ce3454e68daa3298e97a4ee2ccdd494f1536",
+          "global_raw_value_sha256": "2e7b681fe9fc0547ffc55e4bda45ce3454e68daa3298e97a4ee2ccdd494f1536",
+          "max_absolute_difference": 0.0,
+          "max_relative_difference_on_nonzero": 0.0,
+          "nonfinite_locations_equal": true
+        }
+      },
+      "dimensions": {
+        "lat": 16,
+        "lon": 14
+      },
+      "dimensions_equal": true,
+      "variables_equal": true
+    }
+  },
+  "runs": {
+    "cropped": {
+      "run_id": "42573e1b663c4cb3812e94c901117e36",
+      "logical_task_id": "7d1b433cdd44432f80c01481870e2cbc",
+      "elapsed_seconds": 49.4,
+      "acceptance_status": "accepted",
+      "stage_seconds": {
+        "routing": 17.465683,
+        "parameters": 1.051073,
+        "meteorology": 2.726822,
+        "forcing": 13.002198,
+        "simulation": 13.584759
+      },
+      "output_bytes": 38721865
+    },
+    "global": {
+      "run_id": "28afc31ec8e7422cbcf9248c749b3ac2",
+      "logical_task_id": "a125f5c385ac42aba84cc029b4994474",
+      "elapsed_seconds": 57.4,
+      "acceptance_status": "accepted",
+      "stage_seconds": {
+        "routing": 17.817864,
+        "parameters": 3.887123,
+        "meteorology": 7.646449,
+        "forcing": 12.991756,
+        "simulation": 13.789355
+      },
+      "output_bytes": 20447483
+    }
+  },
+  "not_tested": [
+    "independent_deployment",
+    "public_GitHub_clone",
+    "hydrological_fit_or_warmup_sufficiency"
+  ],
+  "code_files_changed_during_runs": [],
+  "checked_code_files": 222,
+  "expected_identity_differences": {
+    "outlet_name": "Each file matches its own reviewed station identity; both map to the identical BLUMENAU coordinates and native outlet.",
+    "restart_file_names": "locfnh points to the actual respective RVIC history file; locfnhr is the corresponding next-day history filename.",
+    "restart_max_chars": "406 versus 405 solely from cropped/global directory-name lengths; all scientific dimensions equal."
+  },
+  "raw_comparison_differences": [
+    "routing.parameter_file.outlet_name",
+    "simulation.parameters.outlet_name",
+    "simulation.rvic.outlet_name",
+    "simulation.rvic_restart.structure",
+    "simulation.rvic_restart.locfnh",
+    "simulation.rvic_restart.locfnhr"
+  ],
+  "unresolved_scientific_differences": [],
+  "scientific_variables_compared": 195,
+  "maximum_numeric_absolute_difference": 0.0,
+  "package_metadata_unchanged": true
+}

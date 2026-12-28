@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "met-forcing-prep"
+version = "0.1.0"
+description = "Configuration-driven ERA5-Land input preparation for MetSim"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "netCDF4>=1.7,<2",
+    "numpy>=1.26,<3",
+    "pandas>=2,<4",
+    "rasterio>=1.4,<2",
+    "xarray>=2024.7",
+]
+
+[project.optional-dependencies]
+download = ["cdsapi>=0.7,<1"]
+
+[project.scripts]
+met-forcing-prep = "met_forcing_prep.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

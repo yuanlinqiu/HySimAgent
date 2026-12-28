@@ -1,0 +1,21 @@
+name: metsim
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - xarray
+  - pandas=2.3.3
+  - numpy
+  - netcdf4
+  - cftime
+  - numba
+  - pyyaml
+  - scipy
+  - dask
+  - distributed
+  - setuptools>=64
+  - wheel
+  - pip
+# Install the maintained source separately:
+# .venv/metsim/bin/python -m pip install --no-deps --no-build-isolation -e src/metsim

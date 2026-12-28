@@ -1,0 +1,135 @@
+{
+  "case": "BLUMENAU",
+  "dataset_version": "blumenau_sources_v6",
+  "period": [
+    "2010-01-01",
+    "2010-03-01"
+  ],
+  "days": 60,
+  "VIC_step_hours": 6,
+  "RVIC_output": "daily",
+  "warmup": false,
+  "calibration": false,
+  "model_grid_degrees": 0.1,
+  "estuary_case_entry": "Web workbench with the shared modeling backend",
+  "notes": [
+    "All scientific NetCDF values, valid masks, and checked scientific metadata matched exactly.",
+    "Five run-generated outlet labels or restart filenames were checked against the corresponding run products.",
+    "Original spatial-coordinate precision differences are recorded separately from raster and model values.",
+    "The sampled three outlets cover one gauge, one inland tributary, and one estuary."
+  ],
+  "outlets": [
+    {
+      "site": "station",
+      "upstream_units": 255,
+      "requested": [
+        -49.0653,
+        -26.9181
+      ],
+      "outlet": {
+        "longitude": -49.065,
+        "latitude": -26.91833333333333,
+        "upstream_area_km2": 11921.8759765625
+      },
+      "scientific_variables": 195,
+      "netcdf_files": 15,
+      "max_absolute_numeric_difference": 0.0,
+      "streamflow": {
+        "units": "m3/s",
+        "min": 1.4651494026184082,
+        "mean": 258.9767761230469,
+        "max": 1136.735595703125,
+        "peak_date": "2010-01-13"
+      },
+      "spatial_checks_passed": 16,
+      "spatial_checks_total": 16,
+      "verified_generated_identity_variables": 5,
+      "coordinate_precision": {
+        "native_outlet_max_delta_degrees": 3.552713678800501e-15,
+        "snap_distance_delta_m": 7.060521056700964e-10,
+        "native_geometry_hausdorff_degrees": 7.105427357601002e-15,
+        "native_geometry_symmetric_difference_square_degrees": 1.6170768428006376e-14,
+        "native_upstream_mask_transform_max_delta_degrees": 3.552713678800501e-15,
+        "native_direction_transform_max_delta_degrees": 3.552713678800501e-15,
+        "native_upstream_area_transform_max_delta_degrees": 3.552713678800501e-15,
+        "coordinate_tolerance_degrees": 2.2737367544323206e-13,
+        "snap_distance_tolerance_m": 1e-07
+      },
+      "comid": 64047649
+    },
+    {
+      "site": "tributary",
+      "upstream_units": 31,
+      "requested": [
+        -48.9092946,
+        -27.085128
+      ],
+      "outlet": {
+        "longitude": -48.909166666666664,
+        "latitude": -27.084999999999997,
+        "upstream_area_km2": 1231.6793212890625
+      },
+      "scientific_variables": 195,
+      "netcdf_files": 15,
+      "max_absolute_numeric_difference": 0.0,
+      "streamflow": {
+        "units": "m3/s",
+        "min": 0.17308737337589264,
+        "mean": 17.962312698364258,
+        "max": 130.68218994140625,
+        "peak_date": "2010-01-13"
+      },
+      "spatial_checks_passed": 16,
+      "spatial_checks_total": 16,
+      "verified_generated_identity_variables": 5,
+      "coordinate_precision": {
+        "native_outlet_max_delta_degrees": 0.0,
+        "snap_distance_delta_m": 0.0,
+        "native_upstream_mask_transform_max_delta_degrees": 0.0,
+        "native_direction_transform_max_delta_degrees": 0.0,
+        "native_upstream_area_transform_max_delta_degrees": 0.0,
+        "coordinate_tolerance_degrees": 2.2737367544323206e-13,
+        "snap_distance_tolerance_m": 1e-07
+      },
+      "comid": 64048411
+    },
+    {
+      "site": "mouth",
+      "upstream_units": 329,
+      "requested": [
+        -48.65707397460938,
+        -26.907987769830967
+      ],
+      "outlet": {
+        "longitude": -48.65416666666667,
+        "latitude": -26.90333333333333,
+        "upstream_area_km2": 14930.185546875
+      },
+      "scientific_variables": 195,
+      "netcdf_files": 15,
+      "max_absolute_numeric_difference": 0.0,
+      "streamflow": {
+        "units": "m3/s",
+        "min": 1.110243797302246,
+        "mean": 330.9549865722656,
+        "max": 1375.0816650390625,
+        "peak_date": "2010-01-13"
+      },
+      "spatial_checks_passed": 16,
+      "spatial_checks_total": 16,
+      "verified_generated_identity_variables": 5,
+      "coordinate_precision": {
+        "native_outlet_max_delta_degrees": 3.552713678800501e-15,
+        "snap_distance_delta_m": 3.5424818634055555e-10,
+        "native_geometry_hausdorff_degrees": 7.105427357601002e-15,
+        "native_geometry_symmetric_difference_square_degrees": 1.8035943109377088e-14,
+        "native_upstream_mask_transform_max_delta_degrees": 3.552713678800501e-15,
+        "native_direction_transform_max_delta_degrees": 3.552713678800501e-15,
+        "native_upstream_area_transform_max_delta_degrees": 3.552713678800501e-15,
+        "coordinate_tolerance_degrees": 2.2737367544323206e-13,
+        "snap_distance_tolerance_m": 1e-07
+      },
+      "comid": 64047633
+    }
+  ]
+}

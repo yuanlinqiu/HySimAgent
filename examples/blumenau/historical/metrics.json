@@ -1,0 +1,76 @@
+{
+  "calibration": {
+    "status": "scored",
+    "kge": 0.6425647039562785,
+    "loss": 0.3574352960437215,
+    "pairs": 2922,
+    "correlation": 0.7129985492302796,
+    "alpha": 0.961971379842004,
+    "beta": 0.7903718001727406,
+    "definition": "KGE_2009",
+    "auxiliary": {
+      "nse": {
+        "status": "scored",
+        "value": 0.40126946783830497
+      },
+      "volume_error_m3": {
+        "status": "scored",
+        "value": -14466022040.23532,
+        "units": "m3",
+        "sign": "positive_is_overprediction",
+        "definition": "86400 * sum(Q_sim - Q_obs) on fixed valid daily pairs"
+      },
+      "log_nse": {
+        "status": "scored",
+        "value": -0.561215841049393,
+        "epsilon_m3_s": 2.7334143086926765,
+        "epsilon_rule": "0.01 * mean_observed_flow_on_fixed_period_mask",
+        "transform": "natural_log(Q + epsilon)"
+      },
+      "volume_bias_percent": {
+        "status": "scored",
+        "value": -20.962819982725954,
+        "units": "%",
+        "sign": "positive_is_overprediction",
+        "definition": "100 * sum(Q_sim - Q_obs) / sum(Q_obs)"
+      }
+    }
+  },
+  "validation": {
+    "status": "scored",
+    "kge": 0.6608418294781604,
+    "loss": 0.3391581705218396,
+    "pairs": 1826,
+    "correlation": 0.8150328998147099,
+    "alpha": 0.76739664992725,
+    "beta": 0.8365646365816142,
+    "definition": "KGE_2009",
+    "auxiliary": {
+      "nse": {
+        "status": "scored",
+        "value": 0.6397935114106275
+      },
+      "volume_error_m3": {
+        "status": "scored",
+        "value": -9070758873.266747,
+        "units": "m3",
+        "sign": "positive_is_overprediction",
+        "definition": "86400 * sum(Q_sim - Q_obs) on fixed valid daily pairs"
+      },
+      "log_nse": {
+        "status": "scored",
+        "value": 0.2061200610459163,
+        "epsilon_m3_s": 3.517896626506024,
+        "epsilon_rule": "0.01 * mean_observed_flow_on_fixed_period_mask",
+        "transform": "natural_log(Q + epsilon)"
+      },
+      "volume_bias_percent": {
+        "status": "scored",
+        "value": -16.34353634183858,
+        "units": "%",
+        "sign": "positive_is_overprediction",
+        "definition": "100 * sum(Q_sim - Q_obs) / sum(Q_obs)"
+      }
+    }
+  }
+}

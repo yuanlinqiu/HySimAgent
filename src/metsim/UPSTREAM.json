@@ -1,0 +1,31 @@
+{
+  "project": "UW-Hydro/MetSim",
+  "url": "https://github.com/UW-Hydro/MetSim",
+  "upstream_version": "2.4.4",
+  "upstream_revision": "a4b4c52ce310c80dfd4d5f37c98e1fdbb9e4a676",
+  "local_version": "2.4.4-x",
+  "distribution_version": "2.4.4+x",
+  "license": "GPL-3.0-or-later",
+  "baseline_sha256": {
+    "constants.py": "4b106a543dc4fa9265e823d25e645b04350b12caf36ad670324b34920b7a0c28",
+    "physics.py": "6689601b6c11c5a49453ed76aef4e2e6fc7e71b0a706f5535722f7d322969832",
+    "io.py": "e353c10270fcc8d59264bfe6a2f264b2363a83c9e7662a05340cf3addfb20abb",
+    "_version.py": "2a8c2bc72304ec94ff8abb8d14f1d455dc47d4ab2b80d950625edadc3b29856b",
+    "metsim.py": "5713d267260fbf6397341c50ead6eab3113455b06188e2890c8c8942146c0e72",
+    "units.py": "594ff8c2997272926ccfc72ed920bf1005bc30fd422b31bea6f9fab8e466a269",
+    "disaggregate.py": "8fdf79976cf76291ff422a55d06cea954aa68f26004b3394cd9b2d9f302ad8db",
+    "__init__.py": "b6f120266f55a4b02f8d58f0e57b3b47f98853897da993ebe77d00e371f5d79c",
+    "datetime.py": "5e82ea552312698f9b05f94503d61085b2f2766c190a9c9061a8ba4fa38c7df7",
+    "cli/ms.py": "77bf9ab5274243346a2924afacfa622c9abca1eae49bd6d91c3a323e95a98e19",
+    "cli/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "methods/passthrough.py": "f42ed204dc72f9d9e3a94c30e8ccf3a7eff60fcc09911cefab23726fee40ce2a",
+    "methods/mtclim.py": "1384a5386720ad58c75e6ea1bee40b025ed5fe953903f1a97d81a9a330ca12c7",
+    "methods/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "changes": [
+    "Signed-byte sunrise and sunset mask",
+    "Numba local-time shortwave accumulation preserving summation order",
+    "Numba disk cache for solar geometry and shortwave",
+    "Local version and independent package metadata"
+  ]
+}

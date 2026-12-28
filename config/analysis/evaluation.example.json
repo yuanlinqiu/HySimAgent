@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "station": {
+    "id": "my_station",
+    "outlet": "CUSTOM_my_station_OUTLET",
+    "source": "custom",
+    "observations": "/path/to/my_station_daily.csv",
+    "format": "csv_ymd",
+    "units": "m3/s",
+    "day_timezone": "UTC"
+  },
+  "periods": [
+    {"name": "evaluation", "start": "2001-01-01", "end": "2001-12-31"},
+    {"name": "validation", "start": "2002-01-01", "end": "2002-12-31"}
+  ],
+  "metrics": ["nse", "kge_2009", "pbias", "rmse", "mae", "log_nse"],
+  "minimum_valid_fraction": 0.6,
+  "warmup": {"start": "2000-01-01", "end": "2000-12-31"}
+}

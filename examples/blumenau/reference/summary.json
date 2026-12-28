@@ -1,0 +1,55 @@
+{
+  "start": "2010-01-01",
+  "end": "2010-03-01",
+  "days": 60,
+  "units": "m3/s",
+  "min": 1.4651494026184082,
+  "max": 1136.735595703125,
+  "scope": "Descriptive results; no observation comparison or skill assessment",
+  "temporal_mean": "Equal weight per daily record; all simulation days, no spin-up excluded",
+  "basin_weight": "domain area * frac, within active mask",
+  "fields": {
+    "OUT_PREC": {
+      "label": "Precipitation",
+      "units": "mm/day",
+      "min": 1.4906250009934108,
+      "max": 17.944792004923027,
+      "basin_area_weighted_mean": 6.563611357423942
+    },
+    "OUT_AIR_TEMP": {
+      "label": "Daily mean air temperature (simulation-period mean)",
+      "units": "degC",
+      "min": 19.281451908747353,
+      "max": 25.764124075571697,
+      "basin_area_weighted_mean": 22.932404624244572
+    },
+    "OUT_RUNOFF": {
+      "label": "Surface runoff (VIC)",
+      "units": "mm/day",
+      "min": 0.10355304136526702,
+      "max": 9.257661528575893,
+      "basin_area_weighted_mean": 1.5139678876572142
+    },
+    "OUT_BASEFLOW": {
+      "label": "Baseflow (VIC)",
+      "units": "mm/day",
+      "min": 0.0007213513987759749,
+      "max": 5.088253421150148,
+      "basin_area_weighted_mean": 0.36350821313261483
+    }
+  },
+  "flow": {
+    "units": "m3/s",
+    "min": 1.4651494026184082,
+    "mean": 258.9767761230469,
+    "max": 1136.735595703125,
+    "peak_date": "2010-01-13"
+  },
+  "precipitation": {
+    "units": "mm/day",
+    "source": "VIC OUT_PREC",
+    "area_basis": "station_upstream",
+    "area_km2": 11930.329949701285,
+    "total_mm": 393.8152947435857
+  }
+}

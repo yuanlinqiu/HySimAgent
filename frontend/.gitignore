@@ -1,0 +1,4 @@
+.cache/
+*.local.json
+*.local.toml
+__pycache__/

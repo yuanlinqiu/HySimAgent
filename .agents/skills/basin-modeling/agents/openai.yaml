@@ -1,0 +1,4 @@
+interface:
+  display_name: "Basin Modeling"
+  short_description: "Configure, submit and deliver basin simulations or calibration"
+  default_prompt: "Use $basin-modeling to configure my basin simulation or calibration and submit it within the confirmed scope."

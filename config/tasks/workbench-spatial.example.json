@@ -1,0 +1,10 @@
+{
+  "data_cache_root": null,
+  "use_registered_data_cache": true,
+  "max_upstream_units": 100000,
+  "initial_view": {
+    "lat": 28.0,
+    "lon": 103.5,
+    "zoom": 7
+  }
+}

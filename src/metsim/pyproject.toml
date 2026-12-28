@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metsim"
+# The model displays 2.4.4-x; package metadata requires a PEP 440 local version.
+version = "2.4.4+x"
+description = "MetSim maintained with VIC5-rvic, based on upstream 2.4.4"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.12"
+dependencies = [
+    "numpy", "pandas==2.3.3", "xarray", "netCDF4", "cftime",
+    "scipy", "numba", "dask", "distributed", "PyYAML",
+]
+
+[project.scripts]
+ms = "metsim.cli.ms:main"
+
+[tool.setuptools]
+packages = ["metsim", "metsim.cli", "metsim.methods"]
+include-package-data = true
+
+[tool.setuptools.package-dir]
+metsim = "."
+"metsim.cli" = "cli"
+"metsim.methods" = "methods"
+
+[tool.setuptools.package-data]
+metsim = ["LICENSE", "UPSTREAM.json", "README.md"]

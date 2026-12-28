@@ -1,0 +1,426 @@
+{
+  "status": "passed",
+  "test_date": "2026-10-05",
+  "validated_utc": "2026-10-05T13:34:44.265046+00:00",
+  "selected": 12,
+  "actual_rvic_and_public_validation_passed": 12,
+  "failed": 0,
+  "exclude_original_31": true,
+  "selected_set_frozen_before_execution": true,
+  "selection": "Predeclared region/area slots; NextDownID=0; 15000..25000 or 35000..45000 km2; closest to 20000/40000 km2 then COMID; no D8, polygon quality or routing outcome filter",
+  "published_area_range_km2": [
+    18736.308496377387,
+    42044.4452521437
+  ],
+  "active_cells_range": [
+    191,
+    854
+  ],
+  "all_passed_cases_have_all_source_cells": true,
+  "native_original_window_cycle_affected_pixels": 0,
+  "final_coarse_cycles": 0,
+  "all_passed_cases_centre_lengths_positive": true,
+  "native_terminal_mismatch_cases": [
+    12034211,
+    56043807
+  ],
+  "native_pixel_fragment_cases": [
+    11071115,
+    23001898,
+    53016794,
+    56043807,
+    65029594,
+    74001324,
+    83021670
+  ],
+  "candidate_mutual_coarse_pair_cases": [
+    11071115,
+    12034211,
+    23001898,
+    25011333,
+    42065378,
+    43008747,
+    53016794,
+    56043807,
+    63007183,
+    65029594,
+    74001324,
+    83021670
+  ],
+  "root_mutual_pair_cases": [
+    11071115,
+    12034211,
+    23001898,
+    25011333,
+    42065378,
+    43008747,
+    53016794,
+    56043807,
+    63007183,
+    65029594,
+    74001324,
+    83021670
+  ],
+  "maximum_absolute_impulse_relative_volume_error": 2.2473927564991374e-11,
+  "native_polygon_iou_min": 1.0,
+  "all_passed_cases_no_omitted_area": true,
+  "unchanged_implementation": true,
+  "new_code_fixes": 0,
+  "shared_policy": {
+    "outlet_mode": "vector_reach",
+    "search_radius_m": 10000,
+    "ambiguity_iou_margin": 1e-06,
+    "resolution_deg": 0.1,
+    "maximum_unrepresented_fraction": 0,
+    "boundary_nodata_policy": "error",
+    "flow_distance_method": "coarse_cell_centres",
+    "station_location": "known_root_coarse_cell_centre"
+  },
+  "runtime": {
+    "preparation": "project .venv/route-prep",
+    "rvic": "project .venv/rvic",
+    "external_project_environments_used": false
+  },
+  "official_merit_upa_available": false,
+  "area_source": "D8-derived spherical accumulation; independent published vector uparea ratio checked for every accepted basin",
+  "scope": "Fresh complete-basin assembly, routing and actual RVIC parameter/kernel validation",
+  "limitations": [
+    "Deterministic 12-basin geographic/area sample; does not prove global generality or a random-sample failure rate",
+    "Not official MERIT upa raster validation",
+    "No VIC/forcing/runoff simulation or observed-flow accuracy evaluation"
+  ],
+  "cases": [
+    {
+      "comid": 11071115,
+      "pfaf": "11",
+      "region": "Africa",
+      "vector_uparea_km2": 19527.932620353164,
+      "status": "passed",
+      "active_cells": 211,
+      "rvic_sources": 211,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 10587.509431449047,
+      "native_pixel_fragment_links": 3,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -2.2313665488458874e-11,
+      "native_candidate_mutual_coarse_pairs": 366,
+      "mutual_pairs_touching_root": [
+        [
+          15,
+          32
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          32,
+          49
+        ]
+      ]
+    },
+    {
+      "comid": 12034211,
+      "pfaf": "12",
+      "region": "Africa",
+      "vector_uparea_km2": 36836.018429402684,
+      "status": "passed",
+      "active_cells": 369,
+      "rvic_sources": 369,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 0.8592969264010829,
+      "terminal_flow_distance_m": 11068.73327060297,
+      "native_pixel_fragment_links": 0,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -4.027470209833157e-12,
+      "native_candidate_mutual_coarse_pairs": 662,
+      "mutual_pairs_touching_root": [
+        [
+          419,
+          451
+        ],
+        [
+          451,
+          452
+        ]
+      ]
+    },
+    {
+      "comid": 23001898,
+      "pfaf": "23",
+      "region": "Europe",
+      "vector_uparea_km2": 19925.11510568897,
+      "status": "passed",
+      "active_cells": 327,
+      "rvic_sources": 327,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 12989.085234123177,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -9.602125929787676e-12,
+      "native_candidate_mutual_coarse_pairs": 571,
+      "mutual_pairs_touching_root": [
+        [
+          383,
+          412
+        ],
+        [
+          411,
+          412
+        ]
+      ]
+    },
+    {
+      "comid": 25011333,
+      "pfaf": "25",
+      "region": "Europe/high latitude",
+      "vector_uparea_km2": 42040.93710554667,
+      "status": "passed",
+      "active_cells": 854,
+      "rvic_sources": 854,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 12527.37894602048,
+      "native_pixel_fragment_links": 0,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -6.608609811036186e-13,
+      "native_candidate_mutual_coarse_pairs": 1477,
+      "mutual_pairs_touching_root": [
+        [
+          37,
+          94
+        ]
+      ]
+    },
+    {
+      "comid": 42065378,
+      "pfaf": "42",
+      "region": "Asia",
+      "vector_uparea_km2": 20273.177413938804,
+      "status": "passed",
+      "active_cells": 269,
+      "rvic_sources": 269,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 14110.720652871423,
+      "native_pixel_fragment_links": 0,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -2.2108990108594158e-11,
+      "native_candidate_mutual_coarse_pairs": 464,
+      "mutual_pairs_touching_root": [
+        [
+          106,
+          127
+        ],
+        [
+          126,
+          127
+        ],
+        [
+          127,
+          128
+        ],
+        [
+          127,
+          148
+        ]
+      ]
+    },
+    {
+      "comid": 43008747,
+      "pfaf": "43",
+      "region": "Asia",
+      "vector_uparea_km2": 39516.07913603685,
+      "status": "passed",
+      "active_cells": 493,
+      "rvic_sources": 493,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 14103.403327022965,
+      "native_pixel_fragment_links": 0,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -3.0148432682939082e-12,
+      "native_candidate_mutual_coarse_pairs": 897,
+      "mutual_pairs_touching_root": [
+        [
+          318,
+          319
+        ]
+      ]
+    },
+    {
+      "comid": 53016794,
+      "pfaf": "53",
+      "region": "Oceania",
+      "vector_uparea_km2": 18736.308496377387,
+      "status": "passed",
+      "active_cells": 191,
+      "rvic_sources": 191,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 15615.69927231965,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -1.5011463857507265e-13,
+      "native_candidate_mutual_coarse_pairs": 333,
+      "mutual_pairs_touching_root": [
+        [
+          52,
+          53
+        ]
+      ]
+    },
+    {
+      "comid": 56043807,
+      "pfaf": "56",
+      "region": "Oceania",
+      "vector_uparea_km2": 39469.55259735099,
+      "status": "passed",
+      "active_cells": 423,
+      "rvic_sources": 423,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 0.9791579074053711,
+      "terminal_flow_distance_m": 15126.157237552627,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -7.194696172554821e-12,
+      "native_candidate_mutual_coarse_pairs": 743,
+      "mutual_pairs_touching_root": [
+        [
+          563,
+          594
+        ],
+        [
+          593,
+          594
+        ],
+        [
+          594,
+          595
+        ]
+      ]
+    },
+    {
+      "comid": 63007183,
+      "pfaf": "63",
+      "region": "South America",
+      "vector_uparea_km2": 42044.4452521437,
+      "status": "passed",
+      "active_cells": 412,
+      "rvic_sources": 412,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 15661.116115749273,
+      "native_pixel_fragment_links": 0,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -5.252422927173952e-13,
+      "native_candidate_mutual_coarse_pairs": 742,
+      "mutual_pairs_touching_root": [
+        [
+          722,
+          748
+        ]
+      ]
+    },
+    {
+      "comid": 65029594,
+      "pfaf": "65",
+      "region": "South America",
+      "vector_uparea_km2": 20554.39543951338,
+      "status": "passed",
+      "active_cells": 376,
+      "rvic_sources": 376,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 13233.358647682131,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -5.019638194330531e-12,
+      "native_candidate_mutual_coarse_pairs": 595,
+      "mutual_pairs_touching_root": [
+        [
+          77,
+          78
+        ],
+        [
+          78,
+          118
+        ]
+      ]
+    },
+    {
+      "comid": 74001324,
+      "pfaf": "74",
+      "region": "North America",
+      "vector_uparea_km2": 21092.53108015484,
+      "status": "passed",
+      "active_cells": 337,
+      "rvic_sources": 337,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 11123.676399846156,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -2.2473927564991374e-11,
+      "native_candidate_mutual_coarse_pairs": 585,
+      "mutual_pairs_touching_root": [
+        [
+          473,
+          511
+        ],
+        [
+          510,
+          511
+        ],
+        [
+          511,
+          512
+        ],
+        [
+          511,
+          549
+        ]
+      ]
+    },
+    {
+      "comid": 83021670,
+      "pfaf": "83",
+      "region": "North America/high latitude",
+      "vector_uparea_km2": 38863.628234921765,
+      "status": "passed",
+      "active_cells": 758,
+      "rvic_sources": 758,
+      "native_polygon_iou": 1.0,
+      "native_terminal_polygon_iou": 1.0,
+      "terminal_flow_distance_m": 5487.12072380622,
+      "native_pixel_fragment_links": 1,
+      "excluded_area_fraction": 0.0,
+      "coarse_cycles": 0,
+      "impulse_relative_volume_error": -5.6746422099393084e-14,
+      "native_candidate_mutual_coarse_pairs": 1366,
+      "mutual_pairs_touching_root": [
+        [
+          1123,
+          1124
+        ]
+      ]
+    }
+  ],
+  "baseline_reference": "merit_20261005.reference.json",
+  "config_template": "merit_vector_basin.ini",
+  "local_evidence_bundle": "merit_holdout_20261005_01",
+  "archived_evidence": "Separate holdout archive; previous 31-case archive retained unchanged"
+}

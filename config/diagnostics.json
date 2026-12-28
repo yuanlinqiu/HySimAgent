@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "script_python": ".venv/calibration/bin/python",
+  "catalog": "result/diagnostics/index.json"
+}

@@ -1,0 +1,32 @@
+package:
+  name: cma
+  version: 4.6.0
+
+source:
+  url: https://files.pythonhosted.org/packages/68/d4/a591dd5ab88bd701cc6eb99cff506a9bf4a59844aec2a715dfc41b320e47/cma-4.6.0-py3-none-any.whl
+  sha256: 96c76678756d36b600ce6150caa30a62933fc652b4e22cc987746a2b1561db6a
+
+build:
+  noarch: python
+  script:
+    - python -m installer --no-compile-bytecode --validate-record all cma-4.6.0-py3-none-any.whl
+    - python -m zipfile -e cma-4.6.0-py3-none-any.whl unpacked
+
+requirements:
+  host:
+    - python 3.12.*
+    - python-installer
+  run:
+    - python >=3.12
+    - numpy
+
+tests:
+  - python:
+      imports:
+        - cma
+
+about:
+  homepage: https://github.com/CMA-ES/pycma
+  license: BSD-3-Clause
+  license_file: unpacked/cma-4.6.0.dist-info/licenses/LICENSE
+  summary: Covariance Matrix Adaptation Evolution Strategy in Python

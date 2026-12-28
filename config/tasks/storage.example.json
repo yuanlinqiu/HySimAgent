@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "storage_root": "/path/to/project-storage",
+  "results_dir": "result",
+  "archives_dir": "archives",
+  "cache_dir": "cache"
+}

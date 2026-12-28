@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64", "numpy>=2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rvic"
+# The model displays 1.1.1-x; package metadata requires a PEP 440 local version.
+version = "1.1.1+x"
+description = "RVIC Streamflow Routing Model (locally patched for NumPy 2.x)"
+readme = "src/rvic/README.md"
+# This metadata licenses the RVIC distribution, not the HySimAgent repository.
+license = {file = "src/rvic/LICENSE.txt"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=2.0",
+    "scipy",
+    "netcdf4",
+    "cftime",
+    "pandas",
+]
+
+[tool.setuptools]
+license-files = ["src/rvic/LICENSE.txt"]
+packages = ["rvic", "rvic.core"]
+
+[tool.setuptools.package-dir]
+rvic = "src/rvic"
+"rvic.core" = "src/rvic/core"
+
+[tool.setuptools.package-data]
+rvic = ["LICENSE.txt", "README.md"]

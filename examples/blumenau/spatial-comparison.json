@@ -1,0 +1,165 @@
+{
+  "status": "passed_scientific_fields_with_expected_identity_differences",
+  "scope": "station_selection_upstream_boundary_and_native_D8_only",
+  "source_subset": "blumenau_sources_v4",
+  "checks": {
+    "candidates.candidates": true,
+    "candidates.recommended_candidate_id": true,
+    "candidates.automatic_candidate_id": true,
+    "candidates.selection_reason": true,
+    "report.comid": true,
+    "report.upstream_comids": true,
+    "report.merged_unit_catchments": true,
+    "report.geographic_bounds": true,
+    "report.polygon_area_km2": true,
+    "report.published_uparea_km2": true,
+    "report.geometry_acceptance": true,
+    "report.scope": true,
+    "report.extraction_mode": true,
+    "report.outlet_mode": true,
+    "report.station_area_km2": true,
+    "report.native_cell_count": true,
+    "report.station_geographic_bounds": true,
+    "report.station_geometry_acceptance": true,
+    "report.station_area_provenance": true,
+    "report.selected_reach_check": true,
+    "report.native_upstream_area_km2": true,
+    "report.reference_area_comparison": true,
+    "report.model_interior_point": true,
+    "report.merit_parent_area_km2": true,
+    "report.station_reference": true,
+    "report.station_reference_point": true,
+    "report.spatial_release": true,
+    "station.summary": true,
+    "model-reach.geojson.bytes": true,
+    "native/direction.tif.values": true,
+    "native/direction.tif.grid": true,
+    "native/upstream_area.tif.values": true,
+    "native/upstream_area.tif.grid": true,
+    "basin/native_direction.tif.values": true,
+    "basin/native_direction.tif.grid": true,
+    "basin/native_upstream_mask.tif.values": true,
+    "basin/native_upstream_mask.tif.grid": true,
+    "basin/native_upstream_area.tif.values": true,
+    "basin/native_upstream_area.tif.grid": true,
+    "shortlist.groups": true,
+    "shortlist.shared_candidate_ids": true,
+    "shortlist.excluded": true,
+    "shortlist.topology_complete": true,
+    "shortlist.topology_problems": true,
+    "shortlist.downstream_candidates": true,
+    "shortlist.distance_tie": true,
+    "shortlist.rank_tie": true,
+    "model-domain.geojson.scientific_content": true,
+    "basin/basin.geojson.scientific_content": true
+  },
+  "rasters": {
+    "native/direction.tif": {
+      "shape": [
+        1,
+        2000,
+        1857
+      ],
+      "dtype": "uint8",
+      "values_equal": true,
+      "grid_equal": true,
+      "value_sha256": "36845aebf2a15e59fd7eaca474f1e4327b03819498d12a4a93bf6b72173d8a33"
+    },
+    "native/upstream_area.tif": {
+      "shape": [
+        1,
+        2000,
+        1857
+      ],
+      "dtype": "float64",
+      "values_equal": true,
+      "grid_equal": true,
+      "value_sha256": "079e8a35afdbceccf1c832cb2555549cac4139a29fdb989b39b438098b39911b"
+    },
+    "basin/native_direction.tif": {
+      "shape": [
+        1,
+        2000,
+        1857
+      ],
+      "dtype": "uint8",
+      "values_equal": true,
+      "grid_equal": true,
+      "value_sha256": "36845aebf2a15e59fd7eaca474f1e4327b03819498d12a4a93bf6b72173d8a33"
+    },
+    "basin/native_upstream_mask.tif": {
+      "shape": [
+        1,
+        2000,
+        1857
+      ],
+      "dtype": "uint8",
+      "values_equal": true,
+      "grid_equal": true,
+      "value_sha256": "f5e3a764bec2f0ba75738e518e7519423d9409aaa96485d27dd94d35e83023c8"
+    },
+    "basin/native_upstream_area.tif": {
+      "shape": [
+        1,
+        2000,
+        1857
+      ],
+      "dtype": "float64",
+      "values_equal": true,
+      "grid_equal": true,
+      "value_sha256": "079e8a35afdbceccf1c832cb2555549cac4139a29fdb989b39b438098b39911b"
+    }
+  },
+  "upstream_count": 255,
+  "native_cell_count": 1562664,
+  "candidate_count": 5,
+  "station": {
+    "name": "BLUMENAU (GRDC 3653352)",
+    "requested": [
+      -49.0653,
+      -26.9181
+    ],
+    "vector_snapped": [
+      -49.06526303779808,
+      -26.91807029739934
+    ],
+    "outlet": {
+      "longitude": -49.065,
+      "latitude": -26.918333333333333,
+      "upstream_area_km2": 11921.8759765625
+    },
+    "snap_distance_m": 39.45049153223997
+  },
+  "spatial_release": {
+    "status": "needs_confirmation",
+    "reason": "reference_unverified"
+  },
+  "not_tested": [
+    "model_grid_parameters_meteorology",
+    "VIC_RVIC_equivalence",
+    "independent_deployment"
+  ],
+  "observations_used": false,
+  "byte_equality_checks": {
+    "model-domain.geojson": false,
+    "basin/basin.geojson": false
+  },
+  "expected_identity_differences": {
+    "model-domain.geojson": {
+      "model_domain.source_fingerprint": [
+        "5fea23bad23b1e93f1dd",
+        "359cda73df92faccab33"
+      ],
+      "features[0].properties.source_fingerprint": [
+        "5fea23bad23b1e93f1dd",
+        "359cda73df92faccab33"
+      ]
+    },
+    "basin/basin.geojson": {
+      "features[0].properties.station_id": [
+        "point_23cc7f8724f14b52830d6635d921b174",
+        "point_7ed7e3e264554f359b6a4622be8ffcbf"
+      ]
+    }
+  }
+}

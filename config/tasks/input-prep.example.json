@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "output_dir": "${VIC_INPUT_PREP_ROOT}/my_basin_inputs_001",
+  "request": {
+    "schema_version": 2,
+    "task": "simulate",
+    "task_id": "my_basin_2000_2001_001",
+    "basin": {"comid": 28047166},
+    "period": {"start": "2000-01-01", "end": "2001-12-31"},
+    "time_policy": {"purpose": "engineering", "warmup": null, "evaluation": null},
+    "forcing": {"mode": "run"},
+    "execution_policy": {"checks": "inputs_once"},
+    "output_root": "${VIC_TASK_OUTPUT_ROOT}",
+    "resources": {
+      "threads": 6,
+      "min_free_gb": 100,
+      "command_timeout_seconds": 7200,
+      "max_task_seconds": 21600,
+      "max_task_gb": 20,
+      "max_file_gb": 5,
+      "max_log_mb": 64,
+      "max_memory_gb": 9,
+      "max_archive_gb": 20,
+      "check_interval_seconds": 5
+    }
+  },
+  "sources": {
+    "merit_basins": {
+      "partitions": [
+        {
+          "rivers": "/path/to/MERIT-Basins/riv_pfaf_28_MERIT_Hydro_v07_Basins_v01_bugfix1.shp",
+          "catchments": "/path/to/MERIT-Basins/cat_pfaf_28_MERIT_Hydro_v07_Basins_v01_bugfix1.shp"
+        }
+      ],
+      "crs_if_missing": null,
+      "missing_crs_reason": null
+    },
+    "hydro": {
+      "direction": "/path/to/MERIT-Hydro/direction",
+      "direction_pattern": "**/*.tif",
+      "upstream_area": "/path/to/MERIT-Hydro/v1.0.1/upa_3arcsec/tiles",
+      "upstream_area_pattern": "upa_*/*_upa.tif",
+      "area_provenance": "official",
+      "area_units": "km2"
+    },
+    "merit_dem": {"root": "${MERIT_DEM_ROOT}", "pattern": "dem_tif_*/*_dem.tif"},
+    "vicglobal": {"root": "${VICGLOBAL_ROOT}", "region": "eurasia"},
+    "era5land": {
+      "root": "/path/to/ERA5-Land/global_hourly",
+      "file_pattern": "{variable}/era5land_{variable}_{year:04d}{month:02d}.nc"
+    }
+  },
+  "runtime": {
+    "routing_python": "../../.venv/route-prep/bin/python",
+    "parameters_python": "../../.venv/vic-parameter-prep/bin/python",
+    "meteorology_python": "../../.venv/met-forcing-prep/bin/python",
+    "python": "../../.venv/rvic/bin/python",
+    "metsim_python": "../../.venv/metsim/bin/python",
+    "vic_binary": "${VIC_BINARY}"
+  },
+  "data_versions": {
+    "merit_basins": "REPLACE_WITH_REGISTERED_MERIT_BASINS_SNAPSHOT",
+    "routing": "REPLACE_WITH_REGISTERED_MERIT_HYDRO_SNAPSHOT",
+    "vicglobal": "REPLACE_WITH_REGISTERED_VICGLOBAL_SNAPSHOT",
+    "merit_dem": "REPLACE_WITH_REGISTERED_MERIT_DEM_SNAPSHOT",
+    "era5land": "REPLACE_WITH_REGISTERED_ERA5LAND_SNAPSHOT"
+  },
+  "preparation": {
+    "buffer_m": 10000,
+    "max_native_pixels": 150000000,
+    "max_memory_gb": 16,
+    "min_free_gb": 5,
+    "max_output_gb": 2,
+    "maximum_area_relative_error": 0.01
+  },
+  "profile_overrides": {
+    "meteorology": {"build": {"hourly_cache_max_mb": 1024, "year_workers": 2}}
+  }
+}
