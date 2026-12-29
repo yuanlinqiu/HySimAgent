@@ -11,6 +11,7 @@ from dataclasses import replace
 from datetime import date
 import hashlib
 import json
+import os
 from pathlib import Path
 import stat
 import tempfile
@@ -482,14 +483,17 @@ class NativeDailyMeteorologyTests(NativeConfigFixture):
         with self.assertRaisesRegex(SourceError, 'grid changed'):
             self.daily()
 
-    def test_public_disk_source_tree_and_symlink_outputs_rejected(self):
+    def test_read_only_roots_and_symlink_outputs_rejected(self):
+        shared = self.root / 'shared'
+        shared.mkdir()
+        self.enterContext(patch.dict(os.environ, {'HYSIMAGENT_READONLY_ROOTS': str(shared)}))
         alias = self.root / 'source-link'
         alias.symlink_to(self.config.source.root, target_is_directory=True)
         public_alias = self.root / 'public-link'
-        public_alias.symlink_to('/mnt/w', target_is_directory=True)
+        public_alias.symlink_to(shared, target_is_directory=True)
         for field in ('output_root', 'promote_root'):
             original = self.cp['paths'][field]
-            for destination in ['/mnt/w/never-create-test-output',
+            for destination in [str(shared / 'never-create-test-output'),
                                 str(self.config.source.root / 'output'),
                                 str(alias / 'output'), str(public_alias / 'never-create-test-output')]:
                 with self.subTest(field=field, destination=destination):

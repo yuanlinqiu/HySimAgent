@@ -10,6 +10,8 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from .output_paths import ensure_writable_output
+
 
 class ConfigError(ValueError):
     """Raised when an input-preparation configuration is invalid."""
@@ -163,11 +165,11 @@ def _safe_id(value: str, label: str) -> str:
 
 def check_output_path(config: MetForcingConfig, path: Path) -> None:
     """Keep public sources read-only, including destinations reached by symlinks."""
-    if path.expanduser().absolute().is_relative_to(Path('/mnt/w')):
-        raise ConfigError(f"W is a read-only public data source; output refused: {path}")
+    try:
+        ensure_writable_output(path)
+    except ValueError as error:
+        raise ConfigError(str(error)) from error
     destination = path.expanduser().resolve()
-    if destination.is_relative_to(Path('/mnt/w')):
-        raise ConfigError(f"W is a read-only public data source; output refused: {path}")
     if config.source.dataset == 'mswep_mswx' and destination.is_relative_to(config.source.root):
         raise ConfigError(f"Output must be outside source.root: {path}")
     if config.source.mswx_root and destination.is_relative_to(config.source.mswx_root):

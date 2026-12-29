@@ -1,5 +1,6 @@
 """Configuration navigation must match execution parsing without starting a plan."""
 import json
+import os
 from datetime import date, timedelta
 from pathlib import Path
 import sys
@@ -302,8 +303,8 @@ def test_mswep_mswx_plan_rejects_repeated_daily_source_paths(mswep_configured):
         model.source_files(req, 'meteorology')
 
 
-@pytest.mark.parametrize('destination', ['source', 'symlink', 'w_drive'])
-def test_mswep_mswx_rejects_shared_source_output(mswep_configured, destination):
+@pytest.mark.parametrize('destination', ['source', 'symlink', 'protected'])
+def test_mswep_mswx_rejects_shared_source_output(mswep_configured, destination, monkeypatch):
     root = mswep_configured.parent.parent
     source_root = root/'sources/weather'
     source_root.mkdir(parents=True)
@@ -311,8 +312,11 @@ def test_mswep_mswx_rejects_shared_source_output(mswep_configured, destination):
         alias = root/'source_alias'
         alias.symlink_to(source_root, target_is_directory=True)
         output = alias/'results'
+    elif destination == 'protected':
+        monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', str(root/'shared'))
+        output = root/'shared/VIC5-rvic/results'
     else:
-        output = source_root/'results' if destination == 'source' else Path('/mnt/w/VIC5-rvic/results')
+        output = source_root/'results'
     raw = read_config_json(mswep_configured)
     raw['output_root'] = str(output)
     mswep_configured.write_text(json.dumps(raw))
@@ -352,12 +356,31 @@ def test_mswep_mswx_refuses_swapped_temperature_directories(mswep_configured):
 
 
 @pytest.mark.parametrize('flag', ['--result-out', '--plan-out'])
-def test_cli_report_destination_refuses_public_w_drive_alias(tmp_path, capsys, flag):
+def test_cli_report_destination_refuses_read_only_alias(tmp_path, capsys, flag, monkeypatch):
+    shared = tmp_path/'shared'
+    shared.mkdir()
+    monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', str(shared))
     alias = tmp_path/'public-data'
-    alias.symlink_to('/mnt/w', target_is_directory=True)
+    alias.symlink_to(shared, target_is_directory=True)
     result = run_task.main(['--draft', 'simulate', flag, str(alias/'vic_unwritten_fixture.json')])
     assert result == 2
-    assert 'read-only public data source' in capsys.readouterr().err
+    assert 'read-only data source' in capsys.readouterr().err
+    assert not (shared/'vic_unwritten_fixture.json').exists()
+
+
+def test_read_only_roots_are_explicit_and_directory_scoped(tmp_path, monkeypatch):
+    shared = tmp_path/'shared'
+    other = tmp_path/'other'
+    monkeypatch.delenv('HYSIMAGENT_READONLY_ROOTS', raising=False)
+    model.ensure_writable_output(shared/'results')
+    monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', os.pathsep.join(map(str, (shared, other))))
+    for path in (shared, other/'results', tmp_path/'work/../shared/results'):
+        with pytest.raises(ValueError, match='read-only'):
+            model.ensure_writable_output(path)
+    model.ensure_writable_output(tmp_path/'shared-results')
+    monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', 'relative')
+    with pytest.raises(ValueError, match='absolute paths'):
+        model.ensure_writable_output(tmp_path/'results')
 
 
 @pytest.mark.parametrize('station', [True, False])

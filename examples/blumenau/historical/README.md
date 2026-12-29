@@ -17,7 +17,7 @@ The observations used to calculate these scores for BLUMENAU (3653352) came from
 
 - [Parameter context](parameter-context.json) records search bounds, zero-based layer indices, the fixed first-layer depth and initial soil moisture handling. Units follow the [VIC Image Driver definitions](https://vic.readthedocs.io/en/vic.5.0.0/Documentation/Drivers/Image/Params/). The original NetCDF fields lack unit attributes.
 - [Simulated discharge](simulated_flow.csv) covers 5,478 days in 2001–2015, in m³/s. The observation column and period masks are excluded.
-- [Run provenance](provenance.json) identifies the original 20-station experiment, the 10-station reporting subset and the original code revision `0c81fbf51bf6fcb388788b327c00d429d3d20259`. The experiment included 50 search evaluations and one independent full-period rerun.
+- [Run provenance](provenance.json) records the periods, data versions and evidence hashes. BLUMENAU was one of 10 stations selected for reporting from the original 20-station experiment. The experiment included 50 search evaluations and one independent full-period rerun.
 
 ## Reproduce the summary calculations
 

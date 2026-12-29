@@ -3,26 +3,12 @@ import hashlib
 import json
 import math
 import os
+import sys
 import uuid
 
-
-def ensure_writable_output(path, _seen=None):
-    """The public W drive is an input source, never a result destination."""
-    candidate = Path(path).absolute()
-    public = Path('/mnt/w')
-    if candidate.is_relative_to(public):
-        raise ValueError('W is a read-only public data source; output refused: ' + str(path))
-    # Resolve aliases before their suffix, so refusing a W destination never
-    # needs a network lookup of a new result filename on the public disk.
-    seen = set() if _seen is None else _seen
-    for parent in reversed((candidate, *candidate.parents)):
-        if parent.is_symlink():
-            if parent in seen:
-                raise ValueError('Output path contains a symlink loop: ' + str(path))
-            target = parent.readlink()
-            ensure_writable_output(target if target.is_absolute() else parent.parent/target, seen | {parent})
-    if candidate.resolve().is_relative_to(public):
-        raise ValueError('W is a read-only public data source; output refused: ' + str(path))
+# Use the same standard-library guard as the standalone meteorology CLI.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'preprocessing/met_forcing_prep/src'))
+from met_forcing_prep.output_paths import ensure_writable_output
 
 
 def read_config_json(path, *, encoding='utf-8', registrations=None):

@@ -108,6 +108,15 @@ def test_invalid_configuration_is_rejected(tmp_path, mutation):
         evaluation.normalize_config(raw, tmp_path)
 
 
+def test_evaluation_rejects_read_only_destination(tmp_path, monkeypatch):
+    config = evaluation.normalize_config(configuration(tmp_path), tmp_path)
+    protected = tmp_path/'shared'
+    monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', str(protected))
+    with pytest.raises(ValueError, match='read-only data source'):
+        evaluation.generate_evaluation(flow(), config, protected/'evaluation')
+    assert not protected.exists()
+
+
 def test_evaluation_preserves_calendar_fixed_masks_and_real_figures(tmp_path):
     raw = configuration(tmp_path, warmup=dict(start='2000-02-26', end='2000-02-26'))
     config = evaluation.normalize_config(raw, tmp_path)

@@ -319,9 +319,11 @@ class InputPreparationTests(unittest.TestCase):
             self.read()
         self.assertFalse((self.root/'weather/prepared').exists())
         self.config['output_dir'] = str(self.root/'prepared')
-        self.config['request']['output_root'] = '/mnt/w/VIC5-rvic/task-output'
-        with self.assertRaisesRegex(ValueError, 'read-only'):
-            self.read()
+        shared = self.root/'shared'
+        self.config['request']['output_root'] = str(shared/'VIC5-rvic/task-output')
+        with patch.dict(os.environ, {'HYSIMAGENT_READONLY_ROOTS': str(shared)}):
+            with self.assertRaisesRegex(ValueError, 'read-only'):
+                self.read()
 
     def test_generated_inputs_run_actual_routing_build(self):
         prep.prepare(self.read())

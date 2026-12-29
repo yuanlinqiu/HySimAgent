@@ -68,7 +68,6 @@ def test_only_an_absent_default_is_optional(registration):
     ('schema_version', True, 'schema_version=1'),
     ('extra', 'unused', 'storage template fields'),
     ('storage_root', 'relative', 'absolute path'),
-    ('storage_root', '/mnt/w', 'read-only public data source'),
     ('archives_dir', '../outside', 'relative subdirectory'),
     ('results_dir', '/tmp/results', 'relative subdirectory'),
     ('cache_dir', '.', 'relative subdirectory'),
@@ -79,6 +78,13 @@ def test_invalid_storage_fields_are_rejected(registration, field, value, error):
     config[field] = value
     path.write_text(json.dumps(config), encoding='utf-8')
     with pytest.raises(ValueError, match=error):
+        load_storage(project)
+
+
+def test_read_only_storage_root_is_rejected(registration, monkeypatch):
+    project, root, _, _ = registration
+    monkeypatch.setenv('HYSIMAGENT_READONLY_ROOTS', str(root))
+    with pytest.raises(ValueError, match='read-only data source'):
         load_storage(project)
 
 

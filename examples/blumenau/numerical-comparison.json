@@ -4012,8 +4012,6 @@
   },
   "runs": {
     "cropped": {
-      "run_id": "42573e1b663c4cb3812e94c901117e36",
-      "logical_task_id": "7d1b433cdd44432f80c01481870e2cbc",
       "elapsed_seconds": 49.4,
       "acceptance_status": "accepted",
       "stage_seconds": {
@@ -4026,8 +4024,6 @@
       "output_bytes": 38721865
     },
     "global": {
-      "run_id": "28afc31ec8e7422cbcf9248c749b3ac2",
-      "logical_task_id": "a125f5c385ac42aba84cc029b4994474",
       "elapsed_seconds": 57.4,
       "acceptance_status": "accepted",
       "stage_seconds": {

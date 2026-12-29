@@ -2,12 +2,8 @@
   "status": "historical_result_reuse_not_a_new_run",
   "station": "BLUMENAU",
   "grdc_station_id": "3653352",
-  "historical_batch": "formal20_cal_20261128",
-  "selected_results": "formal10_cal_20261130",
-  "logical_task_id": "b4595ac081c949cda85d66d822095ced",
-  "execution_run_id": "f276d7e4c31d4ac2a485474645c355d8",
-  "historical_code_commit": "0c81fbf51bf6fcb388788b327c00d429d3d20259",
-  "historical_code_commit_status": "verified_against_parent_freeze_manifest",
+  "experiment_station_count": 20,
+  "reporting_subset_station_count": 10,
   "periods": {
     "warmup": [
       "2001-01-01",
@@ -49,5 +45,5 @@
   "simulated_flow_sha256": "1edbd7f2abee19999ce11cb0b7fbce640b517dcad4c0bd78fe193023f70ea0c2",
   "parent_freeze_sha256": "06062057968c45828d6564f4dc876a47f1f01a495dfd1791845d9cf485233d54",
   "parameter_context": "parameter-context.json",
-  "parameter_context_sha256": "dea6edf744a79cd6f2b5d436ba747b216083cdc3911aa8048699575621791415"
+  "parameter_context_sha256": "d56708b3d0108e5c9120d422bf41bb6f97173e83fbe9d1d48d503a8cd56367cc"
 }

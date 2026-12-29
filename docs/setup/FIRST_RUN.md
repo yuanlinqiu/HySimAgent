@@ -54,6 +54,8 @@ Keep source files in place. Copy the linked templates to the private filenames b
 
 Store outputs, caches and large temporary files outside the checkout. New runs use `task_archive_root` first, then workflow `output_root`, then the [storage default](../configuration/basins.md#local-storage-registration) `results_dir/workbench`. Repeat `capabilities` after changes.
 
+To protect additional input directories or an entire shared drive, set `HYSIMAGENT_READONLY_ROOTS` before starting the CLI or worker. Use absolute paths separated by `:` on Linux or `;` on Windows. For example, use `export HYSIMAGENT_READONLY_ROOTS=/data/weather:/data/terrain` on Linux. No drive is protected by default. The MSWEP and MSWX source directories remain protected independently of this setting.
+
 ## 4. Obtain and check the data for the basin
 
 Check the [input inventory](local-inputs.md) against the entire upstream basin. Record each installed version or snapshot in `data_versions`. Follow each provider's access terms and check redistribution rights before sharing any subset.

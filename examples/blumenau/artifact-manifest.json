@@ -52,14 +52,14 @@
     },
     {
       "path": "historical/README.md",
-      "bytes": 2454,
-      "sha256": "eddd0401cf3313c503db1d7d563b7c0c60bbcd7975b9b254b360622a23081b88",
+      "bytes": 2452,
+      "sha256": "32876928e5968f62df0d47be156379cff817bc54749ba8142905a4c05d80ae88",
       "purpose": "Case documentation"
     },
     {
       "path": "historical/analysis-example.md",
-      "bytes": 12358,
-      "sha256": "bd33769b19e6c7b15a1921da6750c0af79d159a177a629c161ce78f3acbd68e9",
+      "bytes": 12214,
+      "sha256": "3157c8b086add177d4ba4224263f68c718f9ee1ba6a5a73c70d5f2ca1ee9b8e9",
       "purpose": "Worked analysis of the historical calibrated result, with evidence limits and conditional follow-up checks"
     },
     {
@@ -71,7 +71,7 @@
     {
       "path": "historical/metric-analysis.json",
       "bytes": 1599,
-      "sha256": "3a804a1b70fe62e74630c570305a1712ad92680bbc72cc02ea3bfdb49696d96e",
+      "sha256": "fb358c6e15c3af836988fa8f06148a09e67e878dbf9940c3143edb59c2568a85",
       "purpose": "Recorded arithmetic output; not independent rescoring"
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "path": "historical/parameter-context.json",
-      "bytes": 4607,
-      "sha256": "dea6edf744a79cd6f2b5d436ba747b216083cdc3911aa8048699575621791415",
+      "bytes": 4532,
+      "sha256": "d56708b3d0108e5c9120d422bf41bb6f97173e83fbe9d1d48d503a8cd56367cc",
       "purpose": "Frozen historical bounds, units, mappings, initial-state handling and source hashes"
     },
     {
@@ -94,8 +94,8 @@
     },
     {
       "path": "historical/provenance.json",
-      "bytes": 1892,
-      "sha256": "b331828c2ff749c14902f1a2e489bf170117377f664cec00033851a04a2c39e7",
+      "bytes": 1607,
+      "sha256": "6e53df0a15debd2eb76e223597bdfa43d084998e17a078fe581400e9b7a9e3a6",
       "purpose": "Case result or provenance artifact"
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "path": "numerical-comparison.json",
-      "bytes": 156734,
-      "sha256": "fa3ce1df72a67e2316f3d113effc4eb63eec63e3e9e28a9e1984ad7809449e82",
+      "bytes": 156508,
+      "sha256": "fbb4958e03c179e827b1062179d006a3f5e5253c11764b1f3ec0eb3593199e10",
       "purpose": "Paired v5 regional and global simulations at the BLUMENAU gauge"
     },
     {
@@ -160,8 +160,8 @@
     },
     {
       "path": "reference/provenance.json",
-      "bytes": 27530,
-      "sha256": "8648296f91b7e015cc98abc2a337fc7c5a049aa1386825165a9fff2bed1ba835",
+      "bytes": 27233,
+      "sha256": "30ae566eb118fc83cc7434d466adfb61cf396e79bac36dd04e0cf5af39a9f260",
       "purpose": "Case result or provenance artifact"
     },
     {

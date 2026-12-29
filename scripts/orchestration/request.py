@@ -201,7 +201,7 @@ def annual_meteorology_files(source, first_year, last_year):
 
 
 def check_meteorology_output_paths(source, *paths):
-    """Keep the shared MSWEP/MSWX source and W drive read-only, including aliases."""
+    """Protect MSWEP/MSWX sources and configured read-only directories, including aliases."""
     for path in paths:
         if path:
             ensure_writable_output(path)
@@ -209,7 +209,7 @@ def check_meteorology_output_paths(source, *paths):
             if source.get('dataset') == 'mswep_mswx':
                 for root in (source['root'], source.get('mswx_root')):
                     require(not root or not target.is_relative_to(Path(root).resolve()),
-                            'MSWEP/MSWX outputs must remain outside the read-only source root and W drive: ' + str(target))
+                            'MSWEP/MSWX outputs must remain outside the read-only source root: ' + str(target))
 
 
 def read_json(path):

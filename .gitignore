@@ -173,9 +173,3 @@ cma_state.pkl
 # Machine-specific diagnostic roots; portable registry is config/diagnostics.json.
 /config/diagnostics.local.json
 !/docs/diagnostics/EVIDENCE.md
-
-# User-approved, frozen handoff evidence; scope this exception to one package.
-!/docs/handoffs/
-/docs/handoffs/*
-!/docs/handoffs/shared_backend_20261117/
-!/docs/handoffs/shared_backend_20261117/**

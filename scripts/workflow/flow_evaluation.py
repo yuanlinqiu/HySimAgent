@@ -19,6 +19,9 @@ from hydro_metrics import calculate_metrics, metric_names
 
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'scripts/orchestration'))
+from engine_json import ensure_writable_output
+
 UTC_NAMES = ('UTC', 'Etc/UTC', 'Etc/GMT', 'GMT')
 CONFIG_KEYS = {'schema_version', 'station', 'periods', 'metrics', 'minimum_valid_fraction', 'warmup'}
 
@@ -284,9 +287,8 @@ def generate_evaluation(flow, config, work, *, precipitation=None):
     normalized = normalize_config({key: value for key, value in config.items() if key in CONFIG_KEYS}, Path.cwd())
     normalized.update({key: config[key] for key in ('config_path', 'config_sha256') if key in config})
     config = normalized
+    ensure_writable_output(work)
     station, work = config['station'], Path(work).expanduser().resolve()
-    if work.is_relative_to(Path('/mnt/w')):
-        raise ValueError('W is a read-only source disk; evaluation outputs must be elsewhere')
     if work.exists() and (not work.is_dir() or any(work.iterdir())):
         raise ValueError('Evaluation requires a new or empty output directory')
     paths = input_paths(config)

@@ -1,8 +1,7 @@
 {
   "source_subset": "blumenau_sources_v5",
   "comparison": "../numerical-comparison.json",
-  "repository_baseline": "2ff29668dfc224553fdd965cfe4f7b10225aa4e0",
-  "working_tree_note": "Candidate working tree; exact frozen implementation/configuration file hashes identify the tested version.",
+  "working_tree_note": "The file hashes below identify the implementation and configuration used for the original v5 comparison.",
   "implementation_fingerprints": {
     "backend/__init__.py": "52cb921b69e84b856390696efc9957c913387bb31c2db30047ea73641f96fc73",
     "backend/__main__.py": "c4ca30cc78432a5410b5c606239f0a046f55482b528e0c10083cb4811b92f737",
@@ -229,8 +228,6 @@
   },
   "runs": {
     "cropped": {
-      "run_id": "42573e1b663c4cb3812e94c901117e36",
-      "logical_task_id": "7d1b433cdd44432f80c01481870e2cbc",
       "elapsed_seconds": 49.4,
       "acceptance_status": "accepted",
       "stage_seconds": {
@@ -243,8 +240,6 @@
       "output_bytes": 38721865
     },
     "global": {
-      "run_id": "28afc31ec8e7422cbcf9248c749b3ac2",
-      "logical_task_id": "a125f5c385ac42aba84cc029b4994474",
       "elapsed_seconds": 57.4,
       "acceptance_status": "accepted",
       "stage_seconds": {

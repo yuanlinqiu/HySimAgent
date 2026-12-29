@@ -1,6 +1,5 @@
 {
   "schema_version": 1,
-  "historical_product_commit": "0c81fbf51bf6fcb388788b327c00d429d3d20259",
   "parameters": {
     "infilt": {
       "value": 0.17460669508604562,
